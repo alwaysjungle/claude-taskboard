@@ -42,7 +42,7 @@ KRANE = dict(
     era="1", status="[LOOK PROPOSED]",
     body=("the Bond's auditor, a man who looks about fifty-five and has looked it for twenty years, medium height "
           "and exact posture, iron-grey hair cut short and parted as if with a rule, a smooth unlined face with "
-          "a long straight nose and pale grey eyes that rarely blink, no breath in the cold, perfectly still "
+          "a long straight nose and pale grey eyes that rarely blink, perfectly still "
           "when not moving"),
     face=("a man who looks about fifty-five with iron-grey hair parted as if with a rule, a smooth unlined face, "
           "a long straight nose and pale grey eyes that rarely blink"),
@@ -63,15 +63,15 @@ KRANE = dict(
         "the grey suit, grey tie and grey kid gloves",
         "a winter audit: a grey overcoat and a grey felt hat over the same suit, gloves on",
         "at the count-room glass: the suit, a sealed envelope held flat against the chest",
-        "two of him side by side in the same grey suit, the same height, the same parting, standing at opposite ends of the sheet",
+        "evening at the Palazzo: a charcoal grey dinner suit, grey tie, gloves folded in one hand",
     ],
-    short_outfits="grey suit and kid gloves; grey overcoat and felt hat; sealed envelope at the chest; two identical men",
+    short_outfits="grey suit and kid gloves; grey overcoat and felt hat; sealed envelope at the chest; charcoal dinner suit",
     flags="era-turn",
 )
 
 BRIGHTWELL = dict(
     name="Mayor Brightwell",
-    src="DOS-03 (card not readable here); passdown 4.4, 5.2; DOS-64 draft (Acting Chief Quarles at her shoulder)",
+    src="DOS-03 (card not readable here); passdown 4.4, 5.2",
     era="1", status="[LOOK PROPOSED]",
     body=("the fictional mayor of Fortuna Bay, a woman in her mid-fifties eighteen months from an election she is "
           "losing, an original face with a broad camera-ready smile, ash-blonde hair in a lacquered chin-length "
@@ -209,10 +209,9 @@ KEYS = {
     KRANE['name']: dict(
         scene=("Setting: a back corridor of the Rigged Palazzo casino, plain cream walls, a single steel door. He "
                "stands in the middle of the corridor holding a sealed envelope, while far behind him, at the "
-               "corridor's end, a second man in the identical grey suit stands in exactly the same pose, slightly "
-               "out of focus."),
+               "corridor's end, the steel door stands ajar on darkness."),
         light="Time: 3:10 am; flat fluorescent light, no shadows to speak of, his face unreadable.",
-        short="Palazzo back corridor at 3:10 am, holding a sealed envelope, an identical grey-suited man far behind him",
+        short="Palazzo back corridor at 3:10 am, holding a sealed envelope, a steel door ajar far behind him",
     ),
     BRIGHTWELL['name']: dict(
         scene=("Setting: a press podium on the deck of a carrier-sized white yacht at sea, a row of microphones "

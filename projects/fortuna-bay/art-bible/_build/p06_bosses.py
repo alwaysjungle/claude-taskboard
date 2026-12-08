@@ -15,7 +15,10 @@ def regen(name, png, body, inset, flags="", status="[CANON look]", src=None, era
     text = (f"Regeneration of the existing concept sheet {png}: {name}, {body} Inset: {inset} "
             f"{HOUSE} {ORIGINAL_CREATURE} {NEGATIVE}")
     core = f"Redraw of {png}, {name}: {body} Inset: {inset}"
-    return REG.add(PART, name, "Regeneration of existing sheet", src or "C.14; concept_art/world_bosses/" + png,
+    src = src or "C.14; concept_art/world_bosses/" + png
+    if "likeness-fail" in flags:
+        src += "; fails A5: reference only, do not render for production"
+    return REG.add(PART, name, "Regeneration of existing sheet", src,
                    era, status, text, short(core, "creature"), flags)
 
 
@@ -191,9 +194,9 @@ OTHERS = [
          full="the full bat with wings spread wide across a ceiling.", full_short="full bat, wings spread across a ceiling",
          flags="cleared: Nosferatu public domain"),
     dict(name="Mister Merriment", src="C.14 (Tier I); XO-15", status="[PROPOSAL]",
-         body="a funhouse barker in a mildewed ringmaster's coat with tarnished buttons, a cracked top hat, a long cane, a painted grin that has faded to a smear; no balloons, no clown makeup, no shape-shifting",
-         sheet_note="Head study of the faded grin; inset of the cane's carved head.",
-         short="funhouse barker in a mildewed ringmaster's coat, cracked top hat, cane, faded painted grin; no balloons, no clown face",
+         body="a funhouse barker in a mildewed ringmaster's coat with tarnished buttons, a cracked top hat, a long cane, a gaunt bare face with an old scar pulling one corner of the mouth into a permanent grin; no paint, no balloons, no clown makeup, no shape-shifting",
+         sheet_note="Head study of the scarred grin; inset of the cane's carved head.",
+         short="funhouse barker in a mildewed ringmaster's coat, cracked top hat, cane, scar-pulled bare-faced grin; no paint, no balloons",
          lair="a ruined pier dance-hall at night, a broken orchestrion playing a waltz, the barker waiting under a sagging bunting arch.",
          lair_light="Flickering bulbs, sea mist.", body_short="a funhouse barker in a mildewed ringmaster's coat",
          lair_short="ruined pier dance-hall at night, broken orchestrion, barker under sagging bunting",
@@ -211,7 +214,7 @@ OTHERS = [
          lair_short="Sawmill Bayou at dusk, giant snake coiled under a half-sunk sawmill",
          fight="hunters dumping ice water from a tanker into the bayou, the snake slowing, coils sluggish.",
          fight_short="hunters dump ice water into the bayou, the giant snake slowing",
-         trophy="the snake's head on a long plaque.", trophy_short="snake head on a long plaque",
+         trophy="the giant constrictor's head, as long as a man is tall, mounted mouth-closed on a long cypress-plank plaque, olive scales with dark blotches varnished to a shine, a brass hook beneath for a coil of its shed skin.", trophy_short="man-length olive constrictor head on a long cypress plank, varnished scales, shed skin coiled beneath",
          full="the full snake coiled around a cypress trunk filling a hall.", full_short="full snake coiled round a cypress trunk",
          flags="proposal-name: XO-15"),
     dict(name="The 35-ft Albino Sewer Croc", src="C.14 (Tier II)",
@@ -272,44 +275,44 @@ OTHERS = [
          trophy="the wolf's head on a plaque, silk tie still knotted.", trophy_short="wolf head with silk tie still knotted",
          full="the full beast in a wingback chair.", full_short="full wolfman in a wingback chair"),
     dict(name="The Slurry", src="C.14 (Tier II); XO-31", status="[PROPOSAL]",
-         body="a rust-red ooze of coolant, oil and iron filings, growing iron plates as it feeds",
-         sheet_note="Inset of iron filings bristling round a magnet.",
+         body="a rust-red ooze the size of a garbage truck, a mass of coolant, oil and iron filings that bristles like a magnet field, growing overlapping iron plates on its back as it feeds on scrap",
+         sheet_note="Main study of the ooze pooling over a crushed car; head-study equivalent of its leading edge; inset of iron filings bristling round a magnet.",
          short="rust-red ooze of coolant, oil and iron filings, growing iron plates",
          lair="the Iron Cradle scrapyard at night, the ooze climbing a car tower.",
          lair_light="Sodium light.", body_short="a rust-red iron-filing ooze",
          lair_short="scrapyard at night, rust-red ooze climbing a car tower",
          fight="the Lab Coat Cabal's superconducting magnet cannon tearing the plates off the ooze.",
          fight_short="magnet cannon tearing plates off the ooze",
-         trophy="a jar of the ooze's core with iron plates.", trophy_short="jar of ooze core with iron plates",
+         trophy="a laboratory bell jar holding the Slurry's rust-red core, still bristling, on a steel stand, three of its iron plates mounted on the wall behind.", trophy_short="jar of ooze core with iron plates",
          flags="proposal-name: XO-31"),
     dict(name="Glass-Eyes", src="C.14 (Tier II); XO-15", status="[PROPOSAL]",
-         body="a human-sized hunter in stitched hides, glass eyes sewn into his mask, mounts what he kills; no cloak, no mandibles",
-         sheet_note="Head study of the glass-eyed mask; inset of stitched hide.",
-         short="human-sized hunter in stitched hides, glass eyes sewn in his mask; no cloak, no mandibles",
-         lair="a New Downtown rooftop in a heatwave, trophies hung in a water tower.",
-         lair_light="Heat haze.", body_short="a hunter in stitched hides",
-         lair_short="New Downtown rooftop in a heatwave, trophies in a water tower",
-         fight="hunters with flamethrowers driving him across the rooftops.",
-         fight_short="flamethrowers drive him across rooftops",
-         trophy="his glass-eyed mask on a stand.", trophy_short="glass-eyed mask on a stand",
+         body="a human-sized hunter, tall and rangy, dressed head to foot in stitched hides of what he has killed, a stitched-hide hood drawn close round a weathered human face with pale, glassy eyes, taxidermy needles and wire on his belt, a long rifle; no mask, no cloaking, no mandibles, no dreadlocks",
+         sheet_note="Head study of the hooded face; inset of the stitching on the hides.",
+         short="rangy human hunter in stitched hides and a hide hood, pale glassy eyes, taxidermy wire on belt, long rifle; no mask, no cloak",
+         lair="the Burning Plaza (MI-027) at noon: a sun-scorched paved square, heat shimmer off the stone, the hunter crouched in the shade of a dry fountain, small mounted heads stitched into the hides he wears.",
+         lair_light="Hard white noon light, heat shimmer.", body_short="a hunter in stitched hides",
+         lair_short="Burning Plaza at noon, hunter in the shade of a dry fountain, heat shimmer",
+         fight="hunters with flamethrowers driving him out from the dry fountain across the scorched plaza, his hides catching fire.",
+         fight_short="flamethrowers drive him across the scorched plaza, hides catching fire",
+         trophy="his stitched-hide coat on a tailor's dummy in a glass case, one of his glassy eyes in a small dish at its foot.", trophy_short="his stitched-hide coat on a dummy in a glass case",
          flags="proposal-name: XO-15"),
     dict(name="Kuthulu", src="C.14 (Tier IV)",
-         body="a colossal old god of the sea, tentacled face, folded wings, scale beyond mountains",
-         sheet_note="Inset of an eldritch idol.",
-         short="colossal tentacle-faced old sea god with folded wings",
-         lair="rising off the harbour pier in a storm wave.", lair_light="Storm light.", body_short="a colossal old god",
+         body="a colossal old god of the sea, as tall as a skyscraper, a head like a vast octopus with a beard of writhing tentacles, small furled bat-like wings of torn green-black membrane, rubbery green-grey hide crusted with barnacles and kelp, two deep-set eyes the colour of old brass",
+         sheet_note="A tiny tugboat beside its foot for scale; head study of the tentacled face; inset of one of the eldritch idols, carved green soapstone.",
+         short="skyscraper-tall old sea god, octopus head with tentacle beard, torn green-black wings, barnacled green-grey hide, brass eyes",
+         lair="rising out of the harbour off the pier in a storm wave, water sheeting off its shoulders, the city's towers lit by lightning behind, tiny boats in the swell.", lair_light="Storm light, green lightning.", body_short="a skyscraper-tall tentacle-faced sea god",
          lair_short="rising off the harbour pier in a storm",
-         fight="a storm-wave naval battle with Project TOMORROW piloted by players.",
+         fight="a storm-wave naval battle: a squat steel walking machine (Project TOMORROW) wading through the harbour with players at its controls, naval ships firing, the old god's tentacles sweeping boats aside, rain in sheets.",
          fight_short="storm naval battle with Project TOMORROW",
-         trophy="the altar and a severed tentacle running down the outside of a skyscraper.", trophy_short="altar and tentacle down a skyscraper",
+         trophy="a black stone altar on a penthouse terrace and a severed tentacle, thick as a subway car, draped down the outside of the skyscraper from the roof to the street, glistening in the rain.", trophy_short="altar and tentacle down a skyscraper",
          flags="pd-echo: Lovecraft"),
     dict(name="The R-800 (Krane's endoskeleton)", src="C.14 first trophy; XO-19", status="[LOOK PROPOSED]",
          body="a scorched chrome humanoid endoskeleton, naval-sentry armature, crushed central CPU, amber sonar-ring eyes dark",
          sheet_note="Inset of the crushed CPU.",
          short="scorched chrome endoskeleton, naval-sentry armature, crushed CPU, dark amber eyes",
-         trophy="the scorched chrome skull on a plinth in a small base.", trophy_short="scorched chrome skull on a plinth",
+         trophy="the scorched chrome skull, its cast steel face-plate half burned away and its amber lens rings dark, on a black plinth in a small base.", trophy_short="scorched chrome skull on a plinth",
          full="the whole burnt endoskeleton standing in a Medium base.", full_short="whole burnt endoskeleton standing",
-         flags="likeness-near-miss: robot skull; era-turn"),
+         flags="likeness-near-miss: robot skull; source-conflict: XQ-39 head only vs C.14 full body"),
 ]
 
 UNLISTED = [
@@ -388,6 +391,10 @@ def build():
         i = boss(b)
         u = u or i
     SECTIONS[u] = "(c) The Unlisted (SB-013)"
+    for i in REG.items:
+        if i['part'] == PART:
+            i['text'] = i['text'].replace(" (rebuild)", "")
+            i['short'] = i['short'].replace(" (rebuild)", "")
 
 
 INTRO = """# Part 6: World bosses

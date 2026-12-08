@@ -107,6 +107,10 @@ class Registry:
         pid = "EXT-ART-%03d" % (len(self.items) + 1)
         if "minor" in flags:
             text = text.replace("realistic adult proportions", "realistic, age-appropriate child proportions")
+        if era == "1":
+            short = guard_short(short, "Nothing sci-fi visible.")
+        if "minor" in flags:
+            short = guard_short(short, "Age-appropriate, neutral pose, no weapons.")
         if len(short) > 349:
             raise ValueError("compact prompt too long for %s (%d)" % (pid, len(short)))
         self.items.append(dict(id=pid, part=part, subject=subject, sheet=sheet, source=source,
@@ -137,7 +141,7 @@ SHORT_TAIL = {
     "character": "Pencil, ink and wash on cream paper. No text, logos or real likeness.",
     "lineup": "Lineup, pencil and wash on cream paper. No text, logos or real likeness.",
     "emblem": "Flat ink and gouache identity sheet. No text, real logos or real symbols.",
-    "creature": "Creature sheet, ink and wash on cream paper, human scale figure. No text.",
+    "creature": "Creature sheet, ink and wash on cream paper, human scale. Original design, no film creature. No text.",
     "keyart": "Cinematic painterly key art, 16:9. No text, logos or real likeness.",
     "environment": "Environment concept painting, 16:9. No text or real logos.",
     "vehicle": "Vehicle concept art, pale-grey studio. No people, text or real logos.",
@@ -153,3 +157,16 @@ def short(core, style):
         c = c[: c.rfind(" ")].rstrip(",;:")
         s = c + ". " + SHORT_TAIL[style]
     return s
+
+
+def guard_short(s, extra):
+    """Insert a safeguard sentence before the compact tail, trimming the core so the result stays under 350."""
+    if extra in s:
+        return s
+    tail_txt = next((t for t in SHORT_TAIL.values() if s.endswith(t)), "")
+    core = s[: len(s) - len(tail_txt)].rstrip()
+    room = 349 - len(tail_txt) - len(extra) - 2
+    if len(core) > room:
+        core = core[:room]
+        core = core[: core.rfind(" ")].rstrip(",;:.") + "."
+    return (core + " " + extra + " " + tail_txt).strip()

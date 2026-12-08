@@ -25,10 +25,10 @@ EXT-ART-023,02_antagonists.md,"Viktor ""the Regulator"" Krane",Key-art portrait,
 EXT-ART-024,02_antagonists.md,"Viktor ""the Regulator"" Krane",First-glimpse key art (obscured),"DOS-02 (card not readable here); passdown 4.1, 4.4, 5.2; GDD 10.2; passdown 5.2 (never seen plainly before the vault deck)",1,[LOOK PROPOSED],
 EXT-ART-025,02_antagonists.md,"Viktor ""the Regulator"" Krane",Vault-deck key art (the turn),"DOS-02 (card not readable here); passdown 4.1, 4.4, 5.2; GDD 10.2; passdown 4.4 (Crime Doesn't Pay, Part 1)",1 (the turn),[LOOK PROPOSED],era-turn
 EXT-ART-026,02_antagonists.md,"Viktor ""the Regulator"" Krane",Archive-door key art (the machine),"DOS-02 (card not readable here); passdown 4.1, 4.4, 5.2; GDD 10.2; passdown 4.4 (Part 2), D-82; GDD 10.2, C.14 (R-800 kept by ruling, XO-19)",1 (the turn),[LOOK PROPOSED],era-turn; likeness-near-miss
-EXT-ART-027,02_antagonists.md,Mayor Brightwell,Turnaround,"DOS-03 (card not readable here); passdown 4.4, 5.2; DOS-64 draft (Acting Chief Quarles at her shoulder)",1,[LOOK PROPOSED],real-person-parody-check
-EXT-ART-028,02_antagonists.md,Mayor Brightwell,Expression sheet,"DOS-03 (card not readable here); passdown 4.4, 5.2; DOS-64 draft (Acting Chief Quarles at her shoulder)",1,[LOOK PROPOSED],real-person-parody-check
-EXT-ART-029,02_antagonists.md,Mayor Brightwell,Outfit sheet,"DOS-03 (card not readable here); passdown 4.4, 5.2; DOS-64 draft (Acting Chief Quarles at her shoulder)",1,[LOOK PROPOSED],real-person-parody-check
-EXT-ART-030,02_antagonists.md,Mayor Brightwell,Key-art portrait,"DOS-03 (card not readable here); passdown 4.4, 5.2; DOS-64 draft (Acting Chief Quarles at her shoulder)",1,[LOOK PROPOSED],real-person-parody-check
+EXT-ART-027,02_antagonists.md,Mayor Brightwell,Turnaround,"DOS-03 (card not readable here); passdown 4.4, 5.2",1,[LOOK PROPOSED],real-person-parody-check
+EXT-ART-028,02_antagonists.md,Mayor Brightwell,Expression sheet,"DOS-03 (card not readable here); passdown 4.4, 5.2",1,[LOOK PROPOSED],real-person-parody-check
+EXT-ART-029,02_antagonists.md,Mayor Brightwell,Outfit sheet,"DOS-03 (card not readable here); passdown 4.4, 5.2",1,[LOOK PROPOSED],real-person-parody-check
+EXT-ART-030,02_antagonists.md,Mayor Brightwell,Key-art portrait,"DOS-03 (card not readable here); passdown 4.4, 5.2",1,[LOOK PROPOSED],real-person-parody-check
 EXT-ART-031,02_antagonists.md,Evie Vance,Turnaround,"DOS-04 (card not readable here); passdown 4.3, 4.4, 5.2",1,[LOOK PROPOSED],
 EXT-ART-032,02_antagonists.md,Evie Vance,Expression sheet,"DOS-04 (card not readable here); passdown 4.3, 4.4, 5.2",1,[LOOK PROPOSED],
 EXT-ART-033,02_antagonists.md,Evie Vance,Outfit sheet,"DOS-04 (card not readable here); passdown 4.3, 4.4, 5.2",1,[LOOK PROPOSED],
@@ -235,218 +235,225 @@ EXT-ART-233,05_other_factions.md,2 Fast 2 Familia,Scene key art,"DOS-74 draft (G
 EXT-ART-234,05_other_factions.md,2 Fast 2 Familia,Crew-vehicle livery,"DOS-74 draft (Gate 10, unpublished); roster v3 DOM-01",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
 EXT-ART-235,05_other_factions.md,2 Fast 2 Familia,Crew-vehicle livery,"DOS-74 draft (Gate 10, unpublished); roster v3 JDM-23",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
 EXT-ART-236,05_other_factions.md,2 Fast 2 Familia,Crew-vehicle livery,"DOS-74 draft (Gate 10, unpublished); roster v3 JDM-04",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
-EXT-ART-237,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Lineup sheet,"XO-17 (originality bible A5 fail); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
-EXT-ART-238,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Emblem and colours sheet,"XO-17 (originality bible A5 fail); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
-EXT-ART-239,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Scene key art,"XO-17 (originality bible A5 fail); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
-EXT-ART-240,05_other_factions.md,The Iron Hogs MC,Lineup sheet,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-241,05_other_factions.md,The Iron Hogs MC,Emblem and colours sheet,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-242,05_other_factions.md,"Dwight Boyce, 'Robert'",Character portrait,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-243,05_other_factions.md,The Iron Hogs MC,Scene key art,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-244,05_other_factions.md,The Iron Hogs MC,Crew-vehicle livery,"DOS-75 draft (Gate 10, unpublished); roster v3 MOT-17",1,[LOOK PROPOSED],
-EXT-ART-245,05_other_factions.md,The Iron Hogs MC,Crew-vehicle livery,"DOS-75 draft (Gate 10, unpublished); roster v3 MOT-15",1,[LOOK PROPOSED],
-EXT-ART-246,05_other_factions.md,The Trailer Park,Lineup sheet,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-247,05_other_factions.md,The Trailer Park,Emblem and colours sheet,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-248,05_other_factions.md,Opal Tenney,Character portrait,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-249,05_other_factions.md,The Trailer Park,Location key art,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-250,05_other_factions.md,The Trailer Park,Crew-vehicle livery,"DOS-76 draft (Gate 10, unpublished); roster v3 SEA-38",1,[LOOK PROPOSED],
-EXT-ART-251,05_other_factions.md,The Billionaire Apex Club,Lineup sheet,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-252,05_other_factions.md,The Billionaire Apex Club,Emblem and colours sheet,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-253,05_other_factions.md,Honora Seddon,Character portrait,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-254,05_other_factions.md,The Billionaire Apex Club,Scene key art,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-255,05_other_factions.md,The Billionaire Apex Club,Crew-vehicle livery,"DOS-79 draft (Gate 10, unpublished); roster v3 SEA-03",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
-EXT-ART-256,05_other_factions.md,The Billionaire Apex Club,Crew-vehicle livery,"DOS-79 draft (Gate 10, unpublished); roster v3 AIR-07",1,[LOOK PROPOSED],
-EXT-ART-257,05_other_factions.md,The Copper Tweakers,Lineup sheet,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-258,05_other_factions.md,The Copper Tweakers,Emblem and colours sheet,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-259,05_other_factions.md,Delbert 'Fuse' Mayhew,Character portrait,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-260,05_other_factions.md,The Copper Tweakers,Scene key art,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-261,05_other_factions.md,The Copper Tweakers,Crew-vehicle livery,"DOS-80 draft (Gate 10, unpublished); roster v3 JDM-12",1,[LOOK PROPOSED],
-EXT-ART-262,05_other_factions.md,The Copper Tweakers,Crew-vehicle livery,"DOS-80 draft (Gate 10, unpublished); roster v3 IND-16",1,[LOOK PROPOSED],
-EXT-ART-263,05_other_factions.md,The LARPers,Lineup sheet,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-264,05_other_factions.md,The LARPers,Emblem and colours sheet,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-265,05_other_factions.md,"Norman Kettleby, the Seneschal",Character portrait,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-266,05_other_factions.md,The LARPers,Location key art,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-267,05_other_factions.md,The Rugpull Boyz,Lineup sheet,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-268,05_other_factions.md,The Rugpull Boyz,Emblem and colours sheet,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-269,05_other_factions.md,Kyler Dunmore,Character portrait,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-270,05_other_factions.md,The Rugpull Boyz,Scene key art,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-271,05_other_factions.md,The Rugpull Boyz,Crew-vehicle livery,"DOS-82 draft (Gate 10, unpublished); roster v3 EUR-08",1,[LOOK PROPOSED],
-EXT-ART-272,05_other_factions.md,Alpha Swole,Lineup sheet,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-273,05_other_factions.md,Alpha Swole,Emblem and colours sheet,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-274,05_other_factions.md,Jarrod Bixler,Character portrait,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-275,05_other_factions.md,Alpha Swole,Scene key art,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-276,05_other_factions.md,The Iron Cradle Scrappers,Lineup sheet,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-277,05_other_factions.md,The Iron Cradle Scrappers,Emblem and colours sheet,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-278,05_other_factions.md,Eamon Grogan,Character portrait,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-279,05_other_factions.md,The Iron Cradle Scrappers,Location key art,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-280,05_other_factions.md,The Iron Cradle Scrappers,Crew-vehicle livery,"DOS-84 draft (Gate 10, unpublished); roster v3 IND-20",1,[LOOK PROPOSED],
-EXT-ART-281,05_other_factions.md,The racing crews,Lineup sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-282,05_other_factions.md,The racing crews,Emblem and colours sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-283,05_other_factions.md,Hazel 'Plow' Gentry,Character portrait,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-284,05_other_factions.md,The racing crews,Scene key art,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-285,05_other_factions.md,The racing crews,Crew-vehicle livery,"DOS-85 draft (Gate 10, unpublished); roster v3 MOT-19",1,[LOOK PROPOSED],
-EXT-ART-286,05_other_factions.md,The racing crews,Crew-vehicle livery,"DOS-85 draft (Gate 10, unpublished); roster v3 MOT-01",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
-EXT-ART-287,05_other_factions.md,The Purse-Head Moms,Lineup sheet,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
-EXT-ART-288,05_other_factions.md,The Purse-Head Moms,Emblem and colours sheet,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
-EXT-ART-289,05_other_factions.md,"Sloane Ridgeway, the Chair",Character portrait,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
-EXT-ART-290,05_other_factions.md,The Purse-Head Moms,Scene key art,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
-EXT-ART-291,05_other_factions.md,The Purse-Head Moms,Crew-vehicle livery,"DOS-77 draft (Gate 10, unpublished); roster v3 DOM-06",1,[LOOK PROPOSED],
-EXT-ART-292,05_other_factions.md,Las Tóxicas,Lineup sheet,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-293,05_other_factions.md,Las Tóxicas,Emblem and colours sheet,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-294,05_other_factions.md,Noelle 'Mink' Thibodeaux,Character portrait,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-295,05_other_factions.md,Las Tóxicas,Location key art,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-296,05_other_factions.md,Las Tóxicas,Crew-vehicle livery,"DOS-78 draft (Gate 10, unpublished); roster v3 JDM-07",1,[LOOK PROPOSED],
-EXT-ART-297,05_other_factions.md,Las Tóxicas,Crew-vehicle livery,"DOS-78 draft (Gate 10, unpublished); roster v3 SEA-08",1,[LOOK PROPOSED],
-EXT-ART-298,05_other_factions.md,Troop 66,Lineup sheet,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
-EXT-ART-299,05_other_factions.md,Troop 66,Emblem and colours sheet,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
-EXT-ART-300,05_other_factions.md,"Ada Kimbrough, 'Top Seller'",Character portrait,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],"minor: age-appropriate, no weapons, neutral pose"
-EXT-ART-301,05_other_factions.md,Troop 66,Scene key art,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],"minor: staging menace only, no weapons, no real scouting marks"
-EXT-ART-302,05_other_factions.md,Troop 66,Location key art,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
-EXT-ART-303,05_other_factions.md,Troop 66,Crew-vehicle livery,"DOS-86 draft (Gate 10, unpublished); roster v3 MOT-20",1,[LOOK PROPOSED],
-EXT-ART-304,05_other_factions.md,Bates Corporate Security,Lineup sheet,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
-EXT-ART-305,05_other_factions.md,Bates Corporate Security,Emblem and colours sheet,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
-EXT-ART-306,05_other_factions.md,"Dagmar Holm, 'the Handler'",Character portrait,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
-EXT-ART-307,05_other_factions.md,Bates Corporate Security,Scene key art,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
-EXT-ART-308,05_other_factions.md,Bates Corporate Security,Crew-vehicle livery,"DOS-87 draft (Gate 10, unpublished); roster v3 AIR-24",1,[LOOK PROPOSED],
-EXT-ART-309,05_other_factions.md,Dre's old-label crew,Lineup sheet,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-310,05_other_factions.md,Dre's old-label crew,Emblem and colours sheet,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-311,05_other_factions.md,Dre's old-label crew,Scene key art,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-312,05_other_factions.md,The label,Lineup sheet,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-313,05_other_factions.md,The label,Emblem and colours sheet,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-314,05_other_factions.md,The label,Location key art,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-315,05_other_factions.md,The label,Crew-vehicle livery,"DOS-89 draft (Gate 10, unpublished); roster v3 SVC-01",1,[LOOK PROPOSED],
-EXT-ART-316,05_other_factions.md,First Fortuna Trust,Lineup sheet,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-317,05_other_factions.md,First Fortuna Trust,Emblem and colours sheet,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-318,05_other_factions.md,First Fortuna Trust,Location key art,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
-EXT-ART-319,05_other_factions.md,The Annex,Lineup sheet,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
-EXT-ART-320,05_other_factions.md,The Annex,Emblem and colours sheet,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
-EXT-ART-321,05_other_factions.md,The Annex,Location key art,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
-EXT-ART-322,05_other_factions.md,The Annex,Crew-vehicle livery,"DOS-91 draft (Gate 10, unpublished); roster v3 SEA-17",1,[LOOK PROPOSED],
-EXT-ART-323,05_other_factions.md,The 4th Reich Chrononauts,Lineup sheet,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
-EXT-ART-324,05_other_factions.md,The 4th Reich Chrononauts,Emblem and colours sheet,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
-EXT-ART-325,05_other_factions.md,The 4th Reich Chrononauts,Scene key art,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
-EXT-ART-326,05_other_factions.md,The 4th Reich Chrononauts,Crew-vehicle livery,GDD Era 2 factions; roster v3 AIR-25; roster v3 AIR-25,2,[LOOK PROPOSED],
-EXT-ART-327,05_other_factions.md,The Lab Coat Cabal,Lineup sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-328,05_other_factions.md,The Lab Coat Cabal,Emblem and colours sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-329,05_other_factions.md,The Lab Coat Cabal,Location key art,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-330,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Lineup sheet,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
-EXT-ART-331,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Emblem and colours sheet,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
-EXT-ART-332,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Scene key art,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
-EXT-ART-333,05_other_factions.md,The Disguised Aliens,Lineup sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-334,05_other_factions.md,The Disguised Aliens,Emblem and colours sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-335,05_other_factions.md,The Disguised Aliens,Scene key art,GDD Era 2 factions,2,[LOOK PROPOSED],
-EXT-ART-336,05_other_factions.md,The Brain-Link followers,Lineup sheet,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
-EXT-ART-337,05_other_factions.md,The Brain-Link followers,Emblem and colours sheet,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
-EXT-ART-338,05_other_factions.md,The Brain-Link followers,Scene key art,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
-EXT-ART-339,06_world_bosses.md,Barnacle Davey,Regeneration of existing sheet,C.14; concept_art/world_bosses/barnacle_davey_ghost_pirate.png,2,[CANON look],likeness-fail: A5 (see [PROPOSAL] rebuild below)
-EXT-ART-340,06_world_bosses.md,Escaped Velociraptor,Regeneration of existing sheet,C.14; concept_art/world_bosses/reserve_raptor_shock_collar.png,2,[CANON look],likeness-fail: A5 (see [PROPOSAL] rebuild below)
-EXT-ART-341,06_world_bosses.md,The Megalodon,Regeneration of existing sheet,C.14; concept_art/world_bosses/megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-342,06_world_bosses.md,Mutant Toad (purple),Regeneration of existing sheet,C.14; concept_art/world_bosses/mutant_toad_purple_staff.png,2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
-EXT-ART-343,06_world_bosses.md,Mutant Toad (orange),Regeneration of existing sheet,C.14; concept_art/world_bosses/mutant_toad_orange_nunchaku.png,2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
-EXT-ART-344,06_world_bosses.md,Mutant Toad (blue),Regeneration of existing sheet,C.14; concept_art/world_bosses/mutant_toad_blue_katanas.png,2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
-EXT-ART-345,06_world_bosses.md,Mutant Toad (red),Regeneration of existing sheet,C.14; concept_art/world_bosses/mutant_toad_red_sai.png,2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
-EXT-ART-346,06_world_bosses.md,Barnacle Davey (rebuild),Creature sheet,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
-EXT-ART-347,06_world_bosses.md,Barnacle Davey (rebuild),Lair key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
-EXT-ART-348,06_world_bosses.md,Barnacle Davey (rebuild),Fight key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
-EXT-ART-349,06_world_bosses.md,Barnacle Davey (rebuild),Trophy-mount view,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
-EXT-ART-350,06_world_bosses.md,Escaped Velociraptor (rebuild),Creature sheet,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
-EXT-ART-351,06_world_bosses.md,Escaped Velociraptor (rebuild),Lair key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
-EXT-ART-352,06_world_bosses.md,Escaped Velociraptor (rebuild),Fight key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
-EXT-ART-353,06_world_bosses.md,Escaped Velociraptor (rebuild),Trophy-mount view,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
-EXT-ART-354,06_world_bosses.md,Escaped Velociraptor (rebuild),Trophy-mount view (full body),C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
-EXT-ART-355,06_world_bosses.md,The Gaff,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-356,06_world_bosses.md,Old Lantern,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-357,06_world_bosses.md,Wet Nurse,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-358,06_world_bosses.md,The Mute,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-359,06_world_bosses.md,The Plague Sensei,Creature sheet,SB-014; C.14,2,[LOOK PROPOSED],
-EXT-ART-360,06_world_bosses.md,The Brood and the Plague Sensei,Group sheet,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-361,06_world_bosses.md,The Brood and the Plague Sensei,Lair key art,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-362,06_world_bosses.md,The Brood and the Plague Sensei,Fight key art,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-363,06_world_bosses.md,The Brood and the Plague Sensei,Trophy-mount view,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
-EXT-ART-364,06_world_bosses.md,The Man-Eating Bengal Tiger,Creature sheet,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
-EXT-ART-365,06_world_bosses.md,The Man-Eating Bengal Tiger,Lair key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
-EXT-ART-366,06_world_bosses.md,The Man-Eating Bengal Tiger,Fight key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
-EXT-ART-367,06_world_bosses.md,The Man-Eating Bengal Tiger,Trophy-mount view,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
-EXT-ART-368,06_world_bosses.md,The Man-Eating Bengal Tiger,Trophy-mount view (full body),C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
-EXT-ART-369,06_world_bosses.md,The Nosferatu,Creature sheet,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
-EXT-ART-370,06_world_bosses.md,The Nosferatu,Lair key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
-EXT-ART-371,06_world_bosses.md,The Nosferatu,Fight key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
-EXT-ART-372,06_world_bosses.md,The Nosferatu,Trophy-mount view,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
-EXT-ART-373,06_world_bosses.md,The Nosferatu,Trophy-mount view (full body),C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
-EXT-ART-374,06_world_bosses.md,Mister Merriment,Creature sheet,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-375,06_world_bosses.md,Mister Merriment,Lair key art,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-376,06_world_bosses.md,Mister Merriment,Fight key art,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-377,06_world_bosses.md,Mister Merriment,Trophy-mount view,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-378,06_world_bosses.md,Mister Merriment,Trophy-mount view (full body),C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-379,06_world_bosses.md,Old Wallace,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-380,06_world_bosses.md,Old Wallace,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-381,06_world_bosses.md,Old Wallace,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-382,06_world_bosses.md,Old Wallace,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-383,06_world_bosses.md,Old Wallace,Trophy-mount view (full body),C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-384,06_world_bosses.md,The 35-ft Albino Sewer Croc,Creature sheet,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-385,06_world_bosses.md,The 35-ft Albino Sewer Croc,Lair key art,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-386,06_world_bosses.md,The 35-ft Albino Sewer Croc,Fight key art,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-387,06_world_bosses.md,The 35-ft Albino Sewer Croc,Trophy-mount view,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-388,06_world_bosses.md,The 35-ft Albino Sewer Croc,Trophy-mount view (full body),C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-389,06_world_bosses.md,The Maelstrom kraken,Creature sheet,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
-EXT-ART-390,06_world_bosses.md,The Maelstrom kraken,Lair key art,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
-EXT-ART-391,06_world_bosses.md,The Maelstrom kraken,Fight key art,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
-EXT-ART-392,06_world_bosses.md,The Maelstrom kraken,Trophy-mount view,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
-EXT-ART-393,06_world_bosses.md,The Maelstrom kraken,Trophy-mount view (full body),C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
-EXT-ART-394,06_world_bosses.md,The Megalodon,Creature sheet,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-395,06_world_bosses.md,The Megalodon,Lair key art,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-396,06_world_bosses.md,The Megalodon,Fight key art,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-397,06_world_bosses.md,The Megalodon,Trophy-mount view,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-398,06_world_bosses.md,The Megalodon,Trophy-mount view (full body),C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
-EXT-ART-399,06_world_bosses.md,The Crater Sappers,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-400,06_world_bosses.md,The Crater Sappers,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-401,06_world_bosses.md,The Crater Sappers,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-402,06_world_bosses.md,The Crater Sappers,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-403,06_world_bosses.md,The Crater Sappers,Trophy-mount view (full body),C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-404,06_world_bosses.md,The Trillionaire Wolfman,Creature sheet,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-405,06_world_bosses.md,The Trillionaire Wolfman,Lair key art,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-406,06_world_bosses.md,The Trillionaire Wolfman,Fight key art,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-407,06_world_bosses.md,The Trillionaire Wolfman,Trophy-mount view,C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-408,06_world_bosses.md,The Trillionaire Wolfman,Trophy-mount view (full body),C.14 (Tier II),2,[LOOK PROPOSED],
-EXT-ART-409,06_world_bosses.md,The Slurry,Creature sheet,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
-EXT-ART-410,06_world_bosses.md,The Slurry,Lair key art,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
-EXT-ART-411,06_world_bosses.md,The Slurry,Fight key art,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
-EXT-ART-412,06_world_bosses.md,The Slurry,Trophy-mount view,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
-EXT-ART-413,06_world_bosses.md,Glass-Eyes,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-414,06_world_bosses.md,Glass-Eyes,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-415,06_world_bosses.md,Glass-Eyes,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-416,06_world_bosses.md,Glass-Eyes,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
-EXT-ART-417,06_world_bosses.md,Kuthulu,Creature sheet,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
-EXT-ART-418,06_world_bosses.md,Kuthulu,Lair key art,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
-EXT-ART-419,06_world_bosses.md,Kuthulu,Fight key art,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
-EXT-ART-420,06_world_bosses.md,Kuthulu,Trophy-mount view,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
-EXT-ART-421,06_world_bosses.md,The R-800 (Krane's endoskeleton),Creature sheet,C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; era-turn
-EXT-ART-422,06_world_bosses.md,The R-800 (Krane's endoskeleton),Trophy-mount view,C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; era-turn
-EXT-ART-423,06_world_bosses.md,The R-800 (Krane's endoskeleton),Trophy-mount view (full body),C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; era-turn
-EXT-ART-424,06_world_bosses.md,The Pylon Moth,Creature sheet,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
-EXT-ART-425,06_world_bosses.md,The Pylon Moth,Lair key art,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
-EXT-ART-426,06_world_bosses.md,The Pylon Moth,Fight key art,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
-EXT-ART-427,06_world_bosses.md,The Pylon Moth,Trophy-mount view,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
-EXT-ART-428,06_world_bosses.md,The Salt Wyrm,Creature sheet,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
-EXT-ART-429,06_world_bosses.md,The Salt Wyrm,Lair key art,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
-EXT-ART-430,06_world_bosses.md,The Salt Wyrm,Fight key art,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
-EXT-ART-431,06_world_bosses.md,The Salt Wyrm,Trophy-mount view,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
-EXT-ART-432,06_world_bosses.md,The Rougarou,Creature sheet,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-433,06_world_bosses.md,The Rougarou,Lair key art,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-434,06_world_bosses.md,The Rougarou,Fight key art,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-435,06_world_bosses.md,The Rougarou,Trophy-mount view,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-436,06_world_bosses.md,The Goat-Sucker,Creature sheet,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-437,06_world_bosses.md,The Goat-Sucker,Lair key art,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-438,06_world_bosses.md,The Goat-Sucker,Fight key art,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-439,06_world_bosses.md,The Goat-Sucker,Trophy-mount view,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-440,06_world_bosses.md,Big Hairy,Creature sheet,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-441,06_world_bosses.md,Big Hairy,Lair key art,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-442,06_world_bosses.md,Big Hairy,Fight key art,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-443,06_world_bosses.md,Big Hairy,Trophy-mount view,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
-EXT-ART-444,06_world_bosses.md,The Bates Chimera,Creature sheet,SB-013 (Tier III),2,[LOOK PROPOSED],
-EXT-ART-445,06_world_bosses.md,The Bates Chimera,Lair key art,SB-013 (Tier III),2,[LOOK PROPOSED],
-EXT-ART-446,06_world_bosses.md,The Bates Chimera,Fight key art,SB-013 (Tier III),2,[LOOK PROPOSED],
-EXT-ART-447,06_world_bosses.md,The Bates Chimera,Trophy-mount view,SB-013 (Tier III),2,[LOOK PROPOSED],
-EXT-ART-448,06_world_bosses.md,The Dredge,Creature sheet,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
-EXT-ART-449,06_world_bosses.md,The Dredge,Lair key art,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
-EXT-ART-450,06_world_bosses.md,The Dredge,Fight key art,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
-EXT-ART-451,06_world_bosses.md,The Dredge,Trophy-mount view,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
+EXT-ART-237,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Lineup sheet,"XO-17 proposal (originality bible); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
+EXT-ART-238,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Emblem and colours sheet,"XO-17 proposal (originality bible); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
+EXT-ART-239,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Scene key art,"XO-17 proposal (originality bible); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
+EXT-ART-240,05_other_factions.md,Familia Floor It (proposal for 2 Fast 2 Familia),Scene key art,"XO-17 proposal (originality bible); DOS-74 draft (Gate 10, unpublished)",1,[PROPOSAL],proposal: XO-17 likeness rebuild; adults only
+EXT-ART-241,05_other_factions.md,The Iron Hogs MC,Lineup sheet,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-242,05_other_factions.md,The Iron Hogs MC,Emblem and colours sheet,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-243,05_other_factions.md,"Dwight Boyce, 'Robert'",Character portrait,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-244,05_other_factions.md,The Iron Hogs MC,Scene key art,"DOS-75 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-245,05_other_factions.md,The Iron Hogs MC,Crew-vehicle livery,"DOS-75 draft (Gate 10, unpublished); roster v3 MOT-17",1,[LOOK PROPOSED],
+EXT-ART-246,05_other_factions.md,The Iron Hogs MC,Crew-vehicle livery,"DOS-75 draft (Gate 10, unpublished); roster v3 MOT-15",1,[LOOK PROPOSED],
+EXT-ART-247,05_other_factions.md,The Trailer Park,Lineup sheet,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-248,05_other_factions.md,The Trailer Park,Emblem and colours sheet,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-249,05_other_factions.md,Opal Tenney,Character portrait,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-250,05_other_factions.md,The Trailer Park,Location key art,"DOS-76 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-251,05_other_factions.md,The Trailer Park,Crew-vehicle livery,"DOS-76 draft (Gate 10, unpublished); roster v3 SEA-38",1,[LOOK PROPOSED],
+EXT-ART-252,05_other_factions.md,The Billionaire Apex Club,Lineup sheet,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-253,05_other_factions.md,The Billionaire Apex Club,Emblem and colours sheet,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-254,05_other_factions.md,Honora Seddon,Character portrait,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-255,05_other_factions.md,The Billionaire Apex Club,Scene key art,"DOS-79 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-256,05_other_factions.md,The Billionaire Apex Club,Crew-vehicle livery,"DOS-79 draft (Gate 10, unpublished); roster v3 SEA-03",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
+EXT-ART-257,05_other_factions.md,The Billionaire Apex Club,Crew-vehicle livery,"DOS-79 draft (Gate 10, unpublished); roster v3 AIR-07",1,[LOOK PROPOSED],
+EXT-ART-258,05_other_factions.md,The Copper Tweakers,Lineup sheet,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-259,05_other_factions.md,The Copper Tweakers,Emblem and colours sheet,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-260,05_other_factions.md,Delbert 'Fuse' Mayhew,Character portrait,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-261,05_other_factions.md,The Copper Tweakers,Scene key art,"DOS-80 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-262,05_other_factions.md,The Copper Tweakers,Crew-vehicle livery,"DOS-80 draft (Gate 10, unpublished); roster v3 JDM-12",1,[LOOK PROPOSED],
+EXT-ART-263,05_other_factions.md,The Copper Tweakers,Crew-vehicle livery,"DOS-80 draft (Gate 10, unpublished); roster v3 IND-16",1,[LOOK PROPOSED],
+EXT-ART-264,05_other_factions.md,The LARPers,Lineup sheet,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-265,05_other_factions.md,The LARPers,Emblem and colours sheet,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-266,05_other_factions.md,"Norman Kettleby, the Seneschal",Character portrait,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-267,05_other_factions.md,The LARPers,Location key art,"DOS-81 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-268,05_other_factions.md,The Rugpull Boyz,Lineup sheet,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-269,05_other_factions.md,The Rugpull Boyz,Emblem and colours sheet,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-270,05_other_factions.md,Kyler Dunmore,Character portrait,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-271,05_other_factions.md,The Rugpull Boyz,Scene key art,"DOS-82 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-272,05_other_factions.md,The Rugpull Boyz,Crew-vehicle livery,"DOS-82 draft (Gate 10, unpublished); roster v3 EUR-08",1,[LOOK PROPOSED],
+EXT-ART-273,05_other_factions.md,Alpha Swole,Lineup sheet,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-274,05_other_factions.md,Alpha Swole,Emblem and colours sheet,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-275,05_other_factions.md,Jarrod Bixler,Character portrait,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-276,05_other_factions.md,Alpha Swole,Scene key art,"DOS-83 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-277,05_other_factions.md,The Iron Cradle Scrappers,Lineup sheet,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-278,05_other_factions.md,The Iron Cradle Scrappers,Emblem and colours sheet,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-279,05_other_factions.md,Eamon Grogan,Character portrait,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-280,05_other_factions.md,The Iron Cradle Scrappers,Location key art,"DOS-84 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-281,05_other_factions.md,The Iron Cradle Scrappers,Crew-vehicle livery,"DOS-84 draft (Gate 10, unpublished); roster v3 IND-20",1,[LOOK PROPOSED],
+EXT-ART-282,05_other_factions.md,The racing crews,Lineup sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-283,05_other_factions.md,The racing crews,Emblem and colours sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-284,05_other_factions.md,Hazel 'Plow' Gentry,Character portrait,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-285,05_other_factions.md,The racing crews,Scene key art,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-286,05_other_factions.md,The racing crews,Crew-vehicle livery,"DOS-85 draft (Gate 10, unpublished); roster v3 MOT-19",1,[LOOK PROPOSED],
+EXT-ART-287,05_other_factions.md,The racing crews,Crew-vehicle livery,"DOS-85 draft (Gate 10, unpublished); roster v3 MOT-01",1,[LOOK PROPOSED],roster-name-real-word: named by ID and kind
+EXT-ART-288,05_other_factions.md,The Manbun E-Bike Gang,Lineup sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-289,05_other_factions.md,The Manbun E-Bike Gang,Emblem and colours sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-290,05_other_factions.md,Redline,Lineup sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-291,05_other_factions.md,Redline,Emblem and colours sheet,"DOS-85 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-292,05_other_factions.md,The Purse-Head Moms,Lineup sheet,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
+EXT-ART-293,05_other_factions.md,The Purse-Head Moms,Emblem and colours sheet,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
+EXT-ART-294,05_other_factions.md,"Sloane Ridgeway, the Chair",Character portrait,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
+EXT-ART-295,05_other_factions.md,The Purse-Head Moms,Scene key art,"DOS-77 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: adults only in every image; no children near the guns
+EXT-ART-296,05_other_factions.md,The Purse-Head Moms,Crew-vehicle livery,"DOS-77 draft (Gate 10, unpublished); roster v3 DOM-06",1,[LOOK PROPOSED],
+EXT-ART-297,05_other_factions.md,Las Tóxicas,Lineup sheet,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-298,05_other_factions.md,Las Tóxicas,Emblem and colours sheet,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-299,05_other_factions.md,Noelle 'Mink' Thibodeaux,Character portrait,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-300,05_other_factions.md,Las Tóxicas,Location key art,"DOS-78 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-301,05_other_factions.md,Las Tóxicas,Crew-vehicle livery,"DOS-78 draft (Gate 10, unpublished); roster v3 JDM-07",1,[LOOK PROPOSED],
+EXT-ART-302,05_other_factions.md,Las Tóxicas,Crew-vehicle livery,"DOS-78 draft (Gate 10, unpublished); roster v3 SEA-08",1,[LOOK PROPOSED],
+EXT-ART-303,05_other_factions.md,Troop 66,Lineup sheet,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
+EXT-ART-304,05_other_factions.md,Troop 66,Emblem and colours sheet,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
+EXT-ART-305,05_other_factions.md,"Ada Kimbrough, 'Top Seller'",Character portrait,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],"minor: age-appropriate, no weapons, neutral pose"
+EXT-ART-306,05_other_factions.md,Troop 66,Scene key art,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],"minor: staging menace only, no weapons, no real scouting marks"
+EXT-ART-307,05_other_factions.md,Troop 66,Location key art,"DOS-86 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],minor: Troop 66 hard limits
+EXT-ART-308,05_other_factions.md,Troop 66,Crew-vehicle livery,"DOS-86 draft (Gate 10, unpublished); roster v3 MOT-20",1,[LOOK PROPOSED],
+EXT-ART-309,05_other_factions.md,Bates Corporate Security,Lineup sheet,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
+EXT-ART-310,05_other_factions.md,Bates Corporate Security,Emblem and colours sheet,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
+EXT-ART-311,05_other_factions.md,"Dagmar Holm, 'the Handler'",Character portrait,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
+EXT-ART-312,05_other_factions.md,Bates Corporate Security,Scene key art,"DOS-87 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],era1-tech-ceiling: present-day quadruped robots and drones only
+EXT-ART-313,05_other_factions.md,Bates Corporate Security,Crew-vehicle livery,"DOS-87 draft (Gate 10, unpublished); roster v3 AIR-24",1,[LOOK PROPOSED],
+EXT-ART-314,05_other_factions.md,Dre's old-label crew,Lineup sheet,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-315,05_other_factions.md,Dre's old-label crew,Emblem and colours sheet,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-316,05_other_factions.md,Dre's old-label crew,Scene key art,"DOS-88 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-317,05_other_factions.md,The label,Lineup sheet,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-318,05_other_factions.md,The label,Emblem and colours sheet,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-319,05_other_factions.md,The label,Location key art,"DOS-89 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-320,05_other_factions.md,The label,Crew-vehicle livery,"DOS-89 draft (Gate 10, unpublished); roster v3 SVC-01",1,[LOOK PROPOSED],
+EXT-ART-321,05_other_factions.md,First Fortuna Trust,Lineup sheet,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-322,05_other_factions.md,First Fortuna Trust,Emblem and colours sheet,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-323,05_other_factions.md,First Fortuna Trust,Location key art,"DOS-90 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],
+EXT-ART-324,05_other_factions.md,The Annex,Lineup sheet,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
+EXT-ART-325,05_other_factions.md,The Annex,Emblem and colours sheet,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
+EXT-ART-326,05_other_factions.md,The Annex,Location key art,"DOS-91 draft (Gate 10, unpublished)",1,[LOOK PROPOSED],hard-limit: no real prison-gang symbols
+EXT-ART-327,05_other_factions.md,The Annex,Crew-vehicle livery,"DOS-91 draft (Gate 10, unpublished); roster v3 SEA-17",1,[LOOK PROPOSED],
+EXT-ART-328,05_other_factions.md,The 4th Reich Chrononauts,Lineup sheet,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
+EXT-ART-329,05_other_factions.md,The 4th Reich Chrononauts,Emblem and colours sheet,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
+EXT-ART-330,05_other_factions.md,The 4th Reich Chrononauts,Scene key art,GDD Era 2 factions; roster v3 AIR-25,2,[LOOK PROPOSED],hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only
+EXT-ART-331,05_other_factions.md,The 4th Reich Chrononauts,Crew-vehicle livery,GDD Era 2 factions; roster v3 AIR-25; roster v3 AIR-25,2,[LOOK PROPOSED],
+EXT-ART-332,05_other_factions.md,The Lab Coat Cabal,Lineup sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-333,05_other_factions.md,The Lab Coat Cabal,Emblem and colours sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-334,05_other_factions.md,The Lab Coat Cabal,Location key art,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-335,05_other_factions.md,The Men In Suits,Lineup sheet,"GDD Era 2 factions; C.1, C.14",2,[LOOK PROPOSED],canon name kept; look avoids the film calling cards (XO-36 open)
+EXT-ART-336,05_other_factions.md,The Men In Suits,Emblem and colours sheet,"GDD Era 2 factions; C.1, C.14",2,[LOOK PROPOSED],canon name kept; look avoids the film calling cards (XO-36 open)
+EXT-ART-337,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Lineup sheet,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
+EXT-ART-338,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Emblem and colours sheet,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
+EXT-ART-339,05_other_factions.md,The Quiet Office (proposal for the Men In Suits),Scene key art,XO-36 (originality bible A5); GDD Era 2 factions,2,[PROPOSAL],proposal: XO-36 likeness rebuild
+EXT-ART-340,05_other_factions.md,The Disguised Aliens,Lineup sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-341,05_other_factions.md,The Disguised Aliens,Emblem and colours sheet,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-342,05_other_factions.md,The Disguised Aliens,Scene key art,GDD Era 2 factions,2,[LOOK PROPOSED],
+EXT-ART-343,05_other_factions.md,The Brain-Link followers,Lineup sheet,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
+EXT-ART-344,05_other_factions.md,The Brain-Link followers,Emblem and colours sheet,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
+EXT-ART-345,05_other_factions.md,The Brain-Link followers,Scene key art,GDD Era 2 factions; DOC-04 19.5,2,[LOOK PROPOSED],
+EXT-ART-346,06_world_bosses.md,Barnacle Davey,Regeneration of existing sheet,"C.14; concept_art/world_bosses/barnacle_davey_ghost_pirate.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 (see [PROPOSAL] rebuild below)
+EXT-ART-347,06_world_bosses.md,Escaped Velociraptor,Regeneration of existing sheet,"C.14; concept_art/world_bosses/reserve_raptor_shock_collar.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 (see [PROPOSAL] rebuild below)
+EXT-ART-348,06_world_bosses.md,The Megalodon,Regeneration of existing sheet,C.14; concept_art/world_bosses/megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-349,06_world_bosses.md,Mutant Toad (purple),Regeneration of existing sheet,"C.14; concept_art/world_bosses/mutant_toad_purple_staff.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
+EXT-ART-350,06_world_bosses.md,Mutant Toad (orange),Regeneration of existing sheet,"C.14; concept_art/world_bosses/mutant_toad_orange_nunchaku.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
+EXT-ART-351,06_world_bosses.md,Mutant Toad (blue),Regeneration of existing sheet,"C.14; concept_art/world_bosses/mutant_toad_blue_katanas.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
+EXT-ART-352,06_world_bosses.md,Mutant Toad (red),Regeneration of existing sheet,"C.14; concept_art/world_bosses/mutant_toad_red_sai.png; fails A5: reference only, do not render for production",2,[CANON look],likeness-fail: A5 four coloured-bandana shinobi toads; superseded by the Brood (XO-03)
+EXT-ART-353,06_world_bosses.md,Barnacle Davey (rebuild),Creature sheet,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
+EXT-ART-354,06_world_bosses.md,Barnacle Davey (rebuild),Lair key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
+EXT-ART-355,06_world_bosses.md,Barnacle Davey (rebuild),Fight key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
+EXT-ART-356,06_world_bosses.md,Barnacle Davey (rebuild),Trophy-mount view,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild
+EXT-ART-357,06_world_bosses.md,Escaped Velociraptor (rebuild),Creature sheet,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
+EXT-ART-358,06_world_bosses.md,Escaped Velociraptor (rebuild),Lair key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
+EXT-ART-359,06_world_bosses.md,Escaped Velociraptor (rebuild),Fight key art,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
+EXT-ART-360,06_world_bosses.md,Escaped Velociraptor (rebuild),Trophy-mount view,C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
+EXT-ART-361,06_world_bosses.md,Escaped Velociraptor (rebuild),Trophy-mount view (full body),C.14; originality bible A5 / R-1 rebuild,2,[PROPOSAL],proposal: A5 rebuild; contradiction: GDD pack of three vs single
+EXT-ART-362,06_world_bosses.md,The Gaff,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-363,06_world_bosses.md,Old Lantern,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-364,06_world_bosses.md,Wet Nurse,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-365,06_world_bosses.md,The Mute,Creature sheet,SB-014; XO-03,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-366,06_world_bosses.md,The Plague Sensei,Creature sheet,SB-014; C.14,2,[LOOK PROPOSED],
+EXT-ART-367,06_world_bosses.md,The Brood and the Plague Sensei,Group sheet,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-368,06_world_bosses.md,The Brood and the Plague Sensei,Lair key art,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-369,06_world_bosses.md,The Brood and the Plague Sensei,Fight key art,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-370,06_world_bosses.md,The Brood and the Plague Sensei,Trophy-mount view,SB-014; XO-03; C.14,2,[LOOK PROPOSED],proposal-name: XO-03 Brood
+EXT-ART-371,06_world_bosses.md,The Man-Eating Bengal Tiger,Creature sheet,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
+EXT-ART-372,06_world_bosses.md,The Man-Eating Bengal Tiger,Lair key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
+EXT-ART-373,06_world_bosses.md,The Man-Eating Bengal Tiger,Fight key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
+EXT-ART-374,06_world_bosses.md,The Man-Eating Bengal Tiger,Trophy-mount view,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
+EXT-ART-375,06_world_bosses.md,The Man-Eating Bengal Tiger,Trophy-mount view (full body),C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],
+EXT-ART-376,06_world_bosses.md,The Nosferatu,Creature sheet,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
+EXT-ART-377,06_world_bosses.md,The Nosferatu,Lair key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
+EXT-ART-378,06_world_bosses.md,The Nosferatu,Fight key art,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
+EXT-ART-379,06_world_bosses.md,The Nosferatu,Trophy-mount view,C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
+EXT-ART-380,06_world_bosses.md,The Nosferatu,Trophy-mount view (full body),C.14 (Tier I); GDD section 6,2,[LOOK PROPOSED],cleared: Nosferatu public domain
+EXT-ART-381,06_world_bosses.md,Mister Merriment,Creature sheet,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-382,06_world_bosses.md,Mister Merriment,Lair key art,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-383,06_world_bosses.md,Mister Merriment,Fight key art,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-384,06_world_bosses.md,Mister Merriment,Trophy-mount view,C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-385,06_world_bosses.md,Mister Merriment,Trophy-mount view (full body),C.14 (Tier I); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-386,06_world_bosses.md,Old Wallace,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-387,06_world_bosses.md,Old Wallace,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-388,06_world_bosses.md,Old Wallace,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-389,06_world_bosses.md,Old Wallace,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-390,06_world_bosses.md,Old Wallace,Trophy-mount view (full body),C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-391,06_world_bosses.md,The 35-ft Albino Sewer Croc,Creature sheet,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-392,06_world_bosses.md,The 35-ft Albino Sewer Croc,Lair key art,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-393,06_world_bosses.md,The 35-ft Albino Sewer Croc,Fight key art,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-394,06_world_bosses.md,The 35-ft Albino Sewer Croc,Trophy-mount view,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-395,06_world_bosses.md,The 35-ft Albino Sewer Croc,Trophy-mount view (full body),C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-396,06_world_bosses.md,The Maelstrom kraken,Creature sheet,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
+EXT-ART-397,06_world_bosses.md,The Maelstrom kraken,Lair key art,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
+EXT-ART-398,06_world_bosses.md,The Maelstrom kraken,Fight key art,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
+EXT-ART-399,06_world_bosses.md,The Maelstrom kraken,Trophy-mount view,C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
+EXT-ART-400,06_world_bosses.md,The Maelstrom kraken,Trophy-mount view (full body),C.14 (Tier III); label rule,2,[LOOK PROPOSED],"naming: label rule, named by kind"
+EXT-ART-401,06_world_bosses.md,The Megalodon,Creature sheet,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-402,06_world_bosses.md,The Megalodon,Lair key art,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-403,06_world_bosses.md,The Megalodon,Fight key art,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-404,06_world_bosses.md,The Megalodon,Trophy-mount view,C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-405,06_world_bosses.md,The Megalodon,Trophy-mount view (full body),C.14 (Tier III); megalodon_harbour_breach.png,2,[CANON look],
+EXT-ART-406,06_world_bosses.md,The Crater Sappers,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-407,06_world_bosses.md,The Crater Sappers,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-408,06_world_bosses.md,The Crater Sappers,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-409,06_world_bosses.md,The Crater Sappers,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-410,06_world_bosses.md,The Crater Sappers,Trophy-mount view (full body),C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-411,06_world_bosses.md,The Trillionaire Wolfman,Creature sheet,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-412,06_world_bosses.md,The Trillionaire Wolfman,Lair key art,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-413,06_world_bosses.md,The Trillionaire Wolfman,Fight key art,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-414,06_world_bosses.md,The Trillionaire Wolfman,Trophy-mount view,C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-415,06_world_bosses.md,The Trillionaire Wolfman,Trophy-mount view (full body),C.14 (Tier II),2,[LOOK PROPOSED],
+EXT-ART-416,06_world_bosses.md,The Slurry,Creature sheet,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
+EXT-ART-417,06_world_bosses.md,The Slurry,Lair key art,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
+EXT-ART-418,06_world_bosses.md,The Slurry,Fight key art,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
+EXT-ART-419,06_world_bosses.md,The Slurry,Trophy-mount view,C.14 (Tier II); XO-31,2,[PROPOSAL],proposal-name: XO-31
+EXT-ART-420,06_world_bosses.md,Glass-Eyes,Creature sheet,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-421,06_world_bosses.md,Glass-Eyes,Lair key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-422,06_world_bosses.md,Glass-Eyes,Fight key art,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-423,06_world_bosses.md,Glass-Eyes,Trophy-mount view,C.14 (Tier II); XO-15,2,[PROPOSAL],proposal-name: XO-15
+EXT-ART-424,06_world_bosses.md,Kuthulu,Creature sheet,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
+EXT-ART-425,06_world_bosses.md,Kuthulu,Lair key art,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
+EXT-ART-426,06_world_bosses.md,Kuthulu,Fight key art,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
+EXT-ART-427,06_world_bosses.md,Kuthulu,Trophy-mount view,C.14 (Tier IV),2,[LOOK PROPOSED],pd-echo: Lovecraft
+EXT-ART-428,06_world_bosses.md,The R-800 (Krane's endoskeleton),Creature sheet,C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; source-conflict: XQ-39 head only vs C.14 full body
+EXT-ART-429,06_world_bosses.md,The R-800 (Krane's endoskeleton),Trophy-mount view,C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; source-conflict: XQ-39 head only vs C.14 full body
+EXT-ART-430,06_world_bosses.md,The R-800 (Krane's endoskeleton),Trophy-mount view (full body),C.14 first trophy; XO-19,2,[LOOK PROPOSED],likeness-near-miss: robot skull; source-conflict: XQ-39 head only vs C.14 full body
+EXT-ART-431,06_world_bosses.md,The Pylon Moth,Creature sheet,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
+EXT-ART-432,06_world_bosses.md,The Pylon Moth,Lair key art,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
+EXT-ART-433,06_world_bosses.md,The Pylon Moth,Fight key art,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
+EXT-ART-434,06_world_bosses.md,The Pylon Moth,Trophy-mount view,SB-013 (Tier II); MI-046,2,[LOOK PROPOSED],
+EXT-ART-435,06_world_bosses.md,The Salt Wyrm,Creature sheet,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
+EXT-ART-436,06_world_bosses.md,The Salt Wyrm,Lair key art,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
+EXT-ART-437,06_world_bosses.md,The Salt Wyrm,Fight key art,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
+EXT-ART-438,06_world_bosses.md,The Salt Wyrm,Trophy-mount view,SB-013 (Tier III); MI-084,2,[LOOK PROPOSED],
+EXT-ART-439,06_world_bosses.md,The Rougarou,Creature sheet,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-440,06_world_bosses.md,The Rougarou,Lair key art,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-441,06_world_bosses.md,The Rougarou,Fight key art,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-442,06_world_bosses.md,The Rougarou,Trophy-mount view,SB-013 (Tier II); MI-026,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-443,06_world_bosses.md,The Goat-Sucker,Creature sheet,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-444,06_world_bosses.md,The Goat-Sucker,Lair key art,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-445,06_world_bosses.md,The Goat-Sucker,Fight key art,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-446,06_world_bosses.md,The Goat-Sucker,Trophy-mount view,SB-013 (Tier I); MI-071,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-447,06_world_bosses.md,Big Hairy,Creature sheet,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-448,06_world_bosses.md,Big Hairy,Lair key art,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-449,06_world_bosses.md,Big Hairy,Fight key art,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-450,06_world_bosses.md,Big Hairy,Trophy-mount view,SB-013 (Tier II); MI-087,2,[LOOK PROPOSED],cleared: folklore
+EXT-ART-451,06_world_bosses.md,The Bates Chimera,Creature sheet,SB-013 (Tier III),2,[LOOK PROPOSED],
+EXT-ART-452,06_world_bosses.md,The Bates Chimera,Lair key art,SB-013 (Tier III),2,[LOOK PROPOSED],
+EXT-ART-453,06_world_bosses.md,The Bates Chimera,Fight key art,SB-013 (Tier III),2,[LOOK PROPOSED],
+EXT-ART-454,06_world_bosses.md,The Bates Chimera,Trophy-mount view,SB-013 (Tier III),2,[LOOK PROPOSED],
+EXT-ART-455,06_world_bosses.md,The Dredge,Creature sheet,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
+EXT-ART-456,06_world_bosses.md,The Dredge,Lair key art,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
+EXT-ART-457,06_world_bosses.md,The Dredge,Fight key art,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],
+EXT-ART-458,06_world_bosses.md,The Dredge,Trophy-mount view,SB-013 (Tier III); MI-073,2,[LOOK PROPOSED],

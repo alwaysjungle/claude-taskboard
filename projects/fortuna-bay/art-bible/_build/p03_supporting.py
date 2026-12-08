@@ -361,7 +361,7 @@ COUNCIL = dict(
     short_ranks="chairman Mabry in purple double-breasted; Otis Gaines with bullhorn; elder with cane; young councillor with two phones; councillor holding condo plans",
     src="DOS-40 (card not readable here); passdown 5.3, 6.1; helper notes (Mabry, Gaines's bullhorn)",
     era="1", status="[LOOK PROPOSED]",
-    lineup_note="Purple and gold are the Crown's colours; the joke is only in the rolled condo plans, nobody is drawn as a clown.",
+    lineup_note="Purple and gold are the Crown's colours; the contradiction is shown only by the rolled condo plans, played straight; nobody is drawn as a clown.",
     lineup_sheet="Council group lineup",
 )
 
@@ -390,7 +390,7 @@ def build():
         if c['dos'] == "DOS-52":
             REG.add(PART, "The Dark Stalker (Corbin Rook)", "Suit turnaround",
                     "DOS-52; dark_stalker_character_sheet.png (D-64: concept still viable); D-65, D-66; GDD p13",
-                    "both", "[CANON look]", STALKER_SUIT + tail("character", "2"),
+                    "both", "[CANON look]", STALKER_SUIT + tail("character", "1"),
                     short("Dark Stalker suit turnaround: matte black segmented armour, crow-head helmet with long "
                           "beak and crest plates, red reflective lenses, tattered black cloak lined red, grapnel on "
                           "forearm, no bat imagery", "character"),

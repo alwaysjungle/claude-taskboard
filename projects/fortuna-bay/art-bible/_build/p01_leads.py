@@ -60,7 +60,7 @@ CNOTE = dict(
     face=("a Black man of about fifty with close-cropped salt-and-pepper hair, a trimmed grey-flecked beard, "
           "heavy brows, a single gold-capped left canine, and a proud, heavy-lidded deadpan face"),
     wear=("a vintage 1996 satin tour jacket in black and gold (no lettering, just a gold stripe), a white "
-          "heavyweight tee, dark selvedge jeans, Updraft Inflator Hi high-tops from 1991 kept spotless, one "
+          "heavyweight tee, dark selvedge jeans, plain white-and-gold Updraft high-tops kept spotless, one "
           "gold rope chain and a pager clipped to his belt"),
     short=("about 50, tall and heavy, salt-and-pepper crop, grey-flecked beard, gold canine cap, winged "
            "banknote tattoo, black-and-gold 1996 satin tour jacket, gold rope chain, pager on belt"),
@@ -75,7 +75,7 @@ CNOTE = dict(
     ],
     outfits=[
         "broke at home: the 1996 satin tour jacket over a stretched white tee, grey sweatpants, house slides, the pager",
-        "the studio: a BLOCKSMITH Tuyere Hoodie in heavyweight black with gold aglets, black jeans, Updraft Inflator Hi high-tops",
+        "the studio: a BLOCKSMITH Tuyere Hoodie in heavyweight black with gold aglets, black jeans, plain Updraft high-tops",
         "the sit-down with the Sovereign Crown: a charcoal double-breasted suit from Sartoria Corvaglia, black roll-neck, the gold rope chain over it, polished black shoes",
         "the comeback stage: a long black leather coat over a gold silk shirt, dark trousers, the gold chain, a black wide-brim hat",
         "the memorial tour merch guy: a plain grey tour hoodie, a low cap pulled down, work gloves, a cash apron with zip pockets",
@@ -146,7 +146,7 @@ KEY = {
         short="Latin Town canal plaza at golden hour, pastel villas, white silk suit glowing amber, unlit cigar, gaze to camera",
     ),
     'Cedric "C-Note" Banks': dict(
-        wear=("the black leather coat over a gold silk shirt, the gold rope chain, Updraft Inflator Hi high-tops"),
+        wear=("the black leather coat over a gold silk shirt, the gold rope chain, plain Updraft high-tops"),
         scene=("Setting: the Gold Cage, a caged streetball court in the Hood, brick housing towers behind it, "
                "purple and gold paint on the corner stoops, a small crowd silhouetted at the fence. He stands at "
                "centre court holding a cordless microphone at his side, chin up."),

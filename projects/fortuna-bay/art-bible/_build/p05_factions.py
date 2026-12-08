@@ -1,5 +1,5 @@
 """Part 5: every other faction. Lineup, emblem, leader portrait, a scene, and liveries on roster vehicles."""
-from common import REG
+from common import REG, guard_short
 from sheets import lineup, emblem, scene, livery, portrait
 
 PART = "05_other_factions.md"
@@ -44,9 +44,13 @@ def faction(fx):
     for v in fx.get('vehicles', []):
         livery(PART, f['name'], dict(v, src=v.get('src', src + "; roster v3 " + v['id']), era=v.get('era', era),
                                      status=v.get('status', status)))
+    if fx.get('short_guard'):
+        for i in REG.items[start:]:
+            i['short'] = guard_short(i['short'], fx['short_guard'])
     if fx.get('techfix'):
         for i in REG.items[start:]:
             i['text'] = i['text'].replace(*TECH_FIX)
+            i['short'] = i['short'].replace("Nothing sci-fi visible.", "Present-day tech only, nothing futuristic.")
     return REG.items[start]['id']
 
 
@@ -127,7 +131,7 @@ POWER = [
                 "the approvals officer, Gavin Sorley: thin, a clipboard of guest manifests, a polo shirt and lanyard",
                 "a guard: tan field shirt with a sleeve number patch, plate carrier, a rifle held at the low ready",
                 "a missile-battery technician: coveralls, ear defenders round the neck",
-                "the civilian face, the dock receptionist: a white sundress and a tablet, smiling at the jetty"],
+                "the civilian face, the dock receptionist, an adult woman in her thirties: a white sundress and a tablet, smiling at the jetty"],
          short_ranks="commander in plain tan field shirt with map case; approvals officer with manifests; numbered-sleeve guard; battery tech in coveralls; smiling dock receptionist",
          emblem=("An original garrison mark: a closed padlock drawn as a palm tree, the shackle as the fronds. "
                  "Around it: (1) a sleeve number patch, the digits shown as plain abstract bars; (2) the mark on a "
@@ -150,10 +154,10 @@ POWER = [
          what="the city's police, run as a press office: the brass for the camera and the Loose Cannon Precinct for everything else",
          ranks=["the acting chief, Warren Quarles: tall, grey dress uniform, cap under his arm, standing behind an unseen mayor's left shoulder",
                 "the precinct sergeant, Randall Ivey: thick-set, rolled sleeves, a coffee cup that never leaves his hand",
-                "the Loose Cannon detective Gorski: rumpled raincoat, loosened tie, a shotgun on a sling under the coat",
+                "a Loose Cannon detective: rumpled raincoat, loosened tie, a shotgun on a sling under the coat",
                 "a patrol officer: dark blue uniform, an original shield-shaped badge with no readable text, a radio on the shoulder",
                 "the civilian face, the press officer: a navy pantsuit, a lectern microphone clipped to her lapel"],
-         short_ranks="tall acting chief in grey dress uniform, cap under arm; sergeant with coffee; rumpled detective with shotgun under raincoat; patrol officer; press officer",
+         short_ranks="tall acting chief in grey dress uniform, cap under arm; sergeant with coffee; rumpled Loose Cannon detective with shotgun under raincoat; patrol officer; press officer",
          emblem=("An original city police shield: a seven-point shield shape with a lighthouse and three waves, no "
                  "words. Around it: (1) the shield as a cap badge; (2) a shoulder patch; (3) the precinct's unofficial "
                  "mark, a cannon with a cracked barrel, as a coffee-mug sticker; (4) the shield on a car door; (5) the "
@@ -207,10 +211,10 @@ PURGE = [
                      setting="a church-hall folding table during a zoning meeting, coffee urn behind.",
                      sshort="church-hall zoning meeting"),
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
-                      scene=("Curfew Night on a suburban cul-de-sac: retirees in wool coats and golf shirts patrol with "
-                             "torches and radios, an armoured golf cart idling at the kerb, lawn sprinklers ticking, "
-                             "every porch light on."),
-                      short="suburban cul-de-sac on Curfew Night: retirees patrol with torches and radios, golf cart, sprinklers, porch lights")],
+                      scene=("Curfew Night on a block of old brownstones: retirees in wool coats and golf shirts patrol with "
+                             "torches and radios, an armoured golf cart idling at the kerb, every stoop light on, "
+                             "curtains twitching."),
+                      short="brownstone block on Curfew Night: retirees patrol with torches and radios, armoured golf cart, stoop lights")],
          vehicles=[dict(id="DOM-12", name="Mako-Ray Split '63", kind="1963 split-rear-window sports coupe",
                         body="long hood, split rear window, chrome bumpers",
                         livery="sun-faded red paint kept perfect, a small house-and-eye sticker in the rear window, a canvas golf bag strapped to the luggage rack.",
@@ -239,7 +243,7 @@ PURGE = [
                       short="bicycle protest outside a nightclub, abstract placards, pale smoke, baffled bouncers")]),
     dict(name="The White Hoods", dos="DOS-67",
          what="a small sawmill-town bigots' lodge: angry, badly organised old men whose hoods are pillowcases",
-         ranks=["the Grand Sawyer, Lyman Strickler, 67: sawdust in his eyebrows, overalls, a pillowcase hood folded in his bib pocket, a BlackStone armband",
+         ranks=["the Grand Sawyer, Lyman Strickler, 67: lean and stooped, sawdust in his eyebrows, overalls, a pillowcase hood folded in his bib pocket, a BlackStone armband",
                 "the reader, Delmar Raybold: thick glasses, a cardigan, a stapled newsletter with no readable text",
                 "a member: overalls, a plaid shirt, a pillowcase with crooked eye holes worn askew",
                 "a member: a hunting jacket, a pillowcase hood pushed up on his head like a chef's hat",
@@ -251,19 +255,21 @@ PURGE = [
                  "lapel pin; (5) a BlackStone armband worn over flannel."),
          colours="sawdust tan, flannel red, faded white",
          short_emblem="crossed saw and broom; floral-hem pillowcase hood with crooked eye holes; tin-door mark; lapel pin; armband over flannel",
-         leader=dict(name="Lyman Strickler", body="the Grand Sawyer, 67, white, red-faced, heavy, sawdust caught in his eyebrows",
+         leader=dict(name="Lyman Strickler", body="the Grand Sawyer, 67, white, lean and stooped, sawdust caught in his eyebrows",
                      wear="overalls over flannel, a pillowcase hood folded in the bib pocket, a BlackStone armband",
-                     short="red-faced 67-year-old in overalls, sawdust in his eyebrows, pillowcase hood in bib",
+                     short="lean stooped 67-year-old in overalls, sawdust in his eyebrows, pillowcase hood in bib",
                      setting="the sawmill floor, a big blade at rest, a folding table of newsletters.",
                      sshort="sawmill floor, newsletters on a folding table"),
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
                       scene=("A lodge meeting in a sawmill at night: a handful of old men in overalls sit on sawhorses, "
-                             "pillowcases on their laps or askew on their heads, one fumbling with eye holes cut with "
-                             "the wrong scissors; a single work lamp. Absurd and small, not mythic."),
-                      short="sawmill lodge meeting: old men on sawhorses, pillowcase hoods askew, single work lamp, small and absurd")],
+                             "pillowcases on their laps, the reader holding up the newsletter, every man wearing a BlackStone armband "
+                             "he has never questioned; a single work lamp. Ordinary and small, not mythic."),
+                      short="sawmill lodge meeting: old men on sawhorses, pillowcases on laps, newsletter read aloud, BlackStone armbands, one lamp")],
+         short_guard="No robes, crosses, fire or real hate symbols.",
          flags="hesitation-kept: hate-group satire; no real robes, crosses, fire or real extremist insignia; hoods are plain pillowcases",
-         register=("Satire on behaviour: they are drawn small, shabby and ridiculous, never powerful or glamorous. "
-                   "No real hate-group symbols, robes, crosses or fire.")),
+         register=("Satire on behaviour: the joke is the newsletter and the contractor's armband they wear without "
+                   "noticing whose it is; never powerful or glamorous, and no mockery of class or looks. No real "
+                   "hate-group symbols, robes, crosses or fire.")),
     dict(name="The Cave Emirate", dos="DOS-68",
          what="a quarry-tunnel cell more devoted to its video production than to anything else, filming from Sector 51",
          ranks=["the Emir, Nabil Hajjar, 52: grey beard, a dust mask round his neck, a headlamp, a black scarf he wears only for the camera",
@@ -273,19 +279,20 @@ PURGE = [
                 "the civilian face, the quarry's night watchman, paid to look away"],
          short_ranks="grey-bearded Emir with dust mask, headlamp, camera-only black scarf; cameraman with camcorder; dusty fighter in overalls; boom-pole sound man; night watchman",
          emblem=("An original mark: a pickaxe crossed with a camcorder, inside a tunnel arch. Around it: (1) the mark "
-                 "on a plain black banner with no script; (2) a lens sticker; (3) the mark spray-stencilled on a tunnel "
+                 "on a dust-ochre cloth backdrop with no script; (2) a lens sticker; (3) the mark spray-stencilled on a tunnel "
                  "wall; (4) a hand sign, a rectangle framed with two hands; (5) a BlackStone armband worn over overalls."),
          colours="quarry grey, black, dust ochre",
-         short_emblem="pickaxe crossed with a camcorder in a tunnel arch; plain black banner without script; framing hand sign",
+         short_emblem="pickaxe crossed with a camcorder in a tunnel arch; ochre cloth backdrop without script; framing hand sign",
          leader=dict(name="Nabil Hajjar, 'the Emir'", body="leader of the Cave Emirate, 52, grey beard, tired eyes, a director's fussiness",
                      wear="a dust mask round his neck, a headlamp, quarry overalls, a black scarf held ready for the camera",
                      short="52-year-old Emir, grey beard, dust mask, headlamp, scarf held for the camera",
                      setting="a quarry tunnel lit by work lamps, a camcorder on a tripod pointed at him.",
                      sshort="quarry tunnel, camcorder on tripod"),
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
-                      scene=("Inside the quarry tunnels of Sector 51: a makeshift video set, a plain black backdrop pinned "
+                      scene=("Inside the quarry tunnels of Sector 51: a makeshift video set, a dust-ochre bedsheet backdrop pinned "
                              "to rock, the Emir mid-take while the cameraman waves for another, dust in the work lights."),
-                      short="quarry-tunnel video set: black backdrop on rock, Emir mid-take, cameraman calling for another, dusty lights")],
+                      short="quarry-tunnel video set: ochre bedsheet backdrop on rock, Emir mid-take, cameraman calling for another, dusty lights")],
+         short_guard="No religious symbols, script or real flags.",
          flags="hesitation-kept: terror-cell satire; no religious symbols, no script, no real flags; joke is video vanity",
          register=("Satire on behaviour (vanity about their video production), never on faith, ethnicity or language. "
                    "No religious symbols, no script, no real flag.")),
@@ -369,12 +376,12 @@ ORG = [
                      setting="a tar rooftop at dusk, old men with rifles at the parapet behind.",
                      sshort="tar rooftop at dusk, old men at the parapet"),
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
-                      scene=("Rooftops at dusk: old men in berets and field jackets at the parapets with binoculars and "
+                      scene=("Rooftops at dusk: in the foreground the Chairman writes out an invoice in his book for a shopkeeper; behind him old men in berets and field jackets at the parapets with binoculars and "
                              "old rifles, folding chairs and thermoses, the street far below; no flags or colours on the roof."),
-                      short="dusk rooftops: old men in berets with binoculars and old rifles, folding chairs, thermoses, no flags")],
-         register=STRAIGHT),
+                      short="dusk rooftops: Chairman writing an invoice in the foreground, old men with binoculars and rifles behind, no flags")],
+         register=SATIRE + " The joke is the invoice book: protection once given free, now billed."),
     dict(name="The Chosen Ones", dos="DOS-72",
-         what="the diamond house: a congregation-like guild that weighs stones and money with equal care, moving both in armoured vans",
+         what="the diamond house: a guild that weighs stones and money with equal care, moving both in armoured vans",
          ranks=["the Scale, Margriet Claes, 63: Flemish, small, grey, dressed in black, stone tweezers and a fold of stone paper",
                 "the van captain, Garo Melikian: a tailored dark coat, a machine pistol under it, an earpiece",
                 "a van crewman: a long tailored coat over body armour, gloves",
@@ -389,17 +396,17 @@ ORG = [
          leader=dict(name="Margriet Claes, 'the Scale'", body="head of the Chosen Ones, 63, Flemish, small and grey, a precise still face",
                      wear="plain black, stone tweezers in one hand, a fold of stone paper in the other",
                      short="small grey 63-year-old in black with stone tweezers and stone paper",
-                     setting="the scale room, a long table of brass scales, one per congregation.",
+                     setting="the scale room, a long table of brass scales, one per member house.",
                      sshort="scale room, brass scales in a row"),
          scenes=[dict(sheet="Location key art", lead="Environment concept art for",
                       scene=("The scale room: a long oak table with a row of brass balance scales under green lamps, "
                              "folded stone papers, armoured vans visible through a barred window in the loading bay."),
                       short="scale room: oak table of brass scales under green lamps, stone papers, armoured vans beyond bars")],
+         register=SATIRE + " The joke is the care: cash and stones weighed with the same ceremony, to the gram.",
          vehicles=[dict(id="SVC-03", name="Kurier 3500 Armored Van", kind="armoured high-roof cargo van",
                         body="slab-sided armoured panels, ballistic glass, run-flat tyres",
                         livery="gloss black with a thin brass pinstripe and the scale mark small above the rear door handle, smoked glass.",
-                        short="gloss black, brass pinstripe, small scale mark on rear doors")],
-         register=STRAIGHT),
+                        short="gloss black, brass pinstripe, small scale mark on rear doors")]),
     dict(name="The Peninsula Club", dos="DOS-73",
          what="the private members' tower of New Downtown, where the city's appetites are served discreetly by staff in black",
          ranks=["the member, Mercer: silk robe in the corridor, a grey suit on the bench, never photographed",
@@ -460,23 +467,30 @@ ORG = [
                         short="black, gold stripe, green under-glow", flags="roster-name-real-word: named by ID and kind")],
          flags="likeness-fail: XO-17 fails A5; see the Familia Floor It proposal"),
     dict(name="Familia Floor It (proposal for 2 Fast 2 Familia)", dos="DOS-74", status="[PROPOSAL]",
-         src="XO-17 (originality bible A5 fail); DOS-74 draft (Gate 10, unpublished)",
-         what="the XO-17 rebuild: a racing crew that is literally a wedding party, every job run as a wedding convoy with the bride's family at the wheel",
-         ranks=["the father of the bride, sixties, a rented grey morning suit, a carnation, a stopwatch",
-                "the bride, thirties, a short white dress and racing boots, a veil pinned back, driving gloves",
-                "the groom, thirties, a loosened bow tie, a racing harness over his dress shirt",
-                "a groomsman: a satin waistcoat, a two-way radio",
-                "an aunt in a hat with a cooler of sandwiches"],
-         short_ranks="father of the bride with stopwatch and carnation; bride in short white dress, racing boots, veil pinned back; groom with harness over shirt; groomsman with radio; aunt with cooler",
+         src="XO-17 proposal (originality bible); DOS-74 draft (Gate 10, unpublished)",
+         what="the XO-17 rebuild: a never-ending family wedding that robs trucks, boxing them in with a slow, honking procession and unloading the cargo at a staged roadside reception as wedding gifts",
+         ranks=["the father of the bride, sixties, a tuxedo with a corsage, a cash box for the seat fees",
+                "the bride, thirties, a wedding dress and veil, flagging down a truck with one raised arm",
+                "the groom, thirties, a tuxedo, a never-ending toast held in one hand",
+                "a bridesmaid, an adult, in a satin bridesmaid dress with a walkie-talkie",
+                "a cousin in a rented tuxedo holding out a receipt book"],
+         short_ranks="father of the bride in tuxedo with seat-fee cash box; bride in dress and veil flagging a truck; groom mid-toast; adult bridesmaid with walkie-talkie; cousin with receipt book",
+         lineup_note="All adults: no flower girls and no ring bearers.",
          emblem=("An original mark: two interlinked wedding rings drawn as tyre treads. Around it: (1) a ribbon on a "
-                 "car aerial; (2) a cake topper of two figures in a tiny car; (3) the hand sign, a ring finger pointed "
-                 "down the road; (4) tin cans on a string; (5) a flower bow on a bonnet."),
+                 "car aerial; (2) a cake topper of two figures in a tiny stretch limo; (3) the hand sign, a raised "
+                 "champagne glass held still; (4) tin cans on a string; (5) a corsage pinned to a lapel."),
          colours="ivory, champagne gold, sage green",
-         short_emblem="two wedding rings drawn as tyre treads; aerial ribbon; cake topper; tin cans; bonnet flower bow",
+         short_emblem="two wedding rings drawn as tyre treads; aerial ribbon; limo cake topper; tin cans; corsage",
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
-                      scene=("A wedding convoy at full speed on a night highway: ribboned cars with tin cans bouncing, "
-                             "the bride driving with her veil streaming, a police light far behind. All adults."),
-                      short="night highway wedding convoy at full speed: ribboned cars, tin cans, bride at the wheel, police far behind")],
+                      scene=("A slow, honking wedding procession on a highway at golden hour: station wagons, an uncle's "
+                             "pickup and a white stretch limo tied with ribbons and trailing tin cans box in a moving "
+                             "truck, the bride in her veil leaning from the limo to flag the driver down. All adults."),
+                      short="slow honking wedding procession: wagons, pickup and white stretch limo with ribbons and tin cans box in a truck, bride flags it down"),
+                 dict(sheet="Scene key art", style="keyart", lead="Key art for",
+                      scene=("A staged roadside reception in a lay-by: folding tables, a tiered cake, fairy lights strung "
+                             "from the truck's mirrors, guests in tuxedos and bridesmaid dresses unloading the truck's "
+                             "crates onto a gift table as wedding presents. All adults."),
+                      short="roadside reception in a lay-by: cake, fairy lights on the truck, guests unload crates onto the gift table")],
          flags="proposal: XO-17 likeness rebuild; adults only"),
     dict(name="The Iron Hogs MC", dos="DOS-75",
          what="a motorcycle club of twenty-six men in their sixties and seventies, cuts over golf shirts, on choppers and baggers",
@@ -694,11 +708,11 @@ STREET = [
     dict(name="The racing crews", dos="DOS-85",
          what="the city's five racing crews: Blown-V8 Wreckers, the Touge Drift Kings, the Manbun E-Bike Gang, the Redline crotch-rocket riders and the Baja Trophy Raiders",
          ranks=["Hazel 'Plow' Gentry of the Blown-V8 Wreckers: broad, a grey braid, welding burns on her forearms, a feud book bound with an inner-tube strap",
-                "Kanzaki of the Touge Drift Kings: lean, a mountain-pass jacket, driving gloves",
+                "Masaru Kanzaki of the Touge Drift Kings: about forty, long black hair tied back, a trimmed beard, tinted glasses, a white leather racing jacket with a gold phoenix on the back",
                 "Soren Quist of the Manbun E-Bike Gang: a man bun, a linen shirt, a helmet with a plant sticker",
                 "a Redline rider: a full leather suit and an unmarked helmet",
                 "a Baja Trophy Raider: dusty desert gear, goggles and a bandana"],
-         short_ranks="broad grey-braided Plow with welding burns and feud book; lean drift king in pass jacket; man-bun e-biker in linen; leather-suited superbike rider; dusty Baja raider",
+         short_ranks="broad grey-braided Plow with welding burns and feud book; long-haired Kanzaki in white phoenix jacket; man-bun e-biker in linen; leather-suited superbike rider; dusty Baja raider",
          emblem=("Five original crew marks on one sheet: (1) Wreckers, a plough blade over a blower; (2) Drift Kings, a "
                  "hairpin curve drawn as a crown; (3) E-Bike Gang, a leaf with a lightning bolt; (4) Redline, a rev "
                  "needle at the red; (5) Baja Raiders, a dust plume over a cactus."),
@@ -721,6 +735,32 @@ STREET = [
                         body="long aerodynamic fairing, tucked tail",
                         livery="black with a red rev-needle graphic; drawn by ID and kind because the roster name carries a real nickname.",
                         short="black, red rev-needle graphic", flags="roster-name-real-word: named by ID and kind")]),
+    dict(name="The Manbun E-Bike Gang", dos="DOS-85",
+         what="eco-smug commuters on over-volted e-bikes who run red lights in formation and lecture drivers at the next one",
+         ranks=["the leader, Soren Quist: thirties, a man bun, a linen shirt, a helmet with a plant sticker",
+                "a rider: a merino hoodie, a reusable cup in a bar mount",
+                "a rider: cycling sandals, a fanny pack, a phone recording drivers",
+                "a mechanic: an apron, a battery charger",
+                "the civilian face, a café owner handing out oat lattes"],
+         short_ranks="man-bun Soren in linen with plant-sticker helmet; merino rider with cup mount; sandal rider filming drivers; mechanic; café owner",
+         emblem=("An original mark: a leaf with a lightning bolt as its vein. Around it: (1) a helmet sticker; (2) a "
+                 "tote print; (3) the hand sign, two fingers to the eyes then at a car; (4) a frame decal; (5) a "
+                 "battery-box stencil."),
+         colours="matcha green, cream, linen",
+         short_emblem="leaf with a lightning-bolt vein; helmet sticker; tote; eyes-on-you sign at a car"),
+    dict(name="Redline", dos="DOS-85",
+         what="the crotch-rocket crew who run 200 mph on the freeway at night, all leathers and no faces",
+         ranks=["the lead rider: a full black leather suit with red panels, an unmarked smoked-visor helmet",
+                "a rider: leathers, knee sliders scuffed to the plastic",
+                "a rider: a backpack, a helmet camera",
+                "a tuner: a work shirt, a laptop on a fuel tank",
+                "the civilian face, a toll-booth attendant who has seen them all"],
+         short_ranks="lead rider in black-and-red leathers and smoked visor; scuffed knee-slider rider; helmet-cam rider; tuner with laptop; toll attendant",
+         emblem=("An original mark: a rev needle pinned at the red line. Around it: (1) a leather shoulder patch; (2) a "
+                 "visor sticker; (3) the hand sign, a wrist twisted as if opening a throttle; (4) a tank decal; (5) a "
+                 "knee-slider stencil."),
+         colours="black, signal red, smoked chrome",
+         short_emblem="rev needle at the red line; shoulder patch; visor sticker; throttle-twist sign"),
     dict(name="The Purse-Head Moms", dos="DOS-77",
          what="a school-gate committee who rob with designer bags over their heads, compact pistols drawn from minivan sliding doors",
          ranks=["the Chair, Sloane Ridgeway: a perfect blowout, a cream quilted vest, white trainers, a cream bag over her head with eye holes, a whistle",
@@ -737,8 +777,8 @@ STREET = [
          leader=dict(name="Sloane Ridgeway, the Chair", body="chair of the Purse-Head Moms, forties, toned, with a perfect blowout",
                      wear="a cream quilted vest, white trainers, a whistle, a cream designer-style bag with eye holes held ready",
                      short="toned forties Chair with blowout, cream quilted vest, white trainers, eye-hole bag ready",
-                     setting="the school car park at pickup time, minivans behind.",
-                     sshort="school car park at pickup, adults only in frame"),
+                     setting="her kitchen island at dawn, a committee binder open, a whistle on the marble.",
+                     sshort="kitchen island at dawn, committee binder"),
          scenes=[dict(sheet="Scene key art", style="keyart", lead="Key art for",
                       scene=("A bank robbery at mid-morning: women in activewear with bags over their heads pouring from "
                              "a minivan's sliding door, the Chair blowing her whistle, startled tellers. Adults only."),
@@ -818,6 +858,7 @@ TROOP = dict(name="Troop 66", dos="DOS-86",
                             livery="mint green with a sand seat, the bitten-cookie mark on the leg shield, cookie boxes in the basket; parked, no rider.",
                             short="mint green, sand seat, cookie mark, boxes in basket, parked")],
              flags="minor: Troop 66 hard limits",
+             short_guard="Original uniform, no real scouting marks, no weapons.",
              register=("No weapon in any child's hand, ever; no real scouting organisation's uniform, badge or "
                        "product. Menace is staging only."))
 
@@ -867,13 +908,13 @@ LABEL = [
                       short="3 am loading dock: stagehands roll road cases into a faded tour truck, a man with a seven iron watches")],
          register=STRAIGHT),
     dict(name="The label", dos="DOS-89",
-         what="the record label that owns Dre's catalogue: Shep's company, counsel and interns, and the reunion tour coach",
-         ranks=["Shep, the label boss, at the centre (see part 3)",
+         what="the record label that holds C-Note's masters: Shep's company, its counsel and interns, and the memorial tour bus",
+         ranks=["the label boss, Shep Lerner: mid-sixties, deep tan, slicked-back silver hair, very white veneers, a heavy gold ring, a navy blazer with one red stitch over a black silk shirt, a phone at his ear",
                 "the counsel, Crispin Mulready: a pinstripe suit, a contract case",
                 "an intern: a lanyard, three coffees",
                 "an A&R scout: a leather jacket, earbuds",
                 "the civilian face, a receptionist under gold discs with no readable text"],
-         short_ranks="Shep at centre; pinstriped counsel with contract case; intern with coffees; A&R scout; receptionist under gold discs",
+         short_ranks="tanned silver-haired Shep in navy blazer on the phone; pinstriped counsel with contract case; intern with coffees; A&R scout; receptionist under gold discs",
          emblem=("An original label mark: a vinyl record with a padlock as its centre hole. Around it: (1) a gold disc "
                  "frame; (2) a lanyard; (3) a tour laminate; (4) the hand sign, a hand closing over a disc; (5) the mark "
                  "on a tour coach."),
@@ -885,7 +926,7 @@ LABEL = [
                       short="label office: glass box in a warehouse, gold discs on brick, tour coach in the yard")],
          vehicles=[dict(id="SVC-01", name="Entertainer H-45 'Reunion Tour'", kind="converted entertainer tour coach",
                         body="long coach body, tinted windows, bay doors",
-                        livery="black with gold and oxblood swooshes and the padlock-vinyl mark; no lettering.",
+                        livery="black with gold and oxblood swooshes and the padlock-vinyl mark, a memorial wreath on the grille; no lettering.",
                         short="black, gold and oxblood swooshes, padlock-vinyl mark")],
          register=STRAIGHT),
     dict(name="First Fortuna Trust", dos="DOS-90",
@@ -906,13 +947,13 @@ LABEL = [
                       short="marble banking hall at opening: brass grilles, long queue of depositors, supervisor unlocking")],
          register=STRAIGHT),
     dict(name="The Annex", dos="DOS-91",
-         what="the prison annex on Supermax Island, its staff, its inmates and the woods shot-caller who runs the yard",
-         ranks=["the warden's man, Haverly: a grey suit, a key ring",
+         what="the prison annex on Supermax Island, its warden, staff, its inmates and the woods shot-caller who runs the yard",
+         ranks=["the warden, Marjorie Haverly: a woman in her fifties, a grey skirt suit, a heavy key ring, reading glasses on a chain",
                 "a guard: issue greys, a baton",
                 "the woods shot-caller, Verlin Coker: issue greys, shaved head, a calm hard face",
                 "an inmate: greys, a mop",
                 "the civilian face, the ferry deckhand"],
-         short_ranks="Haverly in grey suit with keys; guard in greys; shaved-head shot-caller Verlin Coker; inmate with mop; ferry deckhand",
+         short_ranks="Warden Marjorie Haverly in grey skirt suit with keys; guard in greys; shaved-head shot-caller Verlin Coker; inmate with mop; ferry deckhand",
          emblem=("An original Bay Corrections mark: a key inside a lighthouse beam. Around it: (1) a guard's patch; "
                  "(2) the mark on the ferry; (3) a gate plate; (4) an inmate number shown as abstract bars; (5) the "
                  "hand sign, a key turned in the air."),
@@ -953,6 +994,7 @@ ERA2 = [
                         body="a tall bronze bell, rivets, a ring of vents at the base",
                         livery="aged bronze with verdigris, the invented clock-bell emblem; no real insignia.",
                         short="aged bronze with verdigris, invented clock-bell emblem")],
+         short_guard="Invented insignia only, no real Nazi marks.",
          flags="hesitation-kept: Nazi satire; no swastika or real Nazi insignia; invented emblem only"),
     dict(name="The Lab Coat Cabal", dos="GDD Era 2 faction", era="2", src="GDD Era 2 factions",
          what="evil scientists in a condemned observatory with freeze rays, shrink beams and armoured chimps",
@@ -971,6 +1013,20 @@ ERA2 = [
                              "armoured chimps on the roof, a big magnet cannon on rails."),
                       short="cracked observatory dome at night, green light, armoured chimps on the roof")],
          status="[LOOK PROPOSED]"),
+    dict(name="The Men In Suits", dos="GDD Era 2 faction", era="2", src="GDD Era 2 factions; C.1, C.14",
+         what="the government men who tidy up alien business and try to hijack monster catches; the canon faction, drawn without the film calling cards (see the XO-36 proposal that follows)",
+         ranks=["the section head: an ordinary grey suit, a narrow tie, a hat, a folder",
+                "an agent: a grey suit, a hard-sided case for a confiscated alien part",
+                "an agent: a grey suit, a tow cable over one shoulder for a boss carcass",
+                "a driver: a chauffeur's cap beside a plain sedan",
+                "the civilian face, a witness with a blank expression"],
+         short_ranks="grey-suited section head with hat and folder; agent with hard case; agent with tow cable; driver; blank-faced witness",
+         emblem=("An original mark: a plain filing-cabinet drawer with a star where the handle should be. Around it: "
+                 "(1) a tie clip; (2) a card wallet; (3) the hand sign, a finger tapped on a folder; (4) a sticker on a "
+                 "crate; (5) the mark on a sedan's visor. No black suits with sunglasses, no memory-wiping pen."),
+         colours="grey, slate, manila",
+         short_emblem="filing drawer with a star for a handle; tie clip; card wallet; finger on folder",
+         flags="canon name kept; look avoids the film calling cards (XO-36 open)"),
     dict(name="The Quiet Office (proposal for the Men In Suits)", dos="XO-36", era="2", status="[PROPOSAL]",
          src="XO-36 (originality bible A5); GDD Era 2 factions",
          what="the government men who make alien business disappear, the XO-36 rebuild: never transforming sedans, violet forms gas and blanking puffs",
@@ -1007,7 +1063,7 @@ ERA2 = [
                              "from a sleeve, the waitress smiling politely."),
                       short="noon diner: disguised aliens in trench coats ordering, a tentacle poking from a sleeve")]),
     dict(name="The Brain-Link followers", dos="GDD Era 2 faction", era="2", src="GDD Era 2 factions; DOC-04 19.5",
-         what="people taken over by the Brain-Link: grinning devoted bodies who are awake inside",
+         what="adults taken over by the Brain-Link: grinning devoted bodies who are awake inside; all adults, never a child",
          ranks=["a follower in office clothes, grinning, eyes frightened",
                 "a follower in a jogging outfit, grinning",
                 "a follower in a waiter's uniform",
@@ -1036,6 +1092,11 @@ def build():
             i = faction(fx)
             first = first or i
         SECTIONS[first] = title
+    for i in REG.items:
+        if i['part'] == PART:
+            for tag in (" (proposal for 2 Fast 2 Familia)", " (proposal for the Men In Suits)"):
+                i['text'] = i['text'].replace(tag, "")
+                i['short'] = i['short'].replace(tag, "")
 
 
 INTRO = """# Part 5: Every other faction

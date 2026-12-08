@@ -160,7 +160,7 @@ HOUSES = [
     ),
     dict(
         name="the Cártel del Eclipse", dos="DOS-60",
-        what="the narco house of Latin Town and the Marina, Ambrose's: armoured convoys, semi-submersibles, never a theatrical act, every murder done on paper",
+        what="the narco house of Latin Town and the Marina, Ambrose's: armoured convoys, submarines, never a theatrical act, every murder done on paper",
         ranks=["the boss, Ambrose: a heavy calm man in his sixties, white hair and moustache, a plain navy suit, no rings",
                "the lieutenant, Leandro 'Ruedas' Cuevas, head of the runs: a heavy man in a plain work jacket with a pistol under it, who never walks further than from a cab to a counter",
                "the lieutenant's opposite, Ellis Ketley, the envelope man and head of the quiet men: lean, forties, a plain navy suit, a sealed envelope",
@@ -172,7 +172,7 @@ HOUSES = [
                 "blind-embossed paper seal, a black disc sliding over a thin navy ring (an eclipse), pressed into a "
                 "cream document with no ink; (2) a plain forearm with no tattoo, drawn as a study; (3) a hand sign, "
                 "two fingers laid on a closed ledger; (4) a plain navy pennant with nothing on it on a "
-                "semi-submersible's mast; (5) a lead seal on a customs-shed door."),
+                "submarine's mast; (5) a lead seal on a customs-shed door."),
         colours="navy, sun-faded white, lead grey",
         short_emblem="blind-embossed eclipse seal on cream paper; a bare forearm (no tattoos by rule); two fingers on a closed ledger; blank navy pennant; lead seal",
         turf=("Turf-dressing sheet: a canal street in Latin Town at the Marina's edge. Clean pastel villa walls with no "
@@ -199,7 +199,7 @@ HOUSES = [
         short_ranks="the King in floor-length chinchilla, platform gators, diamond goblet; Sticker with grading stickers; lowrider driver; fur keeper; lounge owner",
         emblem=("An original house mark: a diamond-faceted goblet beneath a small gold crown of tower points (the "
                 "Crown's mark, worn small, in deference). Around it: (1) the goblet tattooed on the back of the hand; "
-                "(2) a hand sign, the goblet raised with the little finger out; (3) a purple velvet banner with the gold "
+                "(2) a hand sign, the goblet raised level at the chest; (3) a purple velvet banner with the gold "
                 "goblet in a lounge window; (4) the mark engraved on a gold cane head; (5) the mark in gold leaf on a "
                 "lowrider's trunk lid."),
         colours="silver-grey fur, gold, a purple accent that defers to the Crown",

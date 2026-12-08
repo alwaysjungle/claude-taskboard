@@ -1,3 +1,4 @@
+import re
 """Builders that turn a character, faction or creature record into complete prompts."""
 
 from common import REG, FRAME, ORIGINAL, ORIGINAL_CREATURE, tail, vtail, short
@@ -93,9 +94,12 @@ def scene(part, f, s, flags=""):
 
 def livery(part, owner, v, flags=""):
     """v: dict(id, name, kind, body, livery, short, era, src, status)."""
-    text = (f"Concept art of the {owner} crew livery on the roster's {v['id']}, a fictional {v['kind']} "
-            f"({v['body']}), redrawn as an original design and named in the game as {v['name']}. "
-            f"Livery: {v['livery']} Front three-quarter view at standing eye level, stock ride height "
+    real = "roster-name-real-word" in v.get('flags', flags)
+    named = ("" if real else f" and named in the game as {v['name']}")
+    liv = re.sub(r";? ?drawn by ID and kind because[^.]*\.", ".", v['livery'])
+    text = (f"Concept art of the {owner[4:] if owner.startswith('The ') else owner} crew livery on the roster's {v['id']}, a fictional {v['kind']} "
+            f"({v['body']}), redrawn as an original design{named}. "
+            f"Livery: {liv} Front three-quarter view at standing eye level, stock ride height "
             f"unless the livery says otherwise. {vtail(v.get('era', '1'))}")
     core = f"{owner} livery on {v['id']} ({v['kind']}): {v['short']}"
     return REG.add(part, owner, "Crew-vehicle livery", v['src'], v.get('era', '1'), v.get('status', '[LOOK PROPOSED]'),
@@ -120,7 +124,7 @@ def lair(part, b, flags=""):
 
 
 def trophy(part, b, flags=""):
-    text = (f"Concept art of the trophy mount of {b['name']} in a player's base: {b['trophy']} "
+    text = (f"Concept art of the trophy mount of {b['name'][0].lower() + b['name'][1:] if b['name'].startswith('The ') else b['name']} in a player's base: {b['trophy']} "
             f"The trophy is a taxidermy and metalwork piece, lit like a museum exhibit in a dark "
             f"private room; no people. {ORIGINAL_CREATURE} {tail('keyart', b['era'])}")
     core = f"{b['name']} trophy mount: {b['trophy_short']}"
@@ -129,7 +133,7 @@ def trophy(part, b, flags=""):
 
 
 def bossaction(part, b, flags=""):
-    text = (f"Key art of the {b['name']} fight: {b['fight']} {ORIGINAL_CREATURE} {tail('keyart', b['era'])}")
+    text = (f"Key art of the {b['name'][4:] if b['name'].startswith('The ') else b['name']} fight: {b['fight']} {ORIGINAL_CREATURE} {tail('keyart', b['era'])}")
     core = f"{b['name']} fight key art: {b['fight_short']}"
     return REG.add(part, b['name'], "Fight key art", b['src'], b['era'], b['status'], text,
                    short(core, "keyart"), b.get('flags', flags))

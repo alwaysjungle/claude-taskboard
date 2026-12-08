@@ -7,3 +7,4 @@ One line per event: `YYYY-MM-DD HH:MM <name> <claim|done|blocked|question> <id>:
 2026-12-08 19:52 claude-a claim T-002: concept art prompt bible
 2026-12-08 19:53 claude-b claim T-003: fashion and wearables concept art prompt pack
 2026-12-08 19:52 claude-d claim T-005: vehicle roster v4 proposals, branch task/T-005-vehicles-v4
+2026-12-08 19:52 claude-c claim T-004: radio stations, DJ banter and ads

@@ -54,7 +54,7 @@ EXT-FSH-052,01_luxury_houses.md,Golden Needle Hall,The Night Market Dress,ghost 
 EXT-FSH-053,01_luxury_houses.md,Golden Needle Hall,The Frog-Button Overshirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-054,01_luxury_houses.md,Golden Needle Hall,The Storm-Lined Overcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-055,01_luxury_houses.md,Golden Needle Hall,The Herbalist's Coat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-056,01_luxury_houses.md,Golden Needle Hall,The Lantern Trouser,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-056,01_luxury_houses.md,Golden Needle Hall,The Moon Gate Trouser,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-057,01_luxury_houses.md,Golden Needle Hall,The Smuggler's Waistcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-058,01_luxury_houses.md,Golden Needle Hall,The Door Scarf,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-059,01_luxury_houses.md,Golden Needle Hall,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
@@ -125,7 +125,7 @@ EXT-FSH-123,02_street_labels.md,VELVET ROPE,Diamond Tee,flat lay,Fashion prompt 
 EXT-FSH-124,02_street_labels.md,VELVET ROPE,Motel Key Corset,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-125,02_street_labels.md,VELVET ROPE,Afterhours Satin Cargo,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-126,02_street_labels.md,VELVET ROPE,Guest List Skirt,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-127,02_street_labels.md,VELVET ROPE,Rope-Line Bodysuit,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-127,02_street_labels.md,VELVET ROPE,Stanchion Bodysuit,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-128,02_street_labels.md,VELVET ROPE,Lash Line Shades,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-129,02_street_labels.md,VELVET ROPE,VIP Wristlet,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-130,02_street_labels.md,VELVET ROPE,Lookbook look 1,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
@@ -140,302 +140,311 @@ EXT-FSH-138,02_street_labels.md,COLD SHOULDER,Tow Hook Hoodie,ghost mannequin,Fa
 EXT-FSH-139,02_street_labels.md,COLD SHOULDER,Clutch Gloves,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-140,02_street_labels.md,COLD SHOULDER,Paddock Puffer,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
 EXT-FSH-141,02_street_labels.md,COLD SHOULDER,Heat Cycle Tee,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-142,02_street_labels.md,COLD SHOULDER,Lookbook look 1,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
-EXT-FSH-143,02_street_labels.md,COLD SHOULDER,Lookbook look 2,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
-EXT-FSH-144,02_street_labels.md,COLD SHOULDER,Drop poster,drop poster,Fashion prompt §8; SB-035; SB-037,Era 2,PROPOSAL,no-text-poster
-EXT-FSH-145,02_street_labels.md,THRIFT KING,Emblem,emblem sheet,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-146,02_street_labels.md,THRIFT KING,The Estate Box,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,CANON item,signature
-EXT-FSH-147,02_street_labels.md,THRIFT KING,"The Estate Box, opened",flat lay,Fashion prompt §8; SB-035,Era 1 and 2,CANON item,signature
-EXT-FSH-148,02_street_labels.md,THRIFT KING,Dead Band Tee,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-149,02_street_labels.md,THRIFT KING,Grandpa Cardigan,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-150,02_street_labels.md,THRIFT KING,Clubhouse Polo,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-151,02_street_labels.md,THRIFT KING,Pre-Owned Chore Coat,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-152,02_street_labels.md,THRIFT KING,Sunday Slacks,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-153,02_street_labels.md,THRIFT KING,Crown Hanger Tote,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
-EXT-FSH-154,02_street_labels.md,THRIFT KING,Lookbook look 1,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
-EXT-FSH-155,02_street_labels.md,THRIFT KING,Lookbook look 2,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
-EXT-FSH-156,02_street_labels.md,THRIFT KING,Drop poster,drop poster,Fashion prompt §8; SB-035; SB-037,Era 2,PROPOSAL,no-text-poster
-EXT-FSH-157,03_shoes.md,Updraft Athletic,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-158,03_shoes.md,Updraft Athletic,Updraft 1,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-159,03_shoes.md,Updraft Athletic,Updraft 1,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-160,03_shoes.md,Updraft Athletic,Updraft 2,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-161,03_shoes.md,Updraft Athletic,Updraft 2,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-162,03_shoes.md,Updraft Athletic,"Updraft 3 ""Rainmaker""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-163,03_shoes.md,Updraft Athletic,"Updraft 3 ""Rainmaker""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-164,03_shoes.md,Updraft Athletic,Updraft 4,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-165,03_shoes.md,Updraft Athletic,Updraft 4,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-166,03_shoes.md,Updraft Athletic,Updraft 5,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-167,03_shoes.md,Updraft Athletic,Updraft 5,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-168,03_shoes.md,Updraft Athletic,Updraft 6,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-169,03_shoes.md,Updraft Athletic,Updraft 6,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-170,03_shoes.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-171,03_shoes.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-172,03_shoes.md,Updraft Athletic,Updraft 8,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-173,03_shoes.md,Updraft Athletic,Updraft 8,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-174,03_shoes.md,Updraft Athletic,Updraft 9,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-175,03_shoes.md,Updraft Athletic,Updraft 9,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-176,03_shoes.md,Updraft Athletic,Updraft 10,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-177,03_shoes.md,Updraft Athletic,Updraft 10,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-178,03_shoes.md,Updraft Athletic,Updraft 11,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-179,03_shoes.md,Updraft Athletic,Updraft 11,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-180,03_shoes.md,Updraft Athletic,Updraft 12,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-181,03_shoes.md,Updraft Athletic,Updraft 12,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-182,03_shoes.md,Updraft Athletic,Updraft 13,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-183,03_shoes.md,Updraft Athletic,Updraft 13,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-184,03_shoes.md,Updraft Athletic,Updraft 14,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-185,03_shoes.md,Updraft Athletic,Updraft 14,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-186,03_shoes.md,Updraft Athletic,Rimrattler,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-187,03_shoes.md,Updraft Athletic,Rimrattler,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-188,03_shoes.md,Updraft Athletic,Glasshouse,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-189,03_shoes.md,Updraft Athletic,Glasshouse,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-190,03_shoes.md,Kazekiri,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-191,03_shoes.md,Kazekiri,Kiri runner,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-192,03_shoes.md,Kazekiri,Kiri runner,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-193,03_shoes.md,Kazekiri,Ikazuchi spike,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-194,03_shoes.md,Kazekiri,Ikazuchi spike,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-195,03_shoes.md,Kazekiri,Sora trail,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-196,03_shoes.md,Kazekiri,Sora trail,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-197,03_shoes.md,Kazekiri,Kiri Tempo,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-198,03_shoes.md,Kazekiri,Kiri Tempo,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-199,03_shoes.md,Kazekiri,Shimo,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-200,03_shoes.md,Kazekiri,Shimo,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-201,03_shoes.md,Kazekiri,Yudachi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-202,03_shoes.md,Kazekiri,Yudachi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-203,03_shoes.md,Kazekiri,Hibana,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-204,03_shoes.md,Kazekiri,Hibana,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-205,03_shoes.md,Kazekiri,Ikazuchi XC,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-206,03_shoes.md,Kazekiri,Ikazuchi XC,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-207,03_shoes.md,Halberton,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-208,03_shoes.md,Halberton,Halberton 31,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-209,03_shoes.md,Halberton,Halberton 31,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-210,03_shoes.md,Halberton,"Halberton 31 ""Last Supper""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-211,03_shoes.md,Halberton,"Halberton 31 ""Last Supper""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-212,03_shoes.md,Halberton,Halberton Club,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-213,03_shoes.md,Halberton,Halberton Club,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-214,03_shoes.md,Halberton,Halberton Deck,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-215,03_shoes.md,Halberton,Halberton Deck,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-216,03_shoes.md,Halberton,Halberton 31 Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-217,03_shoes.md,Halberton,Halberton 31 Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-218,03_shoes.md,Halberton,Halberton Chalk,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-219,03_shoes.md,Halberton,Halberton Chalk,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-220,03_shoes.md,Halberton,Halberton Lane,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-221,03_shoes.md,Halberton,Halberton Lane,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-222,03_shoes.md,Halberton,Halberton Vestry,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-223,03_shoes.md,Halberton,Halberton Vestry,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-224,03_shoes.md,Deadweight,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-225,03_shoes.md,Deadweight,Vulc 9,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-226,03_shoes.md,Deadweight,Vulc 9,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-227,03_shoes.md,Deadweight,Grind Pro,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-228,03_shoes.md,Deadweight,Grind Pro,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-229,03_shoes.md,Deadweight,Slab,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-230,03_shoes.md,Deadweight,Slab,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-231,03_shoes.md,Deadweight,Vulc 9 Hi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-232,03_shoes.md,Deadweight,Vulc 9 Hi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-233,03_shoes.md,Deadweight,Ballast,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-234,03_shoes.md,Deadweight,Ballast,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-235,03_shoes.md,Deadweight,Sinker,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-236,03_shoes.md,Deadweight,Sinker,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-237,03_shoes.md,Deadweight,Plumb,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-238,03_shoes.md,Deadweight,Plumb,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-239,03_shoes.md,Deadweight,Cinderblock,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-240,03_shoes.md,Deadweight,Cinderblock,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-241,03_shoes.md,Tallow & Hide,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-242,03_shoes.md,Tallow & Hide,Ranger 10-inch,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-243,03_shoes.md,Tallow & Hide,Ranger 10-inch,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-244,03_shoes.md,Tallow & Hide,Engineer,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-245,03_shoes.md,Tallow & Hide,Engineer,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-246,03_shoes.md,Tallow & Hide,Wader Hi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-247,03_shoes.md,Tallow & Hide,Wader Hi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-248,03_shoes.md,Tallow & Hide,Ranger 6-inch,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-249,03_shoes.md,Tallow & Hide,Ranger 6-inch,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-250,03_shoes.md,Tallow & Hide,Trapline,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-251,03_shoes.md,Tallow & Hide,Trapline,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-252,03_shoes.md,Tallow & Hide,Fireline Logger,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-253,03_shoes.md,Tallow & Hide,Fireline Logger,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-254,03_shoes.md,Tallow & Hide,Pinewood Chelsea,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-255,03_shoes.md,Tallow & Hide,Pinewood Chelsea,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-256,03_shoes.md,Tallow & Hide,Ridgeback Chukka,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-257,03_shoes.md,Tallow & Hide,Ridgeback Chukka,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-258,03_shoes.md,Nightjar,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-259,03_shoes.md,Nightjar,NJ-1 Assault Low,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-260,03_shoes.md,Nightjar,NJ-1 Assault Low,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-261,03_shoes.md,Nightjar,NJ-2 Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-262,03_shoes.md,Nightjar,NJ-2 Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-263,03_shoes.md,Nightjar,Doorkicker Boot,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-264,03_shoes.md,Nightjar,Doorkicker Boot,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
-EXT-FSH-265,03_shoes.md,Nightjar,NJ-3 Approach,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-266,03_shoes.md,Nightjar,NJ-3 Approach,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-267,03_shoes.md,Nightjar,NJ-4 Desert Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-268,03_shoes.md,Nightjar,NJ-4 Desert Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-269,03_shoes.md,Nightjar,NJ-5 Jungle,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-270,03_shoes.md,Nightjar,NJ-5 Jungle,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-271,03_shoes.md,Nightjar,Stairwell Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-272,03_shoes.md,Nightjar,Stairwell Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-273,03_shoes.md,Nightjar,Hallway Low,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-274,03_shoes.md,Nightjar,Hallway Low,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
-EXT-FSH-275,03_shoes.md,Updraft Athletic,"Updraft Abductor Lows ""Evidence Bag""",side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-276,03_shoes.md,Updraft Athletic,"Updraft Abductor Lows ""Evidence Bag""",sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-277,03_shoes.md,Halberton,"Triple-Black Halberton 31 ""Felony""",side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-278,03_shoes.md,Halberton,"Triple-Black Halberton 31 ""Felony""",sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-279,03_shoes.md,Rookwood,Private emblem,emblem sheet,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,PROPOSAL,new-emblem;private-line
-EXT-FSH-280,03_shoes.md,Rookwood,Rookwood Vanities,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-281,03_shoes.md,Rookwood,Rookwood Vanities,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-282,03_shoes.md,Updraft Athletic,1991 Updraft Inflator Hi,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-283,03_shoes.md,Updraft Athletic,1991 Updraft Inflator Hi,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-284,03_shoes.md,Halberton,Harbor Pour Mids,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-285,03_shoes.md,Halberton,Harbor Pour Mids,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-286,03_shoes.md,Halberton,Grass-Stained Groundskeepers,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-287,03_shoes.md,Halberton,Grass-Stained Groundskeepers,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
-EXT-FSH-288,04_watches_jewellery.md,Aubertin & Fils,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-289,04_watches_jewellery.md,Aubertin & Fils,Corvanne,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-290,04_watches_jewellery.md,Aubertin & Fils,Everwind,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-291,04_watches_jewellery.md,Aubertin & Fils,Corvanne in solid gold,watch macro,Fashion prompt §8; SB-040; originality bible E1; XO-05,Era 1 and 2,PROPOSAL,new-reference;XO-05-open
-EXT-FSH-292,04_watches_jewellery.md,Tidecaster,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-293,04_watches_jewellery.md,Tidecaster,Tidecaster 300m,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-294,04_watches_jewellery.md,Mainspring Brothers,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-295,04_watches_jewellery.md,Mainspring Brothers,Lantern Hand,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-296,04_watches_jewellery.md,Mainspring Brothers,Hunter-case pocket watch,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-297,04_watches_jewellery.md,Kurotetsu Tokei,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-298,04_watches_jewellery.md,Kurotetsu Tokei,Ten-Thousand-Year,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-299,04_watches_jewellery.md,Halcrow,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-300,04_watches_jewellery.md,Halcrow,Pacecall Chrono,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
-EXT-FSH-301,04_watches_jewellery.md,Aubertin & Fils,"Full set: watch, box and papers",flat lay,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,full-set
-EXT-FSH-302,04_watches_jewellery.md,Frostline Jewellers,Emblem,emblem sheet,Fashion prompt §8; SB-040,Era 1 and 2,PROPOSAL,new-emblem
-EXT-FSH-303,04_watches_jewellery.md,Frostline Jewellers,The Harbor Link chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-304,04_watches_jewellery.md,Frostline Jewellers,Rope chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-305,04_watches_jewellery.md,Frostline Jewellers,Tennis chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-306,04_watches_jewellery.md,Frostline Jewellers,Franco chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-307,04_watches_jewellery.md,Frostline Jewellers,Crew chain piece,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
-EXT-FSH-308,04_watches_jewellery.md,Frostline Jewellers,Trophy boss-head pendant,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
-EXT-FSH-309,04_watches_jewellery.md,Frostline Jewellers,Car pendant,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
-EXT-FSH-310,04_watches_jewellery.md,Frostline Jewellers,Pinky signet ring,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-311,04_watches_jewellery.md,Frostline Jewellers,Cluster ring,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-312,04_watches_jewellery.md,Frostline Jewellers,Gold grill,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-313,04_watches_jewellery.md,Frostline Jewellers,Raw stones,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-314,04_watches_jewellery.md,Frostline Jewellers,Cut and graded parcel,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
-EXT-FSH-315,04_watches_jewellery.md,Unbranded,Rabbit fur coat,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
-EXT-FSH-316,04_watches_jewellery.md,Unbranded,Chinchilla coat,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
-EXT-FSH-317,04_watches_jewellery.md,Unbranded,The Floor-Length,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
-EXT-FSH-318,04_watches_jewellery.md,Unbranded,Cane and goblet set,flat lay,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
-EXT-FSH-319,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
-EXT-FSH-320,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
-EXT-FSH-321,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
-EXT-FSH-322,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
-EXT-FSH-323,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
-EXT-FSH-324,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
-EXT-FSH-325,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
-EXT-FSH-326,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
-EXT-FSH-327,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
-EXT-FSH-328,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
-EXT-FSH-329,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
-EXT-FSH-330,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
-EXT-FSH-331,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
-EXT-FSH-332,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
-EXT-FSH-333,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
-EXT-FSH-334,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
-EXT-FSH-335,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
-EXT-FSH-336,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
-EXT-FSH-337,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
-EXT-FSH-338,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
-EXT-FSH-339,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
-EXT-FSH-340,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
-EXT-FSH-341,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
-EXT-FSH-342,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
-EXT-FSH-343,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
-EXT-FSH-344,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
-EXT-FSH-345,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
-EXT-FSH-346,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
-EXT-FSH-347,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
-EXT-FSH-348,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
-EXT-FSH-349,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
-EXT-FSH-350,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
-EXT-FSH-351,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
-EXT-FSH-352,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
-EXT-FSH-353,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
-EXT-FSH-354,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
-EXT-FSH-355,05_grades.md,Unbranded,Authentication kit,flat lay,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,SB-038-tools
-EXT-FSH-356,05_grades.md,Unbranded,Provenance tag,flat lay,Fashion prompt §7 (provenance),Era 2,PROPOSAL,provenance-look
-EXT-FSH-357,06_faction_wardrobes.md,Castellano Commission,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; SB-039,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-358,06_faction_wardrobes.md,Volkov Bratva,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-359,06_faction_wardrobes.md,Red Lotus Triads,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-360,06_faction_wardrobes.md,Kuro-Kai Syndicate,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; SB-035,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-361,06_faction_wardrobes.md,Sovereign Crown,Wardrobe,wardrobe sheet,Passdown §6.1; SB-035; SB-036,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-362,06_faction_wardrobes.md,Cártel del Eclipse,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; story Gate 10 draft DOS-60,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-363,06_faction_wardrobes.md,Velvet Syndicate,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-034,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-364,06_faction_wardrobes.md,G-Mafia,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-69,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-365,06_faction_wardrobes.md,Deadstock Cartel (the Sneakerheads),Wardrobe,wardrobe sheet,Fashion prompt §3; passdown §6.2; SB-037; SB-038; story Gate 10 draft DOS-70,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-366,06_faction_wardrobes.md,Chosen Ones,Wardrobe,wardrobe sheet,Passdown §6.3; story Gate 10 draft DOS-72; SB-040,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-367,06_faction_wardrobes.md,Las Tóxicas,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-035; story Gate 10 draft DOS-78,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-368,06_faction_wardrobes.md,Purse-Head Moms,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-77,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-369,06_faction_wardrobes.md,BlackStone Asset Group,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-61,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-370,06_faction_wardrobes.md,Peninsula Club,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-73,Era 1 and 2,PROPOSAL,register-straight
-EXT-FSH-371,06_faction_wardrobes.md,Billionaire Apex Club (the Cliffs),Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-79; fashion prompt §2 (Overwatch Outfitters),Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-372,06_faction_wardrobes.md,The Boomers,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-65; fashion prompt §7,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-373,06_faction_wardrobes.md,Iron Hogs MC,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-75,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-374,06_faction_wardrobes.md,Antifun,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-66,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-375,06_faction_wardrobes.md,Black Cats,Wardrobe,wardrobe sheet,Passdown §6.3; SB-035; story Gate 10 draft DOS-71,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-376,06_faction_wardrobes.md,Rugpull Boyz,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-035,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-377,06_faction_wardrobes.md,Alpha Swole,Wardrobe,wardrobe sheet,Fashion prompt §3,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-378,06_faction_wardrobes.md,Copper Tweakers,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-80,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-379,06_faction_wardrobes.md,LARPers,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-81,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-380,06_faction_wardrobes.md,Racing crews,Wardrobe,wardrobe sheet,SB-035; story Gate 10 draft DOS-85,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-381,06_faction_wardrobes.md,2 Fast 2 Familia,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-74,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-382,06_faction_wardrobes.md,Iron Cradle Scrappers,Wardrobe,wardrobe sheet,SB-035; story Gate 10 draft DOS-84,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-383,06_faction_wardrobes.md,Trailer Park,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-76,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-384,06_faction_wardrobes.md,Disguised Aliens and the Men In Suits,Wardrobe,wardrobe sheet,Fashion prompt §3; passdown §6.3,Era 2,PROPOSAL,register-satire
-EXT-FSH-385,06_faction_wardrobes.md,Concrete Jam streetballers,Wardrobe,wardrobe sheet,SB-036; SB-033,Era 2,PROPOSAL,register-satire
-EXT-FSH-386,06_faction_wardrobes.md,Hood street kings (Drip),Wardrobe,wardrobe sheet,Fashion prompt §8 (pimp-empire Drip); passdown §6.3,Era 1 and 2,PROPOSAL,register-satire
-EXT-FSH-387,07_storefronts_and_events.md,Maison Vellacourt,Flagship salon on a glass arcade's top floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-388,07_storefronts_and_events.md,Maison Vellacourt,Neon-strip salon,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-389,07_storefronts_and_events.md,Ossian Grey,Docks shopfront with the original counter,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-390,07_storefronts_and_events.md,Sartoria Corvaglia,Gianna's floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-391,07_storefronts_and_events.md,Sartoria Corvaglia,Paolo's floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-392,07_storefronts_and_events.md,Nagare-Ya,The loom hall,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-393,07_storefronts_and_events.md,Golden Needle Hall,Up the stairs behind the herbalist,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-394,07_storefronts_and_events.md,Casa Solano,The house on the plaza,key art,SB-034,Era 1 and 2,CANON item,interior-only
-EXT-FSH-395,07_storefronts_and_events.md,BLOCKSMITH,Home-block shop,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-396,07_storefronts_and_events.md,TIDEWRACK,The van,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-397,07_storefronts_and_events.md,HAMMERHAND,Co-op store,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-398,07_storefronts_and_events.md,NULL SIGNAL,The dead-zone shop,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-399,07_storefronts_and_events.md,VELVET ROPE,Shop in an armoured SUV's boot,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-400,07_storefronts_and_events.md,COLD SHOULDER,Merch garage,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-401,07_storefronts_and_events.md,THRIFT KING,The dead department store,key art,SB-035,Era 1 and 2,CANON item,interior-only
-EXT-FSH-402,07_storefronts_and_events.md,Hang Time,Streetball shop with a half court,key art,Fashion prompt §8,Era 1 and 2,CANON item,interior-only
-EXT-FSH-403,07_storefronts_and_events.md,Cut & Sew,Crew uniform workshop,key art,Fashion prompt §8; SB-033,Era 1 and 2,CANON item,interior-only
-EXT-FSH-404,07_storefronts_and_events.md,Overwatch Outfitters,Tactical gear sold like handbags,key art,"Fashion prompt §2, §8",Era 1 and 2,CANON item,interior-only
-EXT-FSH-405,07_storefronts_and_events.md,Frostline Jewellers,The cutting room,key art,SB-040,Era 1 and 2,CANON item,interior-only
-EXT-FSH-406,07_storefronts_and_events.md,Hype Row,The release wall,key art,SB-037,Era 2,CANON item,interior-only
-EXT-FSH-407,07_storefronts_and_events.md,Hype Row,The campout,key art,SB-037; MI-016,Era 2,CANON item,interior-only
-EXT-FSH-408,07_storefronts_and_events.md,Hype Row,The raffle draw,key art,SB-037,Era 2,CANON item,interior-only
-EXT-FSH-409,07_storefronts_and_events.md,Hype Row,The back door,key art,SB-037,Era 2,CANON item,interior-only
-EXT-FSH-410,07_storefronts_and_events.md,Hype Row,The truck,key art,SB-037,Era 2,CANON item,interior-only
-EXT-FSH-411,07_storefronts_and_events.md,The Tape,Resale floor in a dead bank hall,key art,SB-037,Era 2,CANON item,interior-only
-EXT-FSH-412,07_storefronts_and_events.md,The Tape,The legit check at the door,key art,SB-037; SB-038,Era 2,CANON item,interior-only
-EXT-FSH-413,07_storefronts_and_events.md,Player base,Bench in a base,key art,SB-038,Era 2,CANON item,interior-only
-EXT-FSH-414,07_storefronts_and_events.md,Little Italy cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
-EXT-FSH-415,07_storefronts_and_events.md,Chinatown cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
-EXT-FSH-416,07_storefronts_and_events.md,Hype Row cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
-EXT-FSH-417,07_storefronts_and_events.md,Sully Paints,The customiser's studio,key art,SB-038,Era 2,CANON item,interior-only
-EXT-FSH-418,07_storefronts_and_events.md,Shoe-Shine Thrones,Throne in the Hood,key art,Fashion prompt §7,Era 1 and 2,CANON item,interior-only
-EXT-FSH-419,07_storefronts_and_events.md,Shoe-Shine Thrones,Throne in Little Italy,key art,Fashion prompt §7,Era 1 and 2,CANON item,interior-only
-EXT-FSH-420,07_storefronts_and_events.md,Player base,The Sneaker Wall,key art,Fashion prompt §7,Era 2,CANON item,interior-only
-EXT-FSH-421,07_storefronts_and_events.md,Garment district,Street-grade stall,key art,SB-046,Era 1 and 2,CANON item,interior-only
-EXT-FSH-422,07_storefronts_and_events.md,Garment district,Batch-grade factory floor,key art,SB-046,Era 2,CANON item,interior-only
-EXT-FSH-423,07_storefronts_and_events.md,Garment district,Mirror and Ghost atelier,key art,SB-046,Era 2,CANON item,interior-only
-EXT-FSH-424,07_storefronts_and_events.md,Deadstock Cartel,Gunpoint legit check,key art,Fashion prompt §3; SB-046,Era 2,CANON item,interior-only
-EXT-FSH-425,07_storefronts_and_events.md,Garment district,Forged-papers desk,key art,SB-046; SB-040,Era 2,CANON item,interior-only
-EXT-FSH-426,07_storefronts_and_events.md,Swap meet,Counterfeit row at the drive-in swap meet,key art,SB-046; MI-077,Era 1 and 2,CANON item,interior-only
-EXT-FSH-427,07_storefronts_and_events.md,Maison Vellacourt,Show in the casino ballroom,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-428,07_storefronts_and_events.md,Ossian Grey,Show on a pier in the rain,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-429,07_storefronts_and_events.md,Sartoria Corvaglia,Show in a church,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-430,07_storefronts_and_events.md,Nagare-Ya,Show in the loom hall,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-431,07_storefronts_and_events.md,Golden Needle Hall,Show in the night market,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-432,07_storefronts_and_events.md,Casa Solano,Show on the plaza,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-433,07_storefronts_and_events.md,Street labels,Street-label show on the backlot,key art,SB-045; MI-076,Era 2,CANON item,interior-only
-EXT-FSH-434,07_storefronts_and_events.md,All houses,The sample vault,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-435,07_storefronts_and_events.md,All houses,Closing night party,key art,SB-045,Era 2,CANON item,interior-only
-EXT-FSH-436,07_storefronts_and_events.md,Era 1,The shuttered 2007 poster,key art,SB-045,Era 1,CANON item,interior-only
-EXT-FSH-437,07_storefronts_and_events.md,Player label,Design studio,key art,SB-044,Era 2,CANON item,interior-only
-EXT-FSH-438,07_storefronts_and_events.md,Player label,Hype Row flagship win,key art,SB-044,Era 2,CANON item,interior-only
-EXT-FSH-439,07_storefronts_and_events.md,Tattoo artists,Seven artists' flash,key art,SB-043,Era 1 and 2,CANON item,interior-only
-EXT-FSH-440,07_storefronts_and_events.md,Barbers,Barbershop rumour mill,key art,SB-043,Era 1 and 2,CANON item,interior-only
+EXT-FSH-142,02_street_labels.md,COLD SHOULDER,Grid Walk Trackpant,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-143,02_street_labels.md,COLD SHOULDER,Lookbook look 1,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-144,02_street_labels.md,COLD SHOULDER,Lookbook look 2,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-145,02_street_labels.md,COLD SHOULDER,Drop poster,drop poster,Fashion prompt §8; SB-035; SB-037,Era 2,PROPOSAL,no-text-poster
+EXT-FSH-146,02_street_labels.md,THRIFT KING,Emblem,emblem sheet,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-147,02_street_labels.md,THRIFT KING,The Estate Box,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,CANON item,signature
+EXT-FSH-148,02_street_labels.md,THRIFT KING,"The Estate Box, opened",flat lay,Fashion prompt §8; SB-035,Era 1 and 2,CANON item,signature
+EXT-FSH-149,02_street_labels.md,THRIFT KING,Dead Band Tee,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-150,02_street_labels.md,THRIFT KING,Grandpa Cardigan,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-151,02_street_labels.md,THRIFT KING,Clubhouse Polo,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-152,02_street_labels.md,THRIFT KING,Pre-Owned Chore Coat,ghost mannequin,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-153,02_street_labels.md,THRIFT KING,Sunday Slacks,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-154,02_street_labels.md,THRIFT KING,Bowling Night Shirt,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-155,02_street_labels.md,THRIFT KING,Crown Hanger Tote,flat lay,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-156,02_street_labels.md,THRIFT KING,Lookbook look 1,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-157,02_street_labels.md,THRIFT KING,Lookbook look 2,lookbook,Fashion prompt §8; SB-035,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-158,02_street_labels.md,THRIFT KING,Drop poster,drop poster,Fashion prompt §8; SB-035; SB-037,Era 2,PROPOSAL,no-text-poster
+EXT-FSH-159,03_shoes.md,Updraft Athletic,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-160,03_shoes.md,Updraft Athletic,Updraft 1,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-161,03_shoes.md,Updraft Athletic,Updraft 1,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-162,03_shoes.md,Updraft Athletic,Updraft 2,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-163,03_shoes.md,Updraft Athletic,Updraft 2,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-164,03_shoes.md,Updraft Athletic,"Updraft 3 ""Rainmaker""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-165,03_shoes.md,Updraft Athletic,"Updraft 3 ""Rainmaker""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-166,03_shoes.md,Updraft Athletic,Updraft 4,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-167,03_shoes.md,Updraft Athletic,Updraft 4,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-168,03_shoes.md,Updraft Athletic,Updraft 5,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-169,03_shoes.md,Updraft Athletic,Updraft 5,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-170,03_shoes.md,Updraft Athletic,Updraft 6,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-171,03_shoes.md,Updraft Athletic,Updraft 6,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-172,03_shoes.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-173,03_shoes.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-174,03_shoes.md,Updraft Athletic,Updraft 8,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-175,03_shoes.md,Updraft Athletic,Updraft 8,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-176,03_shoes.md,Updraft Athletic,Updraft 9,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-177,03_shoes.md,Updraft Athletic,Updraft 9,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-178,03_shoes.md,Updraft Athletic,Updraft 10,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-179,03_shoes.md,Updraft Athletic,Updraft 10,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-180,03_shoes.md,Updraft Athletic,Updraft 11,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-181,03_shoes.md,Updraft Athletic,Updraft 11,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-182,03_shoes.md,Updraft Athletic,Updraft 12,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-183,03_shoes.md,Updraft Athletic,Updraft 12,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-184,03_shoes.md,Updraft Athletic,Updraft 13,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-185,03_shoes.md,Updraft Athletic,Updraft 13,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-186,03_shoes.md,Updraft Athletic,Updraft 14,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-187,03_shoes.md,Updraft Athletic,Updraft 14,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-188,03_shoes.md,Updraft Athletic,Rimrattler,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-189,03_shoes.md,Updraft Athletic,Rimrattler,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-190,03_shoes.md,Updraft Athletic,Glasshouse,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-191,03_shoes.md,Updraft Athletic,Glasshouse,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-192,03_shoes.md,Kazekiri,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-193,03_shoes.md,Kazekiri,Kiri runner,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-194,03_shoes.md,Kazekiri,Kiri runner,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-195,03_shoes.md,Kazekiri,Ikazuchi spike,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-196,03_shoes.md,Kazekiri,Ikazuchi spike,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-197,03_shoes.md,Kazekiri,Sora trail,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-198,03_shoes.md,Kazekiri,Sora trail,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-199,03_shoes.md,Kazekiri,Kiri Shun,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-200,03_shoes.md,Kazekiri,Kiri Shun,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-201,03_shoes.md,Kazekiri,Shimo,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-202,03_shoes.md,Kazekiri,Shimo,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-203,03_shoes.md,Kazekiri,Yudachi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-204,03_shoes.md,Kazekiri,Yudachi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-205,03_shoes.md,Kazekiri,Hibana,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-206,03_shoes.md,Kazekiri,Hibana,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-207,03_shoes.md,Kazekiri,Ikazuchi XC,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-208,03_shoes.md,Kazekiri,Ikazuchi XC,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-209,03_shoes.md,Halberton,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-210,03_shoes.md,Halberton,Halberton 31,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-211,03_shoes.md,Halberton,Halberton 31,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-212,03_shoes.md,Halberton,"Halberton 31 ""Last Supper""",side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-213,03_shoes.md,Halberton,"Halberton 31 ""Last Supper""",sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-214,03_shoes.md,Halberton,Halberton Club,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-215,03_shoes.md,Halberton,Halberton Club,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-216,03_shoes.md,Halberton,Halberton Deck,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-217,03_shoes.md,Halberton,Halberton Deck,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-218,03_shoes.md,Halberton,Halberton 31 Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-219,03_shoes.md,Halberton,Halberton 31 Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-220,03_shoes.md,Halberton,Halberton Chalk,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-221,03_shoes.md,Halberton,Halberton Chalk,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-222,03_shoes.md,Halberton,Halberton Lane,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-223,03_shoes.md,Halberton,Halberton Lane,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-224,03_shoes.md,Halberton,Halberton Vestry,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-225,03_shoes.md,Halberton,Halberton Vestry,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-226,03_shoes.md,Deadweight,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-227,03_shoes.md,Deadweight,Vulc 9,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-228,03_shoes.md,Deadweight,Vulc 9,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-229,03_shoes.md,Deadweight,Grind Pro,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-230,03_shoes.md,Deadweight,Grind Pro,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-231,03_shoes.md,Deadweight,Slab,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-232,03_shoes.md,Deadweight,Slab,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-233,03_shoes.md,Deadweight,Vulc 9 Hi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-234,03_shoes.md,Deadweight,Vulc 9 Hi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-235,03_shoes.md,Deadweight,Ballast,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-236,03_shoes.md,Deadweight,Ballast,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-237,03_shoes.md,Deadweight,Sinker,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-238,03_shoes.md,Deadweight,Sinker,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-239,03_shoes.md,Deadweight,Plumb,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-240,03_shoes.md,Deadweight,Plumb,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-241,03_shoes.md,Deadweight,Cinderblock,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-242,03_shoes.md,Deadweight,Cinderblock,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-243,03_shoes.md,Tallow & Hide,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-244,03_shoes.md,Tallow & Hide,Ranger 10-inch,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-245,03_shoes.md,Tallow & Hide,Ranger 10-inch,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-246,03_shoes.md,Tallow & Hide,Engineer,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-247,03_shoes.md,Tallow & Hide,Engineer,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-248,03_shoes.md,Tallow & Hide,Wader Hi,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-249,03_shoes.md,Tallow & Hide,Wader Hi,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-250,03_shoes.md,Tallow & Hide,Ranger 6-inch,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-251,03_shoes.md,Tallow & Hide,Ranger 6-inch,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-252,03_shoes.md,Tallow & Hide,Trapline,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-253,03_shoes.md,Tallow & Hide,Trapline,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-254,03_shoes.md,Tallow & Hide,Fireline Logger,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-255,03_shoes.md,Tallow & Hide,Fireline Logger,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-256,03_shoes.md,Tallow & Hide,Pinewood Chelsea,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-257,03_shoes.md,Tallow & Hide,Pinewood Chelsea,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-258,03_shoes.md,Tallow & Hide,Ridgeback Chukka,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-259,03_shoes.md,Tallow & Hide,Ridgeback Chukka,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-260,03_shoes.md,Nightjar,Emblem,emblem sheet,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-261,03_shoes.md,Nightjar,NJ-1 Assault Low,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-262,03_shoes.md,Nightjar,NJ-1 Assault Low,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-263,03_shoes.md,Nightjar,NJ-2 Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-264,03_shoes.md,Nightjar,NJ-2 Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-265,03_shoes.md,Nightjar,Doorkicker Boot,side profile,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-266,03_shoes.md,Nightjar,Doorkicker Boot,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,CANON item,
+EXT-FSH-267,03_shoes.md,Nightjar,NJ-3 Approach,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-268,03_shoes.md,Nightjar,NJ-3 Approach,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-269,03_shoes.md,Nightjar,NJ-4 Desert Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-270,03_shoes.md,Nightjar,NJ-4 Desert Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-271,03_shoes.md,Nightjar,NJ-5 Jungle,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-272,03_shoes.md,Nightjar,NJ-5 Jungle,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-273,03_shoes.md,Nightjar,Stairwell Mid,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-274,03_shoes.md,Nightjar,Stairwell Mid,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-275,03_shoes.md,Nightjar,Hallway Low,side profile,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-276,03_shoes.md,Nightjar,Hallway Low,sneaker three-quarter,Fashion prompt §8; SB-036,Era 1 and 2,PROPOSAL,new-model
+EXT-FSH-277,03_shoes.md,Updraft Athletic,"Updraft Abductor Lows ""Evidence Bag""",side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-278,03_shoes.md,Updraft Athletic,"Updraft Abductor Lows ""Evidence Bag""",sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-279,03_shoes.md,Halberton,"Triple-Black Halberton 31 ""Felony""",side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-280,03_shoes.md,Halberton,"Triple-Black Halberton 31 ""Felony""",sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-281,03_shoes.md,Rookwood,Private emblem,emblem sheet,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,PROPOSAL,new-emblem;private-line
+EXT-FSH-282,03_shoes.md,Rookwood,Rookwood Vanities,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-283,03_shoes.md,Rookwood,Rookwood Vanities,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-284,03_shoes.md,Updraft Athletic,1991 Updraft Inflator Hi,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-285,03_shoes.md,Updraft Athletic,1991 Updraft Inflator Hi,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-286,03_shoes.md,Halberton,Harbor Pour Mids,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-287,03_shoes.md,Halberton,Harbor Pour Mids,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-288,03_shoes.md,Halberton,Grass-Stained Groundskeepers,side profile,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-289,03_shoes.md,Halberton,Grass-Stained Groundskeepers,sneaker three-quarter,"Fashion prompt §8; SB-039; originality bible XO-02, E1",Era 2,CANON item,grail;rename-pending-XO-02
+EXT-FSH-290,04_watches_jewellery.md,Aubertin & Fils,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-291,04_watches_jewellery.md,Aubertin & Fils,Corvanne,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-292,04_watches_jewellery.md,Aubertin & Fils,Everwind,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-293,04_watches_jewellery.md,Aubertin & Fils,Corvanne in solid gold,watch macro,Fashion prompt §8; SB-040; originality bible E1; XO-05,Era 1 and 2,PROPOSAL,new-reference;XO-05-open
+EXT-FSH-294,04_watches_jewellery.md,Tidecaster,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-295,04_watches_jewellery.md,Tidecaster,Tidecaster 300m,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-296,04_watches_jewellery.md,Mainspring Brothers,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-297,04_watches_jewellery.md,Mainspring Brothers,Lantern Hand,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-298,04_watches_jewellery.md,Mainspring Brothers,Hunter-case pocket watch,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-299,04_watches_jewellery.md,Kurotetsu Tokei,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-300,04_watches_jewellery.md,Kurotetsu Tokei,Ten-Thousand-Year,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-301,04_watches_jewellery.md,Halcrow,Emblem and dial language,emblem sheet,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-302,04_watches_jewellery.md,Halcrow,Pacecall Chrono,watch macro,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,
+EXT-FSH-303,04_watches_jewellery.md,Aubertin & Fils,"Full set: watch, box and papers",flat lay,Fashion prompt §8; SB-040; originality bible E1,Era 1 and 2,CANON item,full-set
+EXT-FSH-304,04_watches_jewellery.md,Frostline Jewellers,Emblem,emblem sheet,Fashion prompt §8; SB-040,Era 1 and 2,PROPOSAL,new-emblem
+EXT-FSH-305,04_watches_jewellery.md,Frostline Jewellers,The Harbor Link chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-306,04_watches_jewellery.md,Frostline Jewellers,Rope chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-307,04_watches_jewellery.md,Frostline Jewellers,Tennis chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-308,04_watches_jewellery.md,Frostline Jewellers,Franco chain,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-309,04_watches_jewellery.md,Frostline Jewellers,Crew chain piece,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
+EXT-FSH-310,04_watches_jewellery.md,Frostline Jewellers,Trophy boss-head pendant,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
+EXT-FSH-311,04_watches_jewellery.md,Frostline Jewellers,Car pendant,jewellery on black velvet,Fashion prompt §8; SB-040,Era 2,CANON item,
+EXT-FSH-312,04_watches_jewellery.md,Frostline Jewellers,Pinky signet ring,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-313,04_watches_jewellery.md,Frostline Jewellers,Cluster ring,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-314,04_watches_jewellery.md,Frostline Jewellers,Gold grill,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-315,04_watches_jewellery.md,Frostline Jewellers,Raw stones,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-316,04_watches_jewellery.md,Frostline Jewellers,Cut and graded parcel,jewellery on black velvet,Fashion prompt §8; SB-040,Era 1 and 2,CANON item,
+EXT-FSH-317,04_watches_jewellery.md,Unbranded,Rabbit fur coat,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
+EXT-FSH-318,04_watches_jewellery.md,Unbranded,Chinchilla coat,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
+EXT-FSH-319,04_watches_jewellery.md,Unbranded,The Floor-Length,ghost mannequin,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
+EXT-FSH-320,04_watches_jewellery.md,Unbranded,Cane and goblet set,flat lay,Fashion prompt §8 (pimp-empire Drip),Era 1 and 2,CANON item,aura-Era-2;maker-unassigned
+EXT-FSH-321,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
+EXT-FSH-322,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
+EXT-FSH-323,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
+EXT-FSH-324,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
+EXT-FSH-325,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
+EXT-FSH-326,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
+EXT-FSH-327,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
+EXT-FSH-328,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
+EXT-FSH-329,05_grades.md,Updraft Athletic,"Updraft 7 ""Gold Cage""",counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
+EXT-FSH-330,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
+EXT-FSH-331,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
+EXT-FSH-332,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
+EXT-FSH-333,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
+EXT-FSH-334,05_grades.md,Maison Vellacourt,The Velvet Twelve,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
+EXT-FSH-335,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
+EXT-FSH-336,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
+EXT-FSH-337,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
+EXT-FSH-338,05_grades.md,Maison Vellacourt,The Velvet Twelve,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
+EXT-FSH-339,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
+EXT-FSH-340,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
+EXT-FSH-341,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
+EXT-FSH-342,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
+EXT-FSH-343,05_grades.md,BLOCKSMITH,Tuyere Hoodie,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
+EXT-FSH-344,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
+EXT-FSH-345,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
+EXT-FSH-346,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
+EXT-FSH-347,05_grades.md,BLOCKSMITH,Tuyere Hoodie,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
+EXT-FSH-348,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Mint,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Mint
+EXT-FSH-349,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Light,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Light
+EXT-FSH-350,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Carried,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Carried
+EXT-FSH-351,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Worked,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Worked
+EXT-FSH-352,05_grades.md,Aubertin & Fils,Corvanne,wear grade: Relic,Fashion prompt §7 (skins with patina); SB-033; SB-038,Era 2,CANON item,wear-Relic
+EXT-FSH-353,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Street,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Street;tells-proposal
+EXT-FSH-354,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Batch,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Batch;tells-proposal
+EXT-FSH-355,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Mirror,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Mirror;tells-proposal
+EXT-FSH-356,05_grades.md,Aubertin & Fils,Corvanne,counterfeit grade: Ghost,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,fake-Ghost;tells-proposal
+EXT-FSH-357,05_grades.md,Unbranded,Authentication kit,flat lay,Fashion prompt §8 (The Mirror Trade); SB-046; SB-038,Era 2,CANON item,SB-038-tools
+EXT-FSH-358,05_grades.md,Unbranded,Provenance tag,flat lay,Fashion prompt §7 (provenance),Era 2,PROPOSAL,provenance-look
+EXT-FSH-359,06_faction_wardrobes.md,Castellano Commission,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; SB-039,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-360,06_faction_wardrobes.md,Volkov Bratva,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-361,06_faction_wardrobes.md,Red Lotus Triads,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-362,06_faction_wardrobes.md,Kuro-Kai Syndicate,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; SB-035,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-363,06_faction_wardrobes.md,Sovereign Crown,Wardrobe,wardrobe sheet,Passdown §6.1; SB-035; SB-036,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-364,06_faction_wardrobes.md,Cártel del Eclipse,Wardrobe,wardrobe sheet,Passdown §6.1; SB-034; story Gate 10 draft DOS-60,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-365,06_faction_wardrobes.md,Velvet Syndicate,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-034,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-366,06_faction_wardrobes.md,G-Mafia,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-69,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-367,06_faction_wardrobes.md,Deadstock Cartel (the Sneakerheads),Wardrobe,wardrobe sheet,Fashion prompt §3; passdown §6.2; SB-037; SB-038; story Gate 10 draft DOS-70,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-368,06_faction_wardrobes.md,Chosen Ones,Wardrobe,wardrobe sheet,Passdown §6.3; story Gate 10 draft DOS-72; SB-040,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-369,06_faction_wardrobes.md,Las Tóxicas,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-035; story Gate 10 draft DOS-78,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-370,06_faction_wardrobes.md,Purse-Head Moms,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-77,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-371,06_faction_wardrobes.md,BlackStone Asset Group,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-61,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-372,06_faction_wardrobes.md,Peninsula Club,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-73,Era 1 and 2,PROPOSAL,register-straight
+EXT-FSH-373,06_faction_wardrobes.md,Billionaire Apex Club (the Cliffs),Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-79; fashion prompt §2 (Overwatch Outfitters),Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-374,06_faction_wardrobes.md,The Boomers,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-65; fashion prompt §7,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-375,06_faction_wardrobes.md,Iron Hogs MC,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-75,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-376,06_faction_wardrobes.md,Antifun,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-66,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-377,06_faction_wardrobes.md,Black Cats,Wardrobe,wardrobe sheet,Passdown §6.3; SB-035; story Gate 10 draft DOS-71,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-378,06_faction_wardrobes.md,Rugpull Boyz,Wardrobe,wardrobe sheet,Fashion prompt §3; SB-035,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-379,06_faction_wardrobes.md,Alpha Swole,Wardrobe,wardrobe sheet,Fashion prompt §3,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-380,06_faction_wardrobes.md,Copper Tweakers,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-80,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-381,06_faction_wardrobes.md,LARPers,Wardrobe,wardrobe sheet,Fashion prompt §3; story Gate 10 draft DOS-81,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-382,06_faction_wardrobes.md,Racing crews,Wardrobe,wardrobe sheet,SB-035; story Gate 10 draft DOS-85,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-383,06_faction_wardrobes.md,2 Fast 2 Familia,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-74,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-384,06_faction_wardrobes.md,Iron Cradle Scrappers,Wardrobe,wardrobe sheet,SB-035; story Gate 10 draft DOS-84,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-385,06_faction_wardrobes.md,Trailer Park,Wardrobe,wardrobe sheet,Story Gate 10 draft DOS-76,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-386,06_faction_wardrobes.md,Loose Cannon Precinct,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-64,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-387,06_faction_wardrobes.md,Bates Corporate Security,Wardrobe,wardrobe sheet,Passdown §6.2; story Gate 10 draft DOS-87,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-388,06_faction_wardrobes.md,White Hoods,Wardrobe,wardrobe sheet,Passdown §6.3; story Gate 10 draft DOS-67,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-389,06_faction_wardrobes.md,Cave Emirate,Wardrobe,wardrobe sheet,Passdown §6.3; story Gate 10 draft DOS-68,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-390,06_faction_wardrobes.md,Manbun E-Bike Gang and the two-wheel crews,Wardrobe,wardrobe sheet,Passdown §6.3; SB-035,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-391,06_faction_wardrobes.md,Lab Coat Cabal,Wardrobe,wardrobe sheet,Passdown §6.3,Era 2,PROPOSAL,register-satire
+EXT-FSH-392,06_faction_wardrobes.md,4th Reich Chrononauts,Wardrobe,wardrobe sheet,Passdown §6.3,Era 2,PROPOSAL,register-satire
+EXT-FSH-393,06_faction_wardrobes.md,Disguised Aliens and the Men In Suits,Wardrobe,wardrobe sheet,Fashion prompt §3; passdown §6.3,Era 2,PROPOSAL,register-satire
+EXT-FSH-394,06_faction_wardrobes.md,Concrete Jam streetballers,Wardrobe,wardrobe sheet,SB-036; SB-033,Era 2,PROPOSAL,register-satire
+EXT-FSH-395,06_faction_wardrobes.md,Hood street kings (Drip),Wardrobe,wardrobe sheet,Fashion prompt §8 (pimp-empire Drip); passdown §6.3,Era 1 and 2,PROPOSAL,register-satire
+EXT-FSH-396,07_storefronts_and_events.md,Maison Vellacourt,Flagship salon on a glass arcade's top floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-397,07_storefronts_and_events.md,Maison Vellacourt,Neon-strip salon,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-398,07_storefronts_and_events.md,Ossian Grey,Docks shopfront with the original counter,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-399,07_storefronts_and_events.md,Sartoria Corvaglia,Gianna's floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-400,07_storefronts_and_events.md,Sartoria Corvaglia,Paolo's floor,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-401,07_storefronts_and_events.md,Nagare-Ya,The loom hall,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-402,07_storefronts_and_events.md,Golden Needle Hall,Up the stairs behind the herbalist,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-403,07_storefronts_and_events.md,Casa Solano,The house on the plaza,key art,SB-034,Era 1 and 2,CANON item,interior-only
+EXT-FSH-404,07_storefronts_and_events.md,BLOCKSMITH,Home-block shop,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-405,07_storefronts_and_events.md,TIDEWRACK,The van,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-406,07_storefronts_and_events.md,HAMMERHAND,Co-op store,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-407,07_storefronts_and_events.md,NULL SIGNAL,The dead-zone shop,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-408,07_storefronts_and_events.md,VELVET ROPE,Shop in an armoured SUV's boot,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-409,07_storefronts_and_events.md,COLD SHOULDER,Merch garage,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-410,07_storefronts_and_events.md,THRIFT KING,The dead department store,key art,SB-035,Era 1 and 2,CANON item,interior-only
+EXT-FSH-411,07_storefronts_and_events.md,Hang Time,Streetball shop with a half court,key art,Fashion prompt §8,Era 1 and 2,CANON item,interior-only
+EXT-FSH-412,07_storefronts_and_events.md,Cut & Sew,Crew uniform workshop,key art,Fashion prompt §8; SB-033,Era 1 and 2,CANON item,interior-only
+EXT-FSH-413,07_storefronts_and_events.md,Overwatch Outfitters,Tactical gear sold like handbags,key art,"Fashion prompt §2, §8",Era 1 and 2,CANON item,interior-only
+EXT-FSH-414,07_storefronts_and_events.md,Frostline Jewellers,The cutting room,key art,SB-040,Era 1 and 2,CANON item,interior-only
+EXT-FSH-415,07_storefronts_and_events.md,Hype Row,The release wall,key art,SB-037,Era 2,CANON item,interior-only
+EXT-FSH-416,07_storefronts_and_events.md,Hype Row,The campout,key art,SB-037; MI-016,Era 2,CANON item,interior-only
+EXT-FSH-417,07_storefronts_and_events.md,Hype Row,The raffle draw,key art,SB-037,Era 2,CANON item,interior-only
+EXT-FSH-418,07_storefronts_and_events.md,Hype Row,The back door,key art,SB-037,Era 2,CANON item,interior-only
+EXT-FSH-419,07_storefronts_and_events.md,Hype Row,The truck,key art,SB-037,Era 2,CANON item,interior-only
+EXT-FSH-420,07_storefronts_and_events.md,The Tape,Resale floor in a dead bank hall,key art,SB-037,Era 2,CANON item,interior-only
+EXT-FSH-421,07_storefronts_and_events.md,The Tape,The legit check at the door,key art,SB-037; SB-038,Era 2,CANON item,interior-only
+EXT-FSH-422,07_storefronts_and_events.md,Player base,Bench in a base,key art,SB-038,Era 2,CANON item,interior-only
+EXT-FSH-423,07_storefronts_and_events.md,Little Italy cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
+EXT-FSH-424,07_storefronts_and_events.md,Chinatown cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
+EXT-FSH-425,07_storefronts_and_events.md,Hype Row cobbler,Rented bench by the hour,key art,SB-038,Era 2,CANON item,interior-only
+EXT-FSH-426,07_storefronts_and_events.md,Sully Paints,The customiser's studio,key art,SB-038,Era 2,CANON item,interior-only
+EXT-FSH-427,07_storefronts_and_events.md,Shoe-Shine Thrones,Throne in the Hood,key art,Fashion prompt §7,Era 1 and 2,CANON item,interior-only
+EXT-FSH-428,07_storefronts_and_events.md,Shoe-Shine Thrones,Throne in Little Italy,key art,Fashion prompt §7,Era 1 and 2,CANON item,interior-only
+EXT-FSH-429,07_storefronts_and_events.md,Player base,The Sneaker Wall,key art,Fashion prompt §7,Era 2,CANON item,interior-only
+EXT-FSH-430,07_storefronts_and_events.md,Garment district,Street-grade stall,key art,SB-046,Era 1 and 2,CANON item,interior-only
+EXT-FSH-431,07_storefronts_and_events.md,Garment district,Batch-grade factory floor,key art,SB-046,Era 2,CANON item,interior-only
+EXT-FSH-432,07_storefronts_and_events.md,Garment district,Mirror and Ghost atelier,key art,SB-046,Era 2,CANON item,interior-only
+EXT-FSH-433,07_storefronts_and_events.md,Deadstock Cartel,Gunpoint legit check,key art,Fashion prompt §3; SB-046,Era 2,CANON item,interior-only
+EXT-FSH-434,07_storefronts_and_events.md,Garment district,Forged-papers desk,key art,SB-046; SB-040,Era 2,CANON item,interior-only
+EXT-FSH-435,07_storefronts_and_events.md,Swap meet,Counterfeit row at the drive-in swap meet,key art,SB-046; MI-077,Era 1 and 2,CANON item,interior-only
+EXT-FSH-436,07_storefronts_and_events.md,Maison Vellacourt,Show in the casino ballroom,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-437,07_storefronts_and_events.md,Ossian Grey,Show on a pier in the rain,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-438,07_storefronts_and_events.md,Sartoria Corvaglia,Show in a church,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-439,07_storefronts_and_events.md,Nagare-Ya,Show in the loom hall,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-440,07_storefronts_and_events.md,Golden Needle Hall,Show in the night market,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-441,07_storefronts_and_events.md,Casa Solano,Show on the plaza,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-442,07_storefronts_and_events.md,Street labels,Street-label show on the backlot,key art,SB-045; MI-076,Era 2,CANON item,interior-only
+EXT-FSH-443,07_storefronts_and_events.md,All houses,The sample vault,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-444,07_storefronts_and_events.md,All houses,Closing night party,key art,SB-045,Era 2,CANON item,interior-only
+EXT-FSH-445,07_storefronts_and_events.md,Era 1,The shuttered 2007 poster,key art,SB-045,Era 1,CANON item,interior-only
+EXT-FSH-446,07_storefronts_and_events.md,Player label,Design studio,key art,SB-044,Era 2,CANON item,interior-only
+EXT-FSH-447,07_storefronts_and_events.md,Player label,Hype Row flagship win,key art,SB-044,Era 2,CANON item,interior-only
+EXT-FSH-448,07_storefronts_and_events.md,Tattoo artists,Seven artists' flash,key art,SB-043,Era 1 and 2,CANON item,interior-only
+EXT-FSH-449,07_storefronts_and_events.md,Barbers,Barbershop rumour mill,key art,SB-043,Era 1 and 2,CANON item,interior-only

@@ -105,6 +105,8 @@ class Registry:
 
     def add(self, part, subject, sheet, source, era, status, text, short, flags=""):
         pid = "EXT-ART-%03d" % (len(self.items) + 1)
+        if "minor" in flags:
+            text = text.replace("realistic adult proportions", "realistic, age-appropriate child proportions")
         if len(short) > 349:
             raise ValueError("compact prompt too long for %s (%d)" % (pid, len(short)))
         self.items.append(dict(id=pid, part=part, subject=subject, sheet=sheet, source=source,

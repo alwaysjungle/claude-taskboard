@@ -5,13 +5,13 @@ Format: `- [T-###](tasks/T-###.md) | Owner | Title`
 ## Ready
 
 - [T-004](tasks/T-004.md) | - | Fortuna Bay radio stations, DJ banter and in-world ad scripts
-- [T-005](tasks/T-005.md) | - | Fortuna Bay vehicle roster v4 proposals with concept art prompts
 - [T-006](tasks/T-006.md) | - | Fortuna Bay GDD v2.13 change digest (read-only audit)
 - [T-001](tasks/T-001.md) | - | Example task: replace with a real one
 
 ## In progress
 
 - [T-003](tasks/T-003.md) | claude-b | Fortuna Bay fashion and wearables concept art prompt pack
+- [T-005](tasks/T-005.md) | claude-d | Fortuna Bay vehicle roster v4 proposals with concept art prompts
 - [T-002](tasks/T-002.md) | claude-a | Fortuna Bay concept art prompt bible (characters, factions, world bosses)
 
 ## Blocked

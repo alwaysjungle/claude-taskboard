@@ -28,7 +28,7 @@ New makers were needed for: military ground vehicles (no v3 maker builds tanks),
 
 ### EXT-VEH-MK-03 · Pell & Truss Railcar Co.
 - **Origin:** USA. **Decoder:** Budd, Pullman-Standard, EMD, Bombardier rail.
-- **Slogan:** "On Time, Eventually."
+- **Slogan:** "The City Moves When We Say So."
 - **Turf:** Old Downtown rail yards, New Downtown monorail barn, Iron Cradle trestles. **Crews:** City Transit Authority, freight lines.
 - **Division:** rail, monorail, cable cars (037 to 040).
 - **Emblem:** a railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green.
@@ -36,7 +36,7 @@ New makers were needed for: military ground vehicles (no v3 maker builds tanks),
 
 ### EXT-VEH-MK-04 · Bucket Brigade Apparatus Co.
 - **Origin:** USA. **Decoder:** Pierce, Seagrave, E-ONE, KME.
-- **Slogan:** "We Arrive Before the Lawsuit."
+- **Slogan:** "Six Minutes, Door to Door."
 - **Turf:** firehouses citywide, the Bates corridor firehouse. **Crew:** Fortuna Bay Fire Department.
 - **Division:** fire apparatus (022 to 025).
 - **Emblem:** two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red. Avoid: the Maltese cross (a real fire-service emblem in wide use).
@@ -63,8 +63,10 @@ Most v4 vehicles are working machines with no personality, so A5 does not apply.
 
 ## Model names: screening record
 
-Web searches were run for the names most likely to hit a real mark (8 Dec 2026): Marrick, Granitefall (dropped), Chernozem, Pell & Truss, Bucket Brigade, Longquan, Myasnik, Plenum, Crosstown, Golden Years, Hadal (dropped: a real submersible maker sells a "Hadal" system, so 082 is "Trench Sphere"), Lock-Out 6, Powder Day, Mud Tax, Due Process, Grand Jury.
+Web searches were run for the names most likely to hit a real mark (8 Dec 2026): Marrick, Granitefall (dropped), Chernozem, Pell & Truss, Bucket Brigade, Longquan, Myasnik, Plenum, Crosstown, Golden Years (later renamed Heritage), Hadal (dropped: a real submersible maker sells a "Hadal" system, so 082 is "Trench Sphere"), Lock-Out 6, Powder Day, Mud Tax, Due Process, Grand Jury.
 
-Near-hits recorded and kept: **Due Process** is the title of a small 2019 tactical shooter (not a famous mark; used here in its ordinary legal meaning); **Golden Hour** (032) is a common medical term; **Live at Five** (057) is a common broadcast phrase; **Foam Party** (028) and **Open Bar** (087) are common phrases.
+Near-hits recorded and kept: **Golden Hour** (032) is a common medical term; **Open Bar** (087) is a common phrase; **Grand Jury** (020) is an ordinary legal term.
 
-Every other name was self-screened against the bible's rules and the clash list (v3 in-world names, makers, story and map names, the racing roster's makers) but **not web-searched**; they are listed in 99 for the roster owner's C1 pass. Names avoided on sight: Abrams, Stryker, Humvee, BearCat, BTR, Chaika, ZiL, Crown Vic, Transit (a real van model in the same trade as Dearborn's inspiration), Ranger (same), Rocket Belt (a real 1960s product), "The Beast" (the real state car's nickname), First Due, Hadal, Granite, Silver Arrow, Widowmaker (clashes with EUR-09 and DOM-03), Eminent Domain (clashes with IND-04), Alibi (clashes with the Alibi Hotels), Fiduciary (clashes with SEA-35), Rook (clashes with Corbin Rook), Last Ride (the racing roster's hearse).
+Changed after the blind review (rule 11): **Due Process** (015, a real game title) → **Summary Judgment**; **Live at Five** (057, a real newscast title) → **Top of the Hour**; **Weekend Warrior** (012, a real trailer and RV brand, same trade) → **Drill Weekend**; **Booze Cruise** (087) → **Night Cruise**; 'Glass Commute' and 'Short Commute' (037, 089) dropped because they echoed v3's SEA-17 'The Last Commute'; 'Kurier Concierge' (031) dropped because it read as a variant of v3's SVC-03 Kurier 3500.
+
+Every other name was self-screened against the bible's rules and the clash list (v3 in-world names, makers, story and map names, the racing roster's makers) but **not web-searched**; they are listed in 99 for the roster owner's C1 pass. Names avoided on sight: Abrams, Stryker, Humvee, BearCat, BTR, Chaika, ZiL, Crown Vic, Transit (a real van model in the same trade as Dearborn's inspiration), Ranger (same), Rocket Belt (a real 1960s product), "The Beast" (the real state car's nickname), First Due, Hadal, Granite, Silver Arrow, Commute (echoes SEA-17), Kurier (SVC-03), Widowmaker (clashes with EUR-09 and DOM-03), Eminent Domain (clashes with IND-04), Alibi (clashes with the Alibi Hotels), Fiduciary (clashes with SEA-35), Rook (clashes with Corbin Rook), Last Ride (the racing roster's hearse).

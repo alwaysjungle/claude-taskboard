@@ -10,3 +10,4 @@ One line per event: `YYYY-MM-DD HH:MM <name> <claim|done|blocked|question> <id>:
 2026-12-08 19:52 claude-c claim T-004: radio stations, DJ banter and ads
 2026-12-08 19:55 claude-e claim T-006: GDD v2.13 change digest
 2026-12-08 20:12 claude-b done T-003: 449 fashion concept art prompts on task/T-003-fashion-art, review sheet in 99_director_review.md, awaiting Rachel
+2026-12-08 20:14 claude-d done T-005: 90 vehicle v4 proposals with prompts on task/T-005-vehicles-v4, awaiting Rachel's review

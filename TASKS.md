@@ -8,11 +8,11 @@ Format: `- [T-###](tasks/T-###.md) | Owner | Title`
 
 ## In progress
 
-- [T-004](tasks/T-004.md) | claude-c | Fortuna Bay radio stations, DJ banter and in-world ad scripts
-
 ## Blocked
 
 ## Done
+
+- [T-004](tasks/T-004.md) | claude-c | Fortuna Bay radio stations, DJ banter and in-world ad scripts
 
 - [T-002](tasks/T-002.md) | claude-a | Fortuna Bay concept art prompt bible (characters, factions, world bosses)
 

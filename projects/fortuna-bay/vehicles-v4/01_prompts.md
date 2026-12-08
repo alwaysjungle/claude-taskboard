@@ -115,155 +115,143 @@ Chernozem Machine Works · 1979 · Hauler · Both
 
 > Concept art of the Permafrost 6x6 Truck, a fictional 1979 Soviet-era 6x6 bonneted cargo truck from the parody marque Chernozem Machine Works. Proportions and silhouette inspired by Ural-375 / Ural-4320 6x6, redrawn as an original design. Key features: faded olive paint, long bonnet, high ground clearance, canvas tilt over the bed, six single tyres, spare wheel behind the cab. Maker emblem: A ploughshare crossed with a heavy track link, over three furrow lines, inside a circle, faded brick red on steel grey, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: star, hammer and sickle, no national insignia. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-14 · Faction signatures
-
-### EXT-VEH-020 · Plenum Limousine
-Chernozem Machine Works · 1977 · Classic Muscle · Both
-
-> Concept art of the Plenum Limousine, a fictional 1977 1970s Soviet-era state limousine from the parody marque Chernozem Machine Works. Proportions and silhouette inspired by GAZ-14 Chaika / ZiL-115, redrawn as an original design. Key features: gloss black paint, long formal three-box body, upright chrome grille, chrome side trim, curtains drawn in the rear windows, wide whitewall-free tyres. Maker emblem: A ploughshare crossed with a heavy track link, over three furrow lines, inside a circle, faded brick red on steel grey, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: star, hammer and sickle, no national insignia. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-04 · Military ground and the M certificates
-
-### EXT-VEH-021 · Super-Heavy Prototype '57 'Grand Jury'
+### EXT-VEH-020 · Super-Heavy Prototype '57 'Grand Jury'
 Marrick Ordnance Works · 1957 · Tank · Era 2
 
 > Concept art of the Super-Heavy Prototype '57 'Grand Jury', a fictional 1957 1950s super-heavy prototype tank from the parody marque Marrick Ordnance Works. Proportions and silhouette inspired by T28 / T29 heavy tank prototypes, redrawn as an original design. Key features: faded olive paint, low casemate hull with no turret, a long thick gun set in the front plate, doubled tracks on each side, riveted stowage boxes. Maker emblem: A square-headed rivet set in a cogged ring, with three short chevrons stacked beneath it, inside a blunt-cornered shield-free square plate, olive drab and flat black, stencilled small on the hull front and both sides; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: star, eagle, no national insignia. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-19 · Era 2 exotics
-
-### EXT-VEH-022 · Thrust Harness 'Short Commute'
-Burbank & Bethpage Black Projects · 1968 · Airship / Oddity · Era 2
-
-> Concept art of the Thrust Harness 'Short Commute', a fictional 1968 1960s rocket backpack from the parody marque Burbank & Bethpage Black Projects. Proportions and silhouette inspired by Bell Rocket Belt / 1960s jet belt programmes, redrawn as an original design. Key features: polished steel twin fuel tanks, two downward bell nozzles, padded shoulder frame, tubular hand-control bars with twist grips, no wearer. Maker emblem: A black triangle with a single open eye outline, low-visibility grey stencil, on the tail fin; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter front view, standing upright on a plain display stand. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-04 · Military ground and the M certificates
-
-### EXT-VEH-023 · Dredged '58 Walker Hull
+### EXT-VEH-021 · Dredged '58 Walker Hull
 Iron Cradle Scrappers · 1958 · Mech · Era 2
 
 > Concept art of the Dredged '58 Walker Hull, a fictional 1958 1950s two-legged walking machine hull from the parody marque Iron Cradle Scrappers. Proportions and silhouette inspired by 1950s atomic-age walking-mech concept art, redrawn as an original design. Key features: rust-streaked riveted steel, rounded cockpit dome with small round windows, two thick piston-jointed legs, stub arms with no weapons, barnacles and dried harbour mud. Maker emblem: A horseshoe magnet with lightning sparks, welded from scrap steel, rust and black, hand-painted on the bodywork; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Low three-quarter view from the ground, whole structure in frame. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-05 · Fire service
 
-### EXT-VEH-024 · Pumper 1500 'Hydrant Hog'
+### EXT-VEH-022 · Pumper 1500 'Hydrant Hog'
 Bucket Brigade Apparatus Co. · 2017 · Fire & Rescue · Both
 
 > Concept art of the Pumper 1500 'Hydrant Hog', a fictional 2017 custom-cab fire engine pumper from the parody marque Bucket Brigade Apparatus Co.. Proportions and silhouette inspired by Pierce Enforcer / Seagrave Marauder pumper, redrawn as an original design. Key features: fire-engine red with a white cab roof and plain reflective stripes, no lettering, chrome front bumper, side pump panel with gauges, hose bed at the rear, roof light bar. Maker emblem: Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: maltese cross. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-025 · Tiller Ladder 105 'Long Story'
+### EXT-VEH-023 · Tiller Ladder 105 'Long Story'
 Bucket Brigade Apparatus Co. · 2014 · Fire & Rescue · Both
 
 > Concept art of the Tiller Ladder 105 'Long Story', a fictional 2014 tractor-drawn aerial ladder fire truck from the parody marque Bucket Brigade Apparatus Co.. Proportions and silhouette inspired by Pierce / Seagrave tractor-drawn aerial (tiller), redrawn as an original design. Key features: fire-engine red with plain reflective stripes and no lettering, long trailer carrying a stowed aerial ladder, a rear tiller cab, chrome compartments, roof light bars. Maker emblem: Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: maltese cross. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-026 · Heavy Rescue 'Spill Kit'
+### EXT-VEH-024 · Heavy Rescue 'Spill Kit'
 Bucket Brigade Apparatus Co. · 2020 · Fire & Rescue · Both
 
 > Concept art of the Heavy Rescue 'Spill Kit', a fictional 2020 heavy rescue and hazmat fire truck from the parody marque Bucket Brigade Apparatus Co.. Proportions and silhouette inspired by Heavy rescue / hazmat squad body, redrawn as an original design. Key features: red lower body with a white upper body and plain stripes, no lettering, tall walk-in box body with roll-up compartment doors, telescoping light tower on the roof, front winch. Maker emblem: Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: maltese cross. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-027 · Brush Engine 4x4 'Fog Line'
+### EXT-VEH-025 · Brush Engine 4x4 'Fog Line'
 Bucket Brigade Apparatus Co. · 2018 · Fire & Rescue · Both
 
 > Concept art of the Brush Engine 4x4 'Fog Line', a fictional 2018 4x4 wildland brush fire truck from the parody marque Bucket Brigade Apparatus Co.. Proportions and silhouette inspired by Type 3 / Type 6 wildland brush engine, redrawn as an original design. Key features: red and white paint with plain stripes and no lettering, short crew cab, flatbed with a water tank and hose reel, steel brush guard, off-road tyres, roof light bar. Maker emblem: Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: maltese cross. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
+### EXT-VEH-026 · Scooper Amphibian 'Lake Drinker'
+Castor Bushcraft · 1994 · Bush / Floatplane · Both
+
+> Concept art of the Scooper Amphibian 'Lake Drinker', a fictional 1994 twin-engine amphibious water bomber from the parody marque Castor Bushcraft. Proportions and silhouette inspired by Canadair CL-215 / CL-415 water bomber, redrawn as an original design. Key features: yellow and red paint with no lettering, boat-shaped hull, high straight wing with wingtip floats, two turboprop engines, water scoop doors under the hull. Maker emblem: A beaver's flat tail crossed with a canoe paddle, inside a circle, red and cream, on the tail fin; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter front view, moored at rest on calm water, propeller still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-027 · Fireboat 'Wet Blanket'
+Gulf Coast Ironhull · 1988 · Workboat · Both
+
+> Concept art of the Fireboat 'Wet Blanket', a fictional 1988 harbour fireboat from the parody marque Gulf Coast Ironhull. Proportions and silhouette inspired by Harbour fireboats (municipal), redrawn as an original design. Key features: red hull and white superstructure with no lettering, three brass water cannons on raised platforms, short mast with floodlights, tyre fenders. Maker emblem: A riveted ship's bollard with a coiled rope, on a rectangular cast plate, rust red and black, on the hull side near the bow; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter bow view, afloat at rest on flat calm water. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-028 · Crash Tender 6x6 'Foam Party'
+Kattegat Port Machinery · 2016 · Port & Utility · Both
+
+> Concept art of the Crash Tender 6x6 'Foam Party', a fictional 2016 6x6 airport crash tender from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Rosenbauer Panther / Oshkosh Striker ARFF, redrawn as an original design. Key features: lime-yellow paint with plain reflective stripes and no lettering, wide low cab with a huge windscreen, roof foam turret, folded piercing boom, six large wheels. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
 ## G-06 · Ambulance, coroner and private medicine
 
-### EXT-VEH-028 · Box Ambulance 'Meter Running'
+### EXT-VEH-029 · Box Ambulance 'Meter Running'
 Dearborn Ironworks · 2021 · Ambulance & Medical · Both
 
 > Concept art of the Box Ambulance 'Meter Running', a fictional 2021 box ambulance from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by Ford E-450 Type III ambulance, redrawn as an original design. Key features: white body with red and yellow reflective chevrons and no lettering, square modular box at the rear, light bars on the box corners, rear double doors, cab-chassis front. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-029 · Coroner's Panel Van 'Toe Tag'
+### EXT-VEH-030 · Coroner's Panel Van 'Toe Tag'
 Crossfire General · 2012 · Ambulance & Medical · Both
 
 > Concept art of the Coroner's Panel Van 'Toe Tag', a fictional 2012 windowless medical examiner panel van from the parody marque Crossfire General. Proportions and silhouette inspired by Chevrolet Express medical-examiner van, redrawn as an original design. Key features: dark navy paint with no markings, windowless rear, small roof-mounted refrigeration unit, plain steel wheels, rear double doors. Maker emblem: Two crossed pistons over a small target ring, inside a circle, chrome and red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-030 · Kurier Concierge 'House Call'
+### EXT-VEH-031 · Kurier Concierge 'House Call'
 Silber-Stern AMG · 2025 · Ambulance & Medical · Both
 
 > Concept art of the Kurier Concierge 'House Call', a fictional 2025 luxury high-roof mobile clinic van from the parody marque Silber-Stern AMG. Proportions and silhouette inspired by Mercedes-Benz Sprinter VIP mobile clinic conversions, redrawn as an original design. Key features: gloss black paint, high roof, privacy glass, a discreet green cross-shaped lamp on the roof only, chrome side step, polished black alloy wheels. Maker emblem: A stylised silver knight's helmet visor in profile, inside a narrow horizontal oval, chrome on black, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: no star of any kind. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-07 · Air and sea rescue
 
-### EXT-VEH-031 · Medevac Twin 'Golden Hour'
+### EXT-VEH-032 · Medevac Twin 'Golden Hour'
 Bellwether Rotorcraft · 2017 · Light Helicopter · Both
 
 > Concept art of the Medevac Twin 'Golden Hour', a fictional 2017 twin-engine air ambulance helicopter from the parody marque Bellwether Rotorcraft. Proportions and silhouette inspired by Bell 429 / Airbus H135 air ambulance, redrawn as an original design. Key features: white with red and yellow reflective stripes and no lettering, rear clamshell doors, searchlight under the nose, skid landing gear, four-blade main rotor. Maker emblem: A ram's-horn spiral forming a rotor disc, inside a circle, navy and white, on the tail boom; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bell shape. Front three-quarter view, parked on an empty airfield apron, engines off and rotors or propellers still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-032 · Coastwatch Rescue 'Long Tether'
+### EXT-VEH-033 · Coastwatch Rescue 'Long Tether'
 Stratford Verticale · 2008 · Heavy Helicopter · Both
 
 > Concept art of the Coastwatch Rescue 'Long Tether', a fictional 2008 search-and-rescue helicopter from the parody marque Stratford Verticale. Proportions and silhouette inspired by Sikorsky MH-60T / S-92 search-and-rescue, redrawn as an original design. Key features: bright orange and white paint with no lettering, rescue hoist above the side door, nose radar, searchlights, wheeled landing gear, four-blade main rotor. Maker emblem: A tall cypress tree crossed by a horizontal rotor blade, inside a rounded square, silver and navy, on the tail boom; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on an empty airfield apron, engines off and rotors or propellers still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-05 · Fire service
-
-### EXT-VEH-033 · Scooper Amphibian 'Lake Drinker'
-Castor Bushcraft · 1994 · Bush / Floatplane · Both
-
-> Concept art of the Scooper Amphibian 'Lake Drinker', a fictional 1994 twin-engine amphibious water bomber from the parody marque Castor Bushcraft. Proportions and silhouette inspired by Canadair CL-215 / CL-415 water bomber, redrawn as an original design. Key features: yellow and red paint with no lettering, boat-shaped hull, high straight wing with wingtip floats, two turboprop engines, water scoop doors under the hull. Maker emblem: A beaver's flat tail crossed with a canoe paddle, inside a circle, red and cream, on the tail fin; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter front view, moored at rest on calm water, propeller still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-### EXT-VEH-034 · Fireboat 'Wet Blanket'
-Gulf Coast Ironhull · 1988 · Workboat · Both
-
-> Concept art of the Fireboat 'Wet Blanket', a fictional 1988 harbour fireboat from the parody marque Gulf Coast Ironhull. Proportions and silhouette inspired by Harbour fireboats (municipal), redrawn as an original design. Key features: red hull and white superstructure with no lettering, three brass water cannons on raised platforms, short mast with floodlights, tyre fenders. Maker emblem: A riveted ship's bollard with a coiled rope, on a rectangular cast plate, rust red and black, on the hull side near the bow; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter bow view, afloat at rest on flat calm water. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-07 · Air and sea rescue
-
-### EXT-VEH-035 · Patrol Hovercraft 'Sandbar'
+### EXT-VEH-034 · Patrol Hovercraft 'Sandbar'
 Bremerton Marine Defense · 2012 · Patrol / Military · Both
 
 > Concept art of the Patrol Hovercraft 'Sandbar', a fictional 2012 patrol hovercraft from the parody marque Bremerton Marine Defense. Proportions and silhouette inspired by Griffon 2000TD / Coast Guard hovercraft, redrawn as an original design. Key features: grey hull with a black rubber skirt, enclosed cabin with wraparound windows, two large ducted rear propellers with rudders, searchlight on the cabin roof, no lettering. Maker emblem: A trident crossed with a lighthouse, inside a circle, grey and dark blue, low-visibility, on the hull side near the bow; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter bow view, resting on a plain concrete slipway, skirt deflated. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-08 · Transit and rail
 
-### EXT-VEH-036 · Crosstown 40 'Exact Change'
+### EXT-VEH-035 · Crosstown 40 'Exact Change'
 Sainte-Claire Coach · 2015 · Bus / Coach · Both
 
 > Concept art of the Crosstown 40 'Exact Change', a fictional 2015 low-floor city transit bus from the parody marque Sainte-Claire Coach. Proportions and silhouette inspired by New Flyer Xcelsior / Nova LFS city bus, redrawn as an original design. Key features: white and teal livery with plain stripes and no lettering, flat front with a large windscreen, folding bike rack on the nose, low floor, roof-mounted hybrid battery pod. Maker emblem: A maple seed spinning in flight, inside a horizontal oval, silver on burgundy, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-037 · Retired School Bus 'Recess Over'
+### EXT-VEH-036 · Retired School Bus 'Recess Over'
 Crossfire General · 1996 · Bus / Coach · Both
 
 > Concept art of the Retired School Bus 'Recess Over', a fictional 1996 decommissioned conventional school bus from the parody marque Crossfire General. Proportions and silhouette inspired by Thomas / Blue Bird conventional school bus, redrawn as an original design. Key features: long conventional bonnet, school-bus yellow half covered in rolled-on grey primer, stripped interior visible through the windows, flat black bumpers, no lettering. Maker emblem: Two crossed pistons over a small target ring, inside a circle, chrome and red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-038 · Overpass Monorail 'Glass Commute'
+### EXT-VEH-037 · Overpass Monorail 'Glass Commute'
 Pell & Truss Railcar Co. · 2011 · Rail & Transit · Both
 
 > Concept art of the Overpass Monorail 'Glass Commute', a fictional 2011 four-car straddle-beam monorail train from the parody marque Pell & Truss Railcar Co.. Proportions and silhouette inspired by Bombardier Innovia / Alweg-style straddle monorail, redrawn as an original design. Key features: white and silver bodywork with a dark glass band, rounded nose, sitting astride a concrete beam, sliding doors, no lettering. Maker emblem: A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green, on the cab nose; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at track level, standing on a short length of plain track, whole train in frame. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-039 · Old Line Subway Car 'Third Rail'
+### EXT-VEH-038 · Old Line Subway Car 'Third Rail'
 Pell & Truss Railcar Co. · 1972 · Rail & Transit · Both
 
 > Concept art of the Old Line Subway Car 'Third Rail', a fictional 1972 1970s stainless-steel subway train from the parody marque Pell & Truss Railcar Co.. Proportions and silhouette inspired by 1970s stainless subway cars (R44 / R46 era), redrawn as an original design. Key features: corrugated stainless steel sides covered in layered graffiti with no readable words, flat cab front with a single headlight pair, sliding doors, third-rail shoe gear. Maker emblem: A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green, on the cab nose; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at track level, standing on a short length of plain track, whole train in frame. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-040 · Road-Switcher & Boxcars 'Rolling Canvas'
+### EXT-VEH-039 · Road-Switcher & Boxcars 'Rolling Canvas'
 Pell & Truss Railcar Co. · 1978 · Rail & Transit · Both
 
 > Concept art of the Road-Switcher & Boxcars 'Rolling Canvas', a fictional 1978 diesel road-switcher locomotive with boxcars from the parody marque Pell & Truss Railcar Co.. Proportions and silhouette inspired by EMD GP38-2 road switcher with 50-ft boxcars, redrawn as an original design. Key features: weathered dark blue locomotive with a long hood and short cab, handrails and walkways, three boxcars behind it in rust brown carrying wordless graffiti. Maker emblem: A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green, on the cab nose; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at track level, standing on a short length of plain track, whole train in frame. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-041 · Incline Cable Car 'Gorge Bucket'
+### EXT-VEH-040 · Incline Cable Car 'Gorge Bucket'
 Pell & Truss Railcar Co. · 1931 · Rail & Transit · Both
 
 > Concept art of the Incline Cable Car 'Gorge Bucket', a fictional 1931 1930s stepped funicular cable car from the parody marque Pell & Truss Railcar Co.. Proportions and silhouette inspired by Counterbalanced funicular / incline railway cars, redrawn as an original design. Key features: varnished wood body stepped down its length on a steel frame, brass trim, rounded end windows, cable sheave below the frame, cream and maroon paint. Maker emblem: A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green, on the cab nose; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter view, hanging at rest from its haul cable beside a plain top-station platform. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-042 · Bay Commuter Ferry 'Rush Hour Tide'
+### EXT-VEH-041 · Bay Commuter Ferry 'Rush Hour Tide'
 Gulf Coast Ironhull · 2003 · Workboat · Both
 
 > Concept art of the Bay Commuter Ferry 'Rush Hour Tide', a fictional 2003 passenger catamaran ferry from the parody marque Gulf Coast Ironhull. Proportions and silhouette inspired by Passenger catamaran commuter ferry, redrawn as an original design. Key features: white aluminium twin hull, two decks of wraparound windows, open rear sun deck, waterjet transoms, teal stripe with no lettering. Maker emblem: A riveted ship's bollard with a coiled rope, on a rectangular cast plate, rust red and black, on the hull side near the bow; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter bow view, afloat at rest on flat calm water. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-043 · Hack Sedan 'Long Way Round'
+### EXT-VEH-042 · Hack Sedan 'Long Way Round'
 Crossfire General · 2008 · Heavy / SUV / Utility · Both
 
 > Concept art of the Hack Sedan 'Long Way Round', a fictional 2008 taxicab sedan from the parody marque Crossfire General. Proportions and silhouette inspired by Chevrolet Impala / Ford Crown Victoria taxicabs, redrawn as an original design. Key features: bright yellow paint with a black checker stripe and no lettering, plain roof sign box with no words, steel wheels with hubcaps, clear plastic partition inside. Maker emblem: Two crossed pistons over a small target ring, inside a circle, chrome and red, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-044 · Bates Valet Pod 'Five Stars'
+### EXT-VEH-043 · Bates Valet Pod 'Five Stars'
 Bates Chemicals & Pharma · 2026 · Heavy / SUV / Utility · Both
 
 > Concept art of the Bates Valet Pod 'Five Stars', a fictional 2026 driverless robotaxi pod from the parody marque Bates Chemicals & Pharma. Proportions and silhouette inspired by Waymo / Zoox driverless robotaxis, redrawn as an original design. Key features: pearl white symmetrical bubble body with no driver's seat, spinning sensor dome on the roof, small sensor pods at each corner, sliding side doors, teal accent lights. Maker emblem: A capsule pill split by a smiling corporate swoosh, inside a rounded square, white and teal, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-045 · Commuter Turboprop 'Middle Seat'
+### EXT-VEH-044 · Commuter Turboprop 'Middle Seat'
 Everett & Toulouse Airframe · 2014 · Airliner / Cargo · Both
 
 > Concept art of the Commuter Turboprop 'Middle Seat', a fictional 2014 twin-turboprop regional airliner from the parody marque Everett & Toulouse Airframe. Proportions and silhouette inspired by ATR 72 / Bombardier Q400 regional airliner, redrawn as an original design. Key features: white fuselage with a teal tail and no lettering, high straight wing with two turboprops, T-tail, retractable gear in fuselage sponsons, rows of small windows. Maker emblem: Two interlocking gear rings, one blue and one red, side by side, on the tail fin; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on an empty airfield apron, engines off and rotors or propellers still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-045 · Hi-Rail Inspection Truck 'Wrong Side of the Tracks'
+Dearborn Ironworks · 2013 · Port & Utility · Both
+
+> Concept art of the Hi-Rail Inspection Truck 'Wrong Side of the Tracks', a fictional 2013 hi-rail track inspection pickup truck from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by Ford F-550 hi-rail track inspection truck, redrawn as an original design. Key features: orange crew-cab utility truck with toolboxes, small steel rail guide wheels raised under the front and rear bumpers, amber roof beacons, no lettering. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-09 · City works and utilities
 
@@ -282,149 +270,135 @@ Allentown Bulldog · 2016 · Road & Concrete · Both
 
 > Concept art of the Vacuum Jetter 'Deep Clean', a fictional 2016 combination sewer vacuum truck from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Vactor 2100 combination sewer truck, redrawn as an original design. Key features: yellow tank body with a large vacuum boom folded over the cab, hose reel on the front bumper, debris tank at the rear, amber beacons, no lettering. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-08 · Transit and rail
-
-### EXT-VEH-049 · Hi-Rail Inspection Truck 'Wrong Side of the Tracks'
-Dearborn Ironworks · 2013 · Port & Utility · Both
-
-> Concept art of the Hi-Rail Inspection Truck 'Wrong Side of the Tracks', a fictional 2013 hi-rail track inspection pickup truck from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by Ford F-550 hi-rail track inspection truck, redrawn as an original design. Key features: orange crew-cab utility truck with toolboxes, small steel rail guide wheels raised under the front and rear bumpers, amber roof beacons, no lettering. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
 ## G-10 · Freight and industry
 
-### EXT-VEH-050 · Fuel Tanker Semi 'Last Gas'
+### EXT-VEH-049 · Fuel Tanker Semi 'Last Gas'
 Allentown Bulldog · 2015 · Hauler · Both
 
 > Concept art of the Fuel Tanker Semi 'Last Gas', a fictional 2015 semi-truck with an aluminium fuel tanker trailer from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Peterbilt / Mack tractor with aluminium fuel tanker, redrawn as an original design. Key features: red long-nose tractor, polished aluminium oval tanker trailer, hazard diamonds with symbols only and no words, chrome stacks. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-051 · Chemical Tanker Semi 'Proprietary Blend'
+### EXT-VEH-050 · Chemical Tanker Semi 'Proprietary Blend'
 Allentown Bulldog · 2019 · Hauler · Both
 
 > Concept art of the Chemical Tanker Semi 'Proprietary Blend', a fictional 2019 semi-truck with a framed ISO chemical tank from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Cab-over tractor with ISO chemical tank container, redrawn as an original design. Key features: white tractor, steel tank inside a rectangular frame on a skeletal trailer, tank painted teal with a white band, hazard diamond with a symbol only. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-14 · Faction signatures
-
-### EXT-VEH-052 · Reefer Truck 'Cold Cuts'
-Allentown Bulldog · 2007 · Box Truck · Both
-
-> Concept art of the Reefer Truck 'Cold Cuts', a fictional 2007 refrigerated box truck from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Medium-duty refrigerated box truck (meat delivery), redrawn as an original design. Key features: white box body with a refrigeration unit above the cab, plain red stripe with no lettering, roll-up rear door, chrome bumper, dual rear wheels. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-10 · Freight and industry
-
-### EXT-VEH-053 · Log Hauler 'Clear-Cut'
+### EXT-VEH-051 · Log Hauler 'Clear-Cut'
 Allentown Bulldog · 2001 · Forestry & Farm · Both
 
 > Concept art of the Log Hauler 'Clear-Cut', a fictional 2001 logging truck with a pole trailer from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Western Star / Kenworth logging truck with pole trailer, redrawn as an original design. Key features: faded green long-nose tractor with a headache rack, steel log bunks and stakes, separate pole trailer, chains slung over the stakes, no load. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-054 · Car Hauler 9-Car 'Inventory'
+### EXT-VEH-052 · Car Hauler 9-Car 'Inventory'
 Allentown Bulldog · 2017 · Hauler · Both
 
 > Concept art of the Car Hauler 9-Car 'Inventory', a fictional 2017 nine-car transporter truck from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Cottrell / Boydstun nine-car auto transport, redrawn as an original design. Key features: white cab-over tractor, two-deck open steel car-carrier trailer with hydraulic ramps, empty decks, chrome fuel tanks, no lettering. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-055 · Grapple Truck 'Finder's Fee'
+### EXT-VEH-053 · Grapple Truck 'Finder's Fee'
 Allentown Bulldog · 2009 · Hauler · Both
 
 > Concept art of the Grapple Truck 'Finder's Fee', a fictional 2009 knuckle-boom grapple scrap truck from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Knuckle-boom grapple scrap truck, redrawn as an original design. Key features: rust-streaked red cab, knuckle boom folded behind the cab with a four-tine grapple, open steel scrap bed, outrigger legs, worn tyres. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-05 · Fire service
-
-### EXT-VEH-056 · Crash Tender 6x6 'Foam Party'
-Kattegat Port Machinery · 2016 · Port & Utility · Both
-
-> Concept art of the Crash Tender 6x6 'Foam Party', a fictional 2016 6x6 airport crash tender from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Rosenbauer Panther / Oshkosh Striker ARFF, redrawn as an original design. Key features: lime-yellow paint with plain reflective stripes and no lettering, wide low cab with a huge windscreen, roof foam turret, folded piercing boom, six large wheels. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-11 · Airport ground
-
-### EXT-VEH-057 · Hydrant Dispenser 'Topped Off'
-Kattegat Port Machinery · 2012 · Port & Utility · Both
-
-> Concept art of the Hydrant Dispenser 'Topped Off', a fictional 2012 aviation refuelling dispenser truck from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Aviation hydrant dispenser / refueller truck, redrawn as an original design. Key features: white and yellow paint with no lettering, low cab, rear hydraulic lifting platform with guard rails, hose reels and meters, amber beacon. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-### EXT-VEH-058 · Baggage Train 'Carousel 9'
-Kattegat Port Machinery · 2010 · Port & Utility · Both
-
-> Concept art of the Baggage Train 'Carousel 9', a fictional 2010 electric baggage tractor towing carts from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Electric baggage tractor with cart train, redrawn as an original design. Key features: small yellow tug with an open seat and roll bar, towing four covered baggage carts with canvas side curtains, amber beacon. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-10 · Freight and industry
-
-### EXT-VEH-059 · Yard Tractor 'Shunt'
+### EXT-VEH-054 · Yard Tractor 'Shunt'
 Kattegat Port Machinery · 2018 · Port & Utility · Both
 
 > Concept art of the Yard Tractor 'Shunt', a fictional 2018 single-seat terminal tractor from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Kalmar Ottawa terminal tractor, redrawn as an original design. Key features: yellow paint with no lettering, offset one-seat cab with a rear door onto a deck, lifting fifth-wheel plate, short wheelbase, amber beacon. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
+## G-11 · Airport ground
+
+### EXT-VEH-055 · Hydrant Dispenser 'Topped Off'
+Kattegat Port Machinery · 2012 · Port & Utility · Both
+
+> Concept art of the Hydrant Dispenser 'Topped Off', a fictional 2012 aviation refuelling dispenser truck from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Aviation hydrant dispenser / refueller truck, redrawn as an original design. Key features: white and yellow paint with no lettering, low cab, rear hydraulic lifting platform with guard rails, hose reels and meters, amber beacon. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-056 · Baggage Train 'Carousel 9'
+Kattegat Port Machinery · 2010 · Port & Utility · Both
+
+> Concept art of the Baggage Train 'Carousel 9', a fictional 2010 electric baggage tractor towing carts from the parody marque Kattegat Port Machinery. Proportions and silhouette inspired by Electric baggage tractor with cart train, redrawn as an original design. Key features: small yellow tug with an open seat and roll bar, towing four covered baggage carts with canvas side curtains, amber beacon. Maker emblem: A stylised seagull over two stacked container blocks, inside a square, white on navy, on the side of the engine cover and the cab door; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view, parked on bare level ground with its arm, boom or bed at rest. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
 ## G-12 · Media and broadcast
 
-### EXT-VEH-060 · Mast Van 'Live at Five'
+### EXT-VEH-057 · Mast Van 'Live at Five'
 Dearborn Ironworks · 2014 · Box Truck · Both
 
 > Concept art of the Mast Van 'Live at Five', a fictional 2014 TV news van with a telescoping mast from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by Ford E-350 ENG / satellite news van, redrawn as an original design. Key features: white van with a plain blue stripe and no lettering, telescoping mast folded on the roof, satellite dish, side door, equipment racks visible inside. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-061 · Outside Broadcast Semi 'Instant Replay'
+### EXT-VEH-058 · Outside Broadcast Semi 'Instant Replay'
 Allentown Bulldog · 2020 · Hauler · Both
 
 > Concept art of the Outside Broadcast Semi 'Instant Replay', a fictional 2020 outside-broadcast production semi-trailer from the parody marque Allentown Bulldog. Proportions and silhouette inspired by 53-ft expanding OB production trailer, redrawn as an original design. Key features: gloss black tractor and trailer with no lettering, trailer sides expanded outward, roof camera crane and satellite dishes, steps and doors along the side. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-13 · Luxury and motorcades
 
-### EXT-VEH-062 · Stretch Limousine 'Red Carpet'
+### EXT-VEH-059 · Stretch Limousine 'Red Carpet'
 Imperial Vault · 2005 · Heavy / SUV / Utility · Both
 
 > Concept art of the Stretch Limousine 'Red Carpet', a fictional 2005 white stretch limousine from the parody marque Imperial Vault. Proportions and silhouette inspired by Lincoln Town Car stretch limousine, redrawn as an original design. Key features: pearl white paint, very long stretched middle section with small oval opera windows, chrome grille, polished chrome wheels, black privacy glass. Maker emblem: A round bank-vault door with a five-spoke wheel handle, polished gold, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-063 · Motorcade Limousine 'Press Conference'
+### EXT-VEH-060 · Motorcade Limousine 'Press Conference'
 Imperial Vault · 2023 · Armored · Both
 
 > Concept art of the Motorcade Limousine 'Press Conference', a fictional 2023 armoured state limousine from the parody marque Imperial Vault. Proportions and silhouette inspired by Cadillac presidential state car, redrawn as an original design. Key features: gloss black paint, tall heavy limousine body on a truck chassis, small thick windows, upright chrome grille, run-flat tyres, two small flag holders with no flags. Maker emblem: A round bank-vault door with a five-spoke wheel handle, polished gold, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-064 · Long Lapel '76 Coupe
+### EXT-VEH-061 · Long Lapel '76 Coupe
 Imperial Vault · 1976 · Classic Muscle · Both
 
 > Concept art of the Long Lapel '76 Coupe, a fictional 1976 1970s two-door luxury land-yacht coupe from the parody marque Imperial Vault. Proportions and silhouette inspired by 1976 Cadillac Eldorado / Coupe de Ville 'pimpmobile' builds, redrawn as an original design. Key features: deep purple metallic with a white vinyl landau roof, opera coach lamps, rear continental spare-wheel hump, wire wheels, long chrome bumpers. Maker emblem: A round bank-vault door with a five-spoke wheel handle, polished gold, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-14 · Faction signatures
-
-### EXT-VEH-065 · Ninefold State Saloon
-Longquan Motor Works · 2019 · Armored · Both
-
-> Concept art of the Ninefold State Saloon, a fictional 2019 formal armoured state saloon from the parody marque Longquan Motor Works. Proportions and silhouette inspired by Hongqi L5 state saloon, redrawn as an original design. Key features: gloss black paint, long upright three-box body, tall vertical chrome grille bars, round headlamps, chrome window frames, curtains in the rear windows, polished chrome wheels. Maker emblem: A straight sword blade standing point-up through a ring of nine small waves, inside a vertical lozenge, celadon green on polished black, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: dragon, no flag, no red banner. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
-## G-13 · Luxury and motorcades
-
-### EXT-VEH-066 · Party Coach 'Bottle Service'
+### EXT-VEH-062 · Party Coach 'Bottle Service'
 Sainte-Claire Coach · 2012 · Bus / Coach · Both
 
 > Concept art of the Party Coach 'Bottle Service', a fictional 2012 party bus highway coach from the parody marque Sainte-Claire Coach. Proportions and silhouette inspired by Prevost H3-45 party bus conversion, redrawn as an original design. Key features: gloss black coach with mirrored glass and a neon underglow strip, roof hatch, purple interior lights visible through the windows, polished wheels, no lettering. Maker emblem: A maple seed spinning in flight, inside a horizontal oval, silver on burgundy, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-14 · Faction signatures
 
-### EXT-VEH-067 · Fairway Warden 'Bylaw'
+### EXT-VEH-063 · Plenum Limousine
+Chernozem Machine Works · 1977 · Classic Muscle · Both
+
+> Concept art of the Plenum Limousine, a fictional 1977 1970s Soviet-era state limousine from the parody marque Chernozem Machine Works. Proportions and silhouette inspired by GAZ-14 Chaika / ZiL-115, redrawn as an original design. Key features: gloss black paint, long formal three-box body, upright chrome grille, chrome side trim, curtains drawn in the rear windows, wide whitewall-free tyres. Maker emblem: A ploughshare crossed with a heavy track link, over three furrow lines, inside a circle, faded brick red on steel grey, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: star, hammer and sickle, no national insignia. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-064 · Reefer Truck 'Cold Cuts'
+Allentown Bulldog · 2007 · Box Truck · Both
+
+> Concept art of the Reefer Truck 'Cold Cuts', a fictional 2007 refrigerated box truck from the parody marque Allentown Bulldog. Proportions and silhouette inspired by Medium-duty refrigerated box truck (meat delivery), redrawn as an original design. Key features: white box body with a refrigeration unit above the cab, plain red stripe with no lettering, roll-up rear door, chrome bumper, dual rear wheels. Maker emblem: A stylised bighorn ram skull, inside a horizontal rectangle, chrome, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bulldog, no dog. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-065 · Ninefold State Saloon
+Longquan Motor Works · 2019 · Armored · Both
+
+> Concept art of the Ninefold State Saloon, a fictional 2019 formal armoured state saloon from the parody marque Longquan Motor Works. Proportions and silhouette inspired by Hongqi L5 state saloon, redrawn as an original design. Key features: gloss black paint, long upright three-box body, tall vertical chrome grille bars, round headlamps, chrome window frames, curtains in the rear windows, polished chrome wheels. Maker emblem: A straight sword blade standing point-up through a ring of nine small waves, inside a vertical lozenge, celadon green on polished black, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: dragon, no flag, no red banner. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-066 · Fairway Warden 'Bylaw'
 Moline Greenfield · 2023 · Heavy / SUV / Utility · Both
 
 > Concept art of the Fairway Warden 'Bylaw', a fictional 2023 armoured electric golf cart from the parody marque Moline Greenfield. Proportions and silhouette inspired by Club Car / E-Z-GO electric golf car with armour package, redrawn as an original design. Key features: beige steel armour panels bolted over a golf-cart body, slotted armoured windscreen, roof canopy, empty rifle rack on the rear bag well, small whitewall tyres. Maker emblem: A sprouting seedling with two leaves inside a hexagon, yellow on green, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: deer. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-068 · Golden Years 36 Motorhome 'Fixed Income'
+### EXT-VEH-067 · Golden Years 36 Motorhome 'Fixed Income'
 Crossfire General · 1998 · Heavy / SUV / Utility · Both
 
 > Concept art of the Golden Years 36 Motorhome 'Fixed Income', a fictional 1998 1990s Class A motorhome from the parody marque Crossfire General. Proportions and silhouette inspired by 1990s Class A motorhome (Fleetwood Bounder type), redrawn as an original design. Key features: cream body with brown and gold swirl stripes and no lettering, flat front with a huge windscreen, roof air-conditioners and a satellite dish, awning rolled up on the side. Maker emblem: Two crossed pistons over a small target ring, inside a circle, chrome and red, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-069 · Pastel Route Van 'Sold Out'
+### EXT-VEH-068 · Pastel Route Van 'Sold Out'
 Takayama Motor Corp. · 1988 · Heavy / SUV / Utility · Both
 
 > Concept art of the Pastel Route Van 'Sold Out', a fictional 1988 1980s pastel cab-over van with a serving hatch from the parody marque Takayama Motor Corp.. Proportions and silhouette inspired by 1980s Toyota cab-over van (TownAce / HiAce), redrawn as an original design. Key features: pastel mint and cream two-tone paint, flat cab-over front, fold-up side serving hatch closed, chrome bumpers, small steel wheels with white caps, no lettering. Maker emblem: A stepped mountain peak with a small rising sun half-hidden behind it, inside a rounded square, chrome, centred on the grille and repeated on the wheel centre caps; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-070 · Market Three-Wheeler 'Wet Floor'
+### EXT-VEH-069 · Market Three-Wheeler 'Wet Floor'
 Longquan Motor Works · 2006 · Box Truck · Both
 
 > Concept art of the Market Three-Wheeler 'Wet Floor', a fictional 2006 three-wheel cargo truck from the parody marque Longquan Motor Works. Proportions and silhouette inspired by Chinese three-wheel cargo trucks (Zongshen / Lifan type), redrawn as an original design. Key features: pale blue open cab with a single headlight and handlebars, small rear cargo tray with low drop sides, three small wheels, canvas sun roof. Maker emblem: A straight sword blade standing point-up through a ring of nine small waves, inside a vertical lozenge, celadon green on polished black, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: dragon, no flag, no red banner. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: the wear described is original, with no player modifications or added weapons. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-071 · Longbody 'Dry Season'
+### EXT-VEH-070 · Longbody 'Dry Season'
 Bellwether Rotorcraft · 2011 · Light Helicopter · Both
 
 > Concept art of the Longbody 'Dry Season', a fictional 2011 single-engine light utility helicopter from the parody marque Bellwether Rotorcraft. Proportions and silhouette inspired by Bell 407 / Airbus H125, redrawn as an original design. Key features: dark green paint, long cabin with large side windows, extended fuel tank under the belly, high skids, four-blade main rotor, no registration or lettering. Maker emblem: A ram's-horn spiral forming a rotor disc, inside a circle, navy and white, on the tail boom; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Avoid: bell shape. Front three-quarter view, parked on an empty airfield apron, engines off and rotors or propellers still. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-### EXT-VEH-072 · Longtail Cargo E-Bike 'Oat Wagon'
+### EXT-VEH-071 · Longtail Cargo E-Bike 'Oat Wagon'
 Kronos & Soy-Volt · 2025 · Dirt / Street Bike · Both
 
 > Concept art of the Longtail Cargo E-Bike 'Oat Wagon', a fictional 2025 long-tail electric cargo bicycle from the parody marque Kronos & Soy-Volt. Proportions and silhouette inspired by Tern / Yuba longtail cargo e-bikes, redrawn as an original design. Key features: matte sage green frame, extended rear rack with large canvas panniers, small front basket, battery on the down tube, kickstand down. Maker emblem: A split hourglass whose lower half is a lightning bolt, inside a rounded square, orange and matcha green, on the side of the fuel tank; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Side profile turned slightly toward the viewer, parked on its side stand, no rider. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
+
+### EXT-VEH-072 · Soft-Serve Step Van '64 'Jingle Route'
+Dearborn Ironworks · 1964 · Box Truck · Both
+
+> Concept art of the Soft-Serve Step Van '64 'Jingle Route', a fictional 1964 1960s ice-cream step van from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by 1960s Ford / Divco ice-cream step van, redrawn as an original design. Key features: cream and pastel pink rounded body, sliding serving window on the side, small fibreglass ice-cream cone on the roof, chrome bumpers, no lettering and no faces. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ## G-15 · Off-road, snow and swamp
 
@@ -514,14 +488,12 @@ Kronos & Soy-Volt · 2024 · Dirt / Street Bike · Both
 
 > Concept art of the Electric Pedicab 'Calf Burn', a fictional 2024 electric-assist tourist pedicab from the parody marque Kronos & Soy-Volt. Proportions and silhouette inspired by Electric-assist pedicab, redrawn as an original design. Key features: bicycle front half, two-seat bench at the rear under a striped canopy, neon wheel lights, small speaker under the seat. Maker emblem: A split hourglass whose lower half is a lightning bolt, inside a rounded square, orange and matcha green, on the side of the fuel tank; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Side profile turned slightly toward the viewer, parked on its side stand, no rider. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
-## G-14 · Faction signatures
-
-### EXT-VEH-089 · Soft-Serve Step Van '64 'Jingle Route'
-Dearborn Ironworks · 1964 · Box Truck · Both
-
-> Concept art of the Soft-Serve Step Van '64 'Jingle Route', a fictional 1964 1960s ice-cream step van from the parody marque Dearborn Ironworks. Proportions and silhouette inspired by 1960s Ford / Divco ice-cream step van, redrawn as an original design. Key features: cream and pastel pink rounded body, sliding serving window on the side, small fibreglass ice-cream cone on the roof, chrome bumpers, no lettering and no faces. Maker emblem: A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges, centred on the grille; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Front three-quarter view at standing eye level. Stock condition as it first appears in the game: standard ride height, original wheels and paint, no aftermarket parts, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
-
 ## G-19 · Era 2 exotics
+
+### EXT-VEH-089 · Thrust Harness 'Short Commute'
+Burbank & Bethpage Black Projects · 1968 · Airship / Oddity · Era 2
+
+> Concept art of the Thrust Harness 'Short Commute', a fictional 1968 1960s rocket backpack from the parody marque Burbank & Bethpage Black Projects. Proportions and silhouette inspired by Bell Rocket Belt / 1960s jet belt programmes, redrawn as an original design. Key features: polished steel twin fuel tanks, two downward bell nozzles, padded shoulder frame, tubular hand-control bars with twist grips, no wearer. Maker emblem: A black triangle with a single open eye outline, low-visibility grey stencil, on the tail fin; an original flat graphic with no lettering, nothing like any real manufacturer's badge. Three-quarter front view, standing upright on a plain display stand. Stock condition as it first appears in the game: standard fit-out, no player modifications, no added weapons, no damage. Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials and reflections, soft even studio lighting, plain pale-grey backdrop with a soft ground shadow, whole vehicle in frame, 16:9. No people, no lettering, no watermark, no real-world logos; the only badge is the fictional maker emblem described.
 
 ### EXT-VEH-090 · Streamliner '38 'Borrowed Time'
 4th Reich Chrononauts · 1938 · Hypercar · Era 2
@@ -530,57 +502,55 @@ Dearborn Ironworks · 1964 · Box Truck · Both
 
 ## Maker emblems used in this pack
 
-**Dearborn Ironworks** (EXT-VEH-001, EXT-VEH-004, EXT-VEH-005, EXT-VEH-008, EXT-VEH-010, EXT-VEH-028, EXT-VEH-049, EXT-VEH-060, EXT-VEH-077, EXT-VEH-089): A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges.
+**Dearborn Ironworks** (EXT-VEH-001, EXT-VEH-004, EXT-VEH-005, EXT-VEH-008, EXT-VEH-010, EXT-VEH-029, EXT-VEH-045, EXT-VEH-057, EXT-VEH-072, EXT-VEH-077): A riveted steel I-beam crossed by a forge hammer, square plate badge, blackened steel with silver edges.
 
 **Iron Eagle Cycleworks** (EXT-VEH-002): A winged piston rod seen from the side, with blunt iron feathers, on a flat cast-iron plate shaped like a horseshoe, black and bronze (avoid: bar-and-shield, no eagle head).
 
-**Crossfire General** (EXT-VEH-003, EXT-VEH-006, EXT-VEH-029, EXT-VEH-037, EXT-VEH-043, EXT-VEH-068): Two crossed pistons over a small target ring, inside a circle, chrome and red.
+**Crossfire General** (EXT-VEH-003, EXT-VEH-006, EXT-VEH-030, EXT-VEH-036, EXT-VEH-042, EXT-VEH-067): Two crossed pistons over a small target ring, inside a circle, chrome and red.
 
-**Kronos & Soy-Volt** (EXT-VEH-007, EXT-VEH-072, EXT-VEH-088): A split hourglass whose lower half is a lightning bolt, inside a rounded square, orange and matcha green.
+**Kronos & Soy-Volt** (EXT-VEH-007, EXT-VEH-071, EXT-VEH-088): A split hourglass whose lower half is a lightning bolt, inside a rounded square, orange and matcha green.
 
-**Sainte-Claire Coach** (EXT-VEH-009, EXT-VEH-036, EXT-VEH-066): A maple seed spinning in flight, inside a horizontal oval, silver on burgundy.
+**Sainte-Claire Coach** (EXT-VEH-009, EXT-VEH-035, EXT-VEH-062): A maple seed spinning in flight, inside a horizontal oval, silver on burgundy.
 
-**Marrick Ordnance Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-011, EXT-VEH-012, EXT-VEH-013, EXT-VEH-014, EXT-VEH-015, EXT-VEH-016, EXT-VEH-017, EXT-VEH-021): A square-headed rivet set in a cogged ring, with three short chevrons stacked beneath it, inside a blunt-cornered shield-free square plate, olive drab and flat black (avoid: star, eagle, no national insignia).
+**Marrick Ordnance Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-011, EXT-VEH-012, EXT-VEH-013, EXT-VEH-014, EXT-VEH-015, EXT-VEH-016, EXT-VEH-017, EXT-VEH-020): A square-headed rivet set in a cogged ring, with three short chevrons stacked beneath it, inside a blunt-cornered shield-free square plate, olive drab and flat black (avoid: star, eagle, no national insignia).
 
-**Chernozem Machine Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-018, EXT-VEH-019, EXT-VEH-020): A ploughshare crossed with a heavy track link, over three furrow lines, inside a circle, faded brick red on steel grey (avoid: star, hammer and sickle, no national insignia).
+**Chernozem Machine Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-018, EXT-VEH-019, EXT-VEH-063): A ploughshare crossed with a heavy track link, over three furrow lines, inside a circle, faded brick red on steel grey (avoid: star, hammer and sickle, no national insignia).
 
-**Burbank & Bethpage Black Projects** (EXT-VEH-022): A black triangle with a single open eye outline, low-visibility grey stencil.
+**Iron Cradle Scrappers** (EXT-VEH-021): A horseshoe magnet with lightning sparks, welded from scrap steel, rust and black.
 
-**Iron Cradle Scrappers** (EXT-VEH-023): A horseshoe magnet with lightning sparks, welded from scrap steel, rust and black.
+**Bucket Brigade Apparatus Co.** **[NEW MAKER, PROPOSAL]** (EXT-VEH-022, EXT-VEH-023, EXT-VEH-024, EXT-VEH-025): Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red (avoid: maltese cross).
 
-**Bucket Brigade Apparatus Co.** **[NEW MAKER, PROPOSAL]** (EXT-VEH-024, EXT-VEH-025, EXT-VEH-026, EXT-VEH-027): Two crossed leather fire buckets over a single tongue of flame, inside a round riveted plate, gold leaf on fire-engine red (avoid: maltese cross).
+**Castor Bushcraft** (EXT-VEH-026): A beaver's flat tail crossed with a canoe paddle, inside a circle, red and cream.
 
-**Silber-Stern AMG** (EXT-VEH-030): A stylised silver knight's helmet visor in profile, inside a narrow horizontal oval, chrome on black (avoid: no star of any kind).
+**Gulf Coast Ironhull** (EXT-VEH-027, EXT-VEH-041, EXT-VEH-087): A riveted ship's bollard with a coiled rope, on a rectangular cast plate, rust red and black.
 
-**Bellwether Rotorcraft** (EXT-VEH-031, EXT-VEH-071): A ram's-horn spiral forming a rotor disc, inside a circle, navy and white (avoid: bell shape).
+**Kattegat Port Machinery** (EXT-VEH-028, EXT-VEH-054, EXT-VEH-055, EXT-VEH-056): A stylised seagull over two stacked container blocks, inside a square, white on navy.
 
-**Stratford Verticale** (EXT-VEH-032): A tall cypress tree crossed by a horizontal rotor blade, inside a rounded square, silver and navy.
+**Silber-Stern AMG** (EXT-VEH-031): A stylised silver knight's helmet visor in profile, inside a narrow horizontal oval, chrome on black (avoid: no star of any kind).
 
-**Castor Bushcraft** (EXT-VEH-033): A beaver's flat tail crossed with a canoe paddle, inside a circle, red and cream.
+**Bellwether Rotorcraft** (EXT-VEH-032, EXT-VEH-070): A ram's-horn spiral forming a rotor disc, inside a circle, navy and white (avoid: bell shape).
 
-**Gulf Coast Ironhull** (EXT-VEH-034, EXT-VEH-042, EXT-VEH-087): A riveted ship's bollard with a coiled rope, on a rectangular cast plate, rust red and black.
+**Stratford Verticale** (EXT-VEH-033): A tall cypress tree crossed by a horizontal rotor blade, inside a rounded square, silver and navy.
 
-**Bremerton Marine Defense** (EXT-VEH-035): A trident crossed with a lighthouse, inside a circle, grey and dark blue, low-visibility.
+**Bremerton Marine Defense** (EXT-VEH-034): A trident crossed with a lighthouse, inside a circle, grey and dark blue, low-visibility.
 
-**Pell & Truss Railcar Co.** **[NEW MAKER, PROPOSAL]** (EXT-VEH-038, EXT-VEH-039, EXT-VEH-040, EXT-VEH-041): A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green.
+**Pell & Truss Railcar Co.** **[NEW MAKER, PROPOSAL]** (EXT-VEH-037, EXT-VEH-038, EXT-VEH-039, EXT-VEH-040): A railway truss bridge in side view forming a shallow arch over two rail lines, inside a horizontal oval, cream on bottle green.
 
-**Bates Chemicals & Pharma** (EXT-VEH-044): A capsule pill split by a smiling corporate swoosh, inside a rounded square, white and teal.
+**Bates Chemicals & Pharma** (EXT-VEH-043): A capsule pill split by a smiling corporate swoosh, inside a rounded square, white and teal.
 
-**Everett & Toulouse Airframe** (EXT-VEH-045): Two interlocking gear rings, one blue and one red, side by side.
+**Everett & Toulouse Airframe** (EXT-VEH-044): Two interlocking gear rings, one blue and one red, side by side.
 
 **Bomburg Walzen** (EXT-VEH-046): A perfectly flat horizontal bar under a steel drum circle, inside a rounded rectangle, yellow and black.
 
-**Allentown Bulldog** (EXT-VEH-047, EXT-VEH-048, EXT-VEH-050, EXT-VEH-051, EXT-VEH-052, EXT-VEH-053, EXT-VEH-054, EXT-VEH-055, EXT-VEH-061): A stylised bighorn ram skull, inside a horizontal rectangle, chrome (avoid: bulldog, no dog).
+**Allentown Bulldog** (EXT-VEH-047, EXT-VEH-048, EXT-VEH-049, EXT-VEH-050, EXT-VEH-051, EXT-VEH-052, EXT-VEH-053, EXT-VEH-058, EXT-VEH-064): A stylised bighorn ram skull, inside a horizontal rectangle, chrome (avoid: bulldog, no dog).
 
-**Kattegat Port Machinery** (EXT-VEH-056, EXT-VEH-057, EXT-VEH-058, EXT-VEH-059): A stylised seagull over two stacked container blocks, inside a square, white on navy.
+**Imperial Vault** (EXT-VEH-059, EXT-VEH-060, EXT-VEH-061): A round bank-vault door with a five-spoke wheel handle, polished gold.
 
-**Imperial Vault** (EXT-VEH-062, EXT-VEH-063, EXT-VEH-064): A round bank-vault door with a five-spoke wheel handle, polished gold.
+**Longquan Motor Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-065, EXT-VEH-069): A straight sword blade standing point-up through a ring of nine small waves, inside a vertical lozenge, celadon green on polished black (avoid: dragon, no flag, no red banner).
 
-**Longquan Motor Works** **[NEW MAKER, PROPOSAL]** (EXT-VEH-065, EXT-VEH-070): A straight sword blade standing point-up through a ring of nine small waves, inside a vertical lozenge, celadon green on polished black (avoid: dragon, no flag, no red banner).
+**Moline Greenfield** (EXT-VEH-066, EXT-VEH-074): A sprouting seedling with two leaves inside a hexagon, yellow on green (avoid: deer).
 
-**Moline Greenfield** (EXT-VEH-067, EXT-VEH-074): A sprouting seedling with two leaves inside a hexagon, yellow on green (avoid: deer).
-
-**Takayama Motor Corp.** (EXT-VEH-069): A stepped mountain peak with a small rising sun half-hidden behind it, inside a rounded square, chrome.
+**Takayama Motor Corp.** (EXT-VEH-068): A stepped mountain peak with a small rising sun half-hidden behind it, inside a rounded square, chrome.
 
 **Shinobi & Otani Moto** (EXT-VEH-073, EXT-VEH-075): A crossed throwing star made of four curved blades, inside a circle, matte black and green.
 
@@ -595,5 +565,7 @@ Dearborn Ironworks · 1964 · Box Truck · Both
 **Nereid Submersibles** (EXT-VEH-082, EXT-VEH-083, EXT-VEH-084, EXT-VEH-085): A mermaid's tail curling into a spiral, inside a porthole ring, teal and brass.
 
 **Aquamarina Lago** (EXT-VEH-086): A stylised lake swan made of one curving chrome line, inside a circle, chrome on navy.
+
+**Burbank & Bethpage Black Projects** (EXT-VEH-089): A black triangle with a single open eye outline, low-visibility grey stencil.
 
 **4th Reich Chrononauts** (EXT-VEH-090): A cracked pocket-watch face with no hands, engraved in bronze (avoid: swastika, eagle, cross or other historical insignia).

@@ -11,7 +11,7 @@ from openpyxl.utils import get_column_letter
 
 OUT = os.path.dirname(HERE)
 ROWS = []
-for i, r in enumerate(D.R, 1):
+for i, r in enumerate(sorted(D.R, key=lambda x: x["gap"][:4]), 1):
     r = dict(r); r["id"] = f"EXT-VEH-{i:03d}"; ROWS.append(r)
 
 STYLE = ("Style: professional video-game vehicle concept art, clean digital painting with crisp linework, realistic materials "

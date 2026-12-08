@@ -1,0 +1,73 @@
+id,file,maker,item,sheet_type,source_ids,era,status,flags
+EXT-FSH-001,01_luxury_houses.md,Maison Vellacourt,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-002,01_luxury_houses.md,Maison Vellacourt,The Velvet Twelve,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-003,01_luxury_houses.md,Maison Vellacourt,"The Velvet Twelve, the season's twelve colours",flat lay,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-004,01_luxury_houses.md,Maison Vellacourt,The Fifty-Eight Gown,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-005,01_luxury_houses.md,Maison Vellacourt,The Count Room Overcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-006,01_luxury_houses.md,Maison Vellacourt,The Croupier Shirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-007,01_luxury_houses.md,Maison Vellacourt,The Salon Trouser,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-008,01_luxury_houses.md,Maison Vellacourt,The Lucien Waistcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-009,01_luxury_houses.md,Maison Vellacourt,Rope-Line Opera Gloves,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-010,01_luxury_houses.md,Maison Vellacourt,The Palazzo Slipper,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-011,01_luxury_houses.md,Maison Vellacourt,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-012,01_luxury_houses.md,Maison Vellacourt,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-013,01_luxury_houses.md,Ossian Grey,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-014,01_luxury_houses.md,Ossian Grey,The Pilot Coat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-015,01_luxury_houses.md,Ossian Grey,"The Pilot Coat, oilskin yellow",ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-016,01_luxury_houses.md,Ossian Grey,The Whaler's Smock,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-017,01_luxury_houses.md,Ossian Grey,The Deckhand Gansey,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-018,01_luxury_houses.md,Ossian Grey,The Night Watch Peacoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-019,01_luxury_houses.md,Ossian Grey,The Hold Trouser,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-020,01_luxury_houses.md,Ossian Grey,The Sou'wester,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-021,01_luxury_houses.md,Ossian Grey,The Manifest Holdall,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-022,01_luxury_houses.md,Ossian Grey,The Harbour Muffler,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-023,01_luxury_houses.md,Ossian Grey,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-024,01_luxury_houses.md,Ossian Grey,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-025,01_luxury_houses.md,Sartoria Corvaglia,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-026,01_luxury_houses.md,Sartoria Corvaglia,The Commission,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-027,01_luxury_houses.md,Sartoria Corvaglia,The Commission lining,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-028,01_luxury_houses.md,Sartoria Corvaglia,La Banchina summer suit,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-029,01_luxury_houses.md,Sartoria Corvaglia,The Wake Coat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-030,01_luxury_houses.md,Sartoria Corvaglia,The Domenica Shirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-031,01_luxury_houses.md,Sartoria Corvaglia,Gianna's Jacket,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-032,01_luxury_houses.md,Sartoria Corvaglia,Paolo's Trousers,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-033,01_luxury_houses.md,Sartoria Corvaglia,The Sette Tie,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-034,01_luxury_houses.md,Sartoria Corvaglia,The Café Cardigan,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-035,01_luxury_houses.md,Sartoria Corvaglia,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-036,01_luxury_houses.md,Sartoria Corvaglia,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-037,01_luxury_houses.md,Nagare-Ya,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-038,01_luxury_houses.md,Nagare-Ya,The 0-62 jean,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-039,01_luxury_houses.md,Nagare-Ya,"The 0-62 jean, fade record",flat lay,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-040,01_luxury_houses.md,Nagare-Ya,The Loom Hall Jacket,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-041,01_luxury_houses.md,Nagare-Ya,The Sashiko Field Coat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-042,01_luxury_houses.md,Nagare-Ya,The Vat Shirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-043,01_luxury_houses.md,Nagare-Ya,The Bluff Noragi,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-044,01_luxury_houses.md,Nagare-Ya,The Hanten,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-045,01_luxury_houses.md,Nagare-Ya,The Shuttle Knit,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-046,01_luxury_houses.md,Nagare-Ya,The Selvedge Belt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-047,01_luxury_houses.md,Nagare-Ya,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-048,01_luxury_houses.md,Nagare-Ya,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-049,01_luxury_houses.md,Golden Needle Hall,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-050,01_luxury_houses.md,Golden Needle Hall,The Thousand-Pocket Jacket,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-051,01_luxury_houses.md,Golden Needle Hall,"The Thousand-Pocket Jacket, cutaway",ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-052,01_luxury_houses.md,Golden Needle Hall,The Night Market Dress,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-053,01_luxury_houses.md,Golden Needle Hall,The Frog-Button Overshirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-054,01_luxury_houses.md,Golden Needle Hall,The Storm-Lined Overcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-055,01_luxury_houses.md,Golden Needle Hall,The Herbalist's Coat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-056,01_luxury_houses.md,Golden Needle Hall,The Lantern Trouser,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-057,01_luxury_houses.md,Golden Needle Hall,The Smuggler's Waistcoat,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-058,01_luxury_houses.md,Golden Needle Hall,The Door Scarf,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-059,01_luxury_houses.md,Golden Needle Hall,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-060,01_luxury_houses.md,Golden Needle Hall,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-061,01_luxury_houses.md,Casa Solano,Emblem and repeat pattern,emblem sheet,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-emblem;new-repeat
+EXT-FSH-062,01_luxury_houses.md,Casa Solano,The Guayabera Blanca,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-063,01_luxury_houses.md,Casa Solano,"The Guayabera Blanca, the cut",ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,CANON item,signature;Era 2 trait
+EXT-FSH-064,01_luxury_houses.md,Casa Solano,The Plaza Suit,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-065,01_luxury_houses.md,Casa Solano,The Solano Straw Hat,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-066,01_luxury_houses.md,Casa Solano,The Two-Tone Spectator,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-067,01_luxury_houses.md,Casa Solano,The Marina Camp Shirt,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-068,01_luxury_houses.md,Casa Solano,The Marina Wrap Dress,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-069,01_luxury_houses.md,Casa Solano,The Guayabera Noche,ghost mannequin,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-070,01_luxury_houses.md,Casa Solano,The Paseo Drawstring,flat lay,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,new-item
+EXT-FSH-071,01_luxury_houses.md,Casa Solano,Lookbook look 1,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling
+EXT-FSH-072,01_luxury_houses.md,Casa Solano,Lookbook look 2,lookbook,Fashion prompt §8; SB-034,Era 1 and 2,PROPOSAL,styling

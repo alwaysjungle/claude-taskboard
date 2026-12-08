@@ -61,11 +61,11 @@
 
 ### Stores, banks and heat
 
-- **EXT-RAD-412** [E1/2] · STORE-ROBBED · Newsradio, REID: "A store was robbed in broad daylight today. It has closed. Sources tell me it will reopen somewhere else, with a bigger lock, and the owner remembers faces."
+- **EXT-RAD-412** [E1/2] · STORE-ROBBED · Newsradio, REID: "A store was robbed in broad daylight today. It has closed. The owner says it will not reopen, and that he remembers faces." *(C.13: in Era 1 a robbed store closes; moving away is Era 2.)*
 - **EXT-RAD-413** [E2] · STORE-ROBBED (second time, same store) · Bottle Service, ROX: "That shop got hit again. Third address this year. Now there's a door camera and a man with a shotgun behind the till. Babe, you're not robbing a store anymore. You're robbing a fortress for the same twelve hundred dollars." *(C.13: the take does not grow with the security.)*
 - **EXT-RAD-414** [E1/2] · BANK-JOB · Principal, LYNDON: "A bank was robbed this afternoon, principals. Cash, not numbers. Physical. Heavy. Whoever has it now knows exactly where it is, and so, I promise you, does everyone else."
 - **EXT-RAD-415** [E1/2] · BANK-JOB (casino cage) · Bottle Service, ROX: "Somebody hit a casino cage on the Strip tonight. Babes. The house always wins. *(beat)* Tonight the house is in the car park looking for its money."
-- **EXT-RAD-416** [E1/2] · WANTED-HIGH · Newsradio, PHIL: "Gail! I've got a pursuit! I've got eleven police cars, two helicopters, and something that is not a helicopter but is pretending, and they are all chasing one car! This is outstanding radio!"
+- **EXT-RAD-416** [E1/2] · WANTED-HIGH · Newsradio, PHIL: "Gail! I've got a pursuit! I've got eleven police cars, two helicopters, and a police drone the size of a sofa, and they are all chasing one car! This is outstanding radio!"
 - **EXT-RAD-417** [E1/2] · COP-DOWN · Stoop Radio, OTIS: "Two officers shot in Old Downtown. *(a long pause)* I'm not going to say how I feel about that on air. I'm going to say: the Hood's going to get raided for a week for something it didn't do. Thanks for that."
 - **EXT-RAD-418** [E1/2] · COP-DOWN · The Pension, HAL: "Folks, somebody shot a policeman. Back in my day, you didn't shoot a policeman. You bribed him, like a gentleman."
 - **EXT-RAD-419** [E1/2] · VEHICLE-STOLEN (aircraft) · Newsradio, PHIL: "Gail, someone has just stolen a plane from the airfield, and he's flying it under the Gorge Span, and I've been asked not to admire it, and I'm admiring it."
@@ -96,11 +96,11 @@
 - **EXT-RAD-435** [E1/2] · SCOUT-INCIDENT · Newsradio, GAIL: "A Troop Sixty-Six table on Ninth was disturbed today by a motorist. The scout involved is unharmed, completed her sale, and, witnesses say, wrote down a licence plate. *(a pause)* The city has no further comment." ⚑ D-60: a scout hit by a car gets up unharmed, and you are now on the troop's radar. Said as "disturbed", never "hit", on air; check the wording.
 - **EXT-RAD-436** [E1/2] · SCOUT-INCIDENT · Stoop Radio, OTIS: "Somebody bothered a cookie table on Bellwood. Building, I'm going to say this as a public service. Whoever you are. Move. Change your name. Change your car. Don't eat a cookie again as long as you live."
 - **EXT-RAD-437** [E1/2] · COOKIE-TRUCE · Newsradio, PHIL: "Gail, I've got a pursuit on Fifth, and the car's pulled over, at a Troop Sixty-Six table, and the driver's buying cookies, and the police have pulled over behind him and they're in line too. Nobody's moving. Exact change. *(a pause)* Okay, he's paid. Aaand they're off again."
-- **EXT-RAD-438** [E2] · SCOUT-INCIDENT · The Fog Line, WADE: "Neighbours, a city boy stole a box of cookies from the table outside the store. He's not been seen since. His truck's at the bottom of the hill. The radio was still on." ⚑ Echoes the canon cookie wall's legend (SF-21): he is gone, not dead; "never found again" is how the troop's stories are told.
+- **EXT-RAD-438** [E2] · SCOUT-INCIDENT · The Fog Line, WADE: "Neighbours, a grown man from the city stole a box of cookies from the table outside the store. He's not been seen since. His truck's at the bottom of the hill. The radio was still on." ⚑ Echoes the canon cookie wall's legend (SF-21): he is gone, not dead; "never found again" is how the troop's stories are told.
 
 ### World bosses and the Era 2 city
 
-- **EXT-RAD-439** [E2] · BOSS-KILLED (harbour shark) · The Cold Room, STAS: "Four a.m. The thing in the harbour is dead. Sixty metres. A crew towed it past Pier Nine with the sun coming up. Herring: up. The herring are relieved."
+- **EXT-RAD-439** [E2] · BOSS-KILLED (harbour shark) · The Cold Room, STAS: "Four a.m. The thing in the harbour is dead. Seventy-five feet. A crew towed it past Pier Nine with the sun coming up. Herring: up. The herring are relieved."
 - **EXT-RAD-440** [E2] · BOSS-KILLED (the Brood, a toad) · Golden Gorge, AUNTIE: "Somebody killed one of the big toads under the gorge today and took its sword. Mrs. Lam says it was her boy. It was not her boy. Her boy was here. Eating."
 - **EXT-RAD-441** [E2] · BOSS-KILLED (Reserve raptor) · The Fog Line, EARLENE: "The big bird with the collar is dead, neighbours. Some crew from the city brought it down by the lake. Wade's mad. He wanted to do it." WADE: "I had a plan." EARLENE: "You had a net from 1996."
 - **EXT-RAD-442** [E2] · BOSS-KILLED (any) · Stoop Radio, OTIS: "Somebody killed a monster today. Good. Now do something about the boy on Ad-Lib."
@@ -114,7 +114,7 @@
 - **EXT-RAD-450** [E2] · STALKER · The Pension, HAL: "Folks, there's a man in a cape on the roofs of Old Downtown with ten thousand crows, and I'm told he's after somebody who's done something very, very bad. *(beat)* Bernard, if you're listening, I hope it's not you."
 - **EXT-RAD-451** [E2] · BOLT-WIN · The Slag Heap, DUTCH: "New bot won at the Bolt Club tonight. Clean welds. Good balance. Left servo's still loud. Somebody's learning. Somebody's going to get hurt."
 - **EXT-RAD-452** [E2] · BOLT-WIN · The Cold Room, GENNADY: "And the new robot TAKES IT! In the third! A FINAL, my friends, a FINAL! *(normal voice)* I don't even know who owns it. I don't care. I have commentated a final."
-- **EXT-RAD-453** [E2] · JAM-WIN · Stoop Radio, OTIS: "Somebody went to the Gold Cage tonight and beat the home team. The preacher set the backboard on fire. I hate it. I respect it. I hate that I respect it."
+- **EXT-RAD-453** [E2] · JAM-WIN · Stoop Radio, OTIS: "Somebody went to the Gold Cage tonight and beat the home team. The preacher called a Five Alarm. I hate it. I respect it. I hate that I respect it."
 - **EXT-RAD-454** [E2] · DANCE-WIN · Bottle Service, ROX: "Breaking battle on the boardwalk and somebody new took it. Windmills, freezes, a flare that made the Hood crew go quiet. The Hood crew is never quiet."
 - **EXT-RAD-455** [E2] · DROP-ROBBED · Ad-Lib, JAXX: "Somebody robbed the Updraft truck before the drop! The whole run! Hype Row's going crazy, crazy, CRAZY! The Deadstock boys are hunting! Somebody's gonna get got! Content!"
 - **EXT-RAD-456** [E2] · CHIPPED · La Esclusa, SIRENA: "I'm told somebody in the Barrio has a surgery room in their base now. And a new friend who smiles a lot. Mi amor. Whoever you are. His mother is listening."

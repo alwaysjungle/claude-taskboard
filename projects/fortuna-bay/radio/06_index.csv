@@ -578,7 +578,7 @@ EXT-RAD-013-L21,dj_link,01_fortuna_bay_newsradio.md,E1,~16 s,"`[STORY: plays onl
 EXT-RAD-013-L22,dj_link,01_fortuna_bay_newsradio.md,E1,~18 s,"`[STORY: plays only on Curfew Night, Chapter 3]` GAIL: ""This is Gail Thornbury. ",,STORY
 EXT-RAD-013-L23,dj_link,01_fortuna_bay_newsradio.md,E1,~14 s,"`[STORY: plays on Curfew Night, Chapter 3]` PHIL: ""Gail, I'm over the Hood, the ",,STORY
 EXT-RAD-013-L24,dj_link,01_fortuna_bay_newsradio.md,E1/2,~16 s,"REID: ""I'm told the Loose Cannon Precinct's overtime budget last year was larger",Gorski; Loose Cannon,
-EXT-RAD-013-L25,dj_link,01_fortuna_bay_newsradio.md,E2,~16 s,"GAIL: ""Good morning. It's six o'clock in Fortuna Bay. A sixty-metre animal was s",,
+EXT-RAD-013-L25,dj_link,01_fortuna_bay_newsradio.md,E2,~16 s,"GAIL: ""Good morning. It's six o'clock in Fortuna Bay. A seventy-five-foot animal",,
 EXT-RAD-013-L26,dj_link,01_fortuna_bay_newsradio.md,E2,~12 s,"PHIL: ""Gail, I'm over the harbour, and I'm looking at a shark the length of a co",,
 EXT-RAD-013-L27,dj_link,01_fortuna_bay_newsradio.md,E2,~14 s,"LORNA: ""Weather. Seventy-one and sunny, with scattered toads in the Old Downtown",,
 EXT-RAD-013-L28,dj_link,01_fortuna_bay_newsradio.md,E2,~12 s,"MOOSE: ""Sport. The Bolt Club last night: the dishwasher bot beat the forklift bo",,
@@ -590,11 +590,11 @@ EXT-RAD-201,news_bulletin,02_news.md,E1/2,~22 s,Traffic,,
 EXT-RAD-202,news_bulletin,02_news.md,E1/2,~17 s,Traffic,,
 EXT-RAD-203,news_bulletin,02_news.md,E1/2,~20 s,Crime,,FLAG
 EXT-RAD-204,news_bulletin,02_news.md,E1/2,~12 s,Crime,,
-EXT-RAD-205,news_bulletin,02_news.md,E1/2,~16 s,Crime,,
+EXT-RAD-205,news_bulletin,02_news.md,E2,~17 s,Crime,,FLAG
 EXT-RAD-206,news_bulletin,02_news.md,E1/2,~18 s,Crime,,
 EXT-RAD-207,news_bulletin,02_news.md,E1/2,~17 s,Crime,,FLAG
 EXT-RAD-208,news_bulletin,02_news.md,E1/2,~14 s,Crime,Gorski; Loose Cannon,
-EXT-RAD-209,news_bulletin,02_news.md,E1/2,~23 s,Weather,,
+EXT-RAD-209,news_bulletin,02_news.md,E1/2,~23 s,Weather,,FLAG
 EXT-RAD-210,news_bulletin,02_news.md,E1/2,~16 s,Weather,,
 EXT-RAD-211,news_bulletin,02_news.md,E1/2,~13 s,Weather,,
 EXT-RAD-212,news_bulletin,02_news.md,E1/2,~16 s,Markets,,FLAG
@@ -608,7 +608,7 @@ EXT-RAD-219,news_bulletin,02_news.md,E1/2,~23 s,Troop 66 cookie season,Troop 66,
 EXT-RAD-220,news_bulletin,02_news.md,E1/2,~12 s,Troop 66 cookie season,Troop 66,FLAG
 EXT-RAD-221,news_bulletin,02_news.md,E1/2,~22 s,Troop 66 cookie season,Troop 66,FLAG
 EXT-RAD-222,news_bulletin,02_news.md,E1/2,~14 s,Bates Foundation PR,Bates,
-EXT-RAD-223,news_bulletin,02_news.md,E1/2,~22 s,Bates Foundation PR,Gill Bates; Bates,FLAG
+EXT-RAD-223,news_bulletin,02_news.md,E1,~22 s,Bates Foundation PR,Gill Bates; Bates,FLAG
 EXT-RAD-224,news_bulletin,02_news.md,E1,~17 s,Bates Foundation PR,Bates,FLAG
 EXT-RAD-225,news_bulletin,02_news.md,E1/2,~11 s,Bates Foundation PR,Gill Bates; Bates,
 EXT-RAD-226,news_bulletin,02_news.md,E1/2,~14 s,The city,Brightwell,FLAG
@@ -617,7 +617,7 @@ EXT-RAD-228,news_bulletin,02_news.md,E1/2,~17 s,The city,BlackStone,
 EXT-RAD-229,news_bulletin,02_news.md,E1/2,~14 s,The city,Antifun,
 EXT-RAD-230,news_bulletin,02_news.md,E1/2,~15 s,The city,Boomers,
 EXT-RAD-231,news_bulletin,02_news.md,E1/2,~14 s,The city,,
-EXT-RAD-232,news_bulletin,02_news.md,E1/2,~16 s,The city,Corbin Rook,
+EXT-RAD-232,news_bulletin,02_news.md,E1/2,~19 s,The city,Corbin Rook,
 EXT-RAD-233,news_bulletin,02_news.md,E1,~24 s,"Crime · `[STORY: plays only after Dulce walks off the prison ferry, Chapter 1]`",Dulce; Thayer,FLAG|STORY
 EXT-RAD-234,news_bulletin,02_news.md,E1,~24 s,"Crime · `[STORY: plays only after Lev Volkov's crash on the mountain road, Ryo's",Ryo; Lev; Volkov,FLAG|STORY
 EXT-RAD-235,news_bulletin,02_news.md,E1,~27 s,"Crime · `[STORY: plays only after the depot job and BlackStone's false report, C",BlackStone,FLAG|STORY
@@ -640,7 +640,7 @@ EXT-RAD-251,news_bulletin,02_news.md,E2,~21 s,Weather and wildlife,,
 EXT-RAD-252,news_bulletin,02_news.md,E2,~15 s,Wildlife,,
 EXT-RAD-253,news_bulletin,02_news.md,E2,~15 s,Wildlife,,
 EXT-RAD-254,news_bulletin,02_news.md,E2,~17 s,Sport,,
-EXT-RAD-255,news_bulletin,02_news.md,E2,~20 s,Sport,,
+EXT-RAD-255,news_bulletin,02_news.md,E2,~21 s,Sport,,
 EXT-RAD-256,news_bulletin,02_news.md,E2,~22 s,Markets,Bates,FLAG
 EXT-RAD-257,news_bulletin,02_news.md,E2,~15 s,Bates Foundation PR,Bates,
 EXT-RAD-258,news_bulletin,02_news.md,E2,~16 s,Troop 66 cookie season,Troop 66,FLAG
@@ -650,7 +650,7 @@ EXT-RAD-301,talk_show,03_talk_shows.md,E1/2,,"Principal, with Lyndon Ashcombe",T
 EXT-RAD-302,talk_show,03_talk_shows.md,E1/2,,"Static on the Mesa, with Dwayne Hollis",Bates,
 EXT-RAD-303,talk_show,03_talk_shows.md,E1/2,,"The Boundary Hour, with Dr. Celeste Arbogast",Bates,FLAG
 EXT-RAD-311,talk_segment,03_talk_shows.md,E1,10 min,"Principal, ""The Hard Asset Hour"" (10 minutes)",,FLAG
-EXT-RAD-312,talk_segment,03_talk_shows.md,E1,10 min,"Static on the Mesa, ""The Seal Show"" (10 minutes)",Thayer; Krane; Gill Bates; Bates,FLAG
+EXT-RAD-312,talk_segment,03_talk_shows.md,E1,10 min,"Static on the Mesa, ""The Seal Show"" (10 minutes)",Thayer; Krane; Gill Bates; Bates,FLAG|STORY
 EXT-RAD-313,talk_segment,03_talk_shows.md,E1,10 min,"The Boundary Hour, ""Holding Space for Your Crew"" (10 minutes)",Bates,FLAG
 EXT-RAD-321,talk_segment,03_talk_shows.md,E2,1 min,"Principal, Era 2 opening (1 minute)",,STORY
 EXT-RAD-322,talk_segment,03_talk_shows.md,E2,1 min,"Static on the Mesa, Era 2 opening (1 minute)",Bates,
@@ -666,7 +666,7 @@ EXT-RAD-408,reactive_line,05_reactive_lines.md,E1/2,~10 s,"CRIME-WAVE (the Iron 
 EXT-RAD-409,reactive_line,05_reactive_lines.md,E1/2,~9 s,"CRIME-WAVE (the Cliffs) · Quiet Money, ELLERY: ""There was unpleasantness on the ",,
 EXT-RAD-410,reactive_line,05_reactive_lines.md,E1/2,~12 s,"CRIME-WAVE (New Downtown) · Newsradio, GAIL: ""Police are responding to what they",,
 EXT-RAD-411,reactive_line,05_reactive_lines.md,E1/2,~11 s,"CRIME-WAVE (Trailer Park, Reserve) · The Fog Line, WADE: ""Neighbours, somebody f",,
-EXT-RAD-412,reactive_line,05_reactive_lines.md,E1/2,~11 s,"STORE-ROBBED · Newsradio, REID: ""A store was robbed in broad daylight today. It ",,
+EXT-RAD-412,reactive_line,05_reactive_lines.md,E1/2,~9 s,"STORE-ROBBED · Newsradio, REID: ""A store was robbed in broad daylight today. It ",,
 EXT-RAD-413,reactive_line,05_reactive_lines.md,E2,~16 s,"STORE-ROBBED (second time, same store) · Bottle Service, ROX: ""That shop got hit",,
 EXT-RAD-414,reactive_line,05_reactive_lines.md,E1/2,~12 s,"BANK-JOB · Principal, LYNDON: ""A bank was robbed this afternoon, principals. Cas",,
 EXT-RAD-415,reactive_line,05_reactive_lines.md,E1/2,~11 s,"BANK-JOB (casino cage) · Bottle Service, ROX: ""Somebody hit a casino cage on the",,
@@ -692,7 +692,7 @@ EXT-RAD-434,reactive_line,05_reactive_lines.md,E2,~14 s,"HOUSE-WAR · Newsradio,
 EXT-RAD-435,reactive_line,05_reactive_lines.md,E1/2,~15 s,"SCOUT-INCIDENT · Newsradio, GAIL: ""A Troop Sixty-Six table on Ninth was disturbe",,FLAG
 EXT-RAD-436,reactive_line,05_reactive_lines.md,E1/2,~15 s,"SCOUT-INCIDENT · Stoop Radio, OTIS: ""Somebody bothered a cookie table on Bellwoo",,
 EXT-RAD-437,reactive_line,05_reactive_lines.md,E1/2,~19 s,"COOKIE-TRUCE · Newsradio, PHIL: ""Gail, I've got a pursuit on Fifth, and the car'",,
-EXT-RAD-438,reactive_line,05_reactive_lines.md,E2,~14 s,"SCOUT-INCIDENT · The Fog Line, WADE: ""Neighbours, a city boy stole a box of cook",,FLAG
+EXT-RAD-438,reactive_line,05_reactive_lines.md,E2,~16 s,"SCOUT-INCIDENT · The Fog Line, WADE: ""Neighbours, a grown man from the city stol",,FLAG
 EXT-RAD-439,reactive_line,05_reactive_lines.md,E2,~12 s,"BOSS-KILLED (harbour shark) · The Cold Room, STAS: ""Four a.m. The thing in the h",,
 EXT-RAD-440,reactive_line,05_reactive_lines.md,E2,~13 s,"BOSS-KILLED (the Brood, a toad) · Golden Gorge, AUNTIE: ""Somebody killed one of ",,
 EXT-RAD-441,reactive_line,05_reactive_lines.md,E2,~15 s,"BOSS-KILLED (Reserve raptor) · The Fog Line, EARLENE: ""The big bird with the col",,
@@ -739,6 +739,7 @@ EXT-SONG-018,song,01_stoop_radio.md,E1/2,4:01,Chrome Don't Rust / Lowdown Lazaru
 EXT-SONG-019,song,01_stoop_radio.md,E1/2,3:12,"Ain't No Ad-Lib in My Will / Ezra ""Edge"" Calloway",,
 EXT-SONG-020,song,01_stoop_radio.md,E1/2,4:16,After Hours on the Hop Strip / Tre Fontaine,,
 EXT-SONG-021,song,01_stoop_radio.md,E1/2,3:50,"Blue Light, Red Light / Lady Marquise",,
+EXT-SONG-022,song,01_stoop_radio.md,E1/2,`[STORY]`,`[STORY: title of C-Note's 1996 single]` / C-Note,C-Note,STORY
 EXT-SONG-023,song,01_stoop_radio.md,E2,4:22,Concrete Don't Forget / Deacon Low & the Fifth Floor,,
 EXT-SONG-024,song,01_stoop_radio.md,E2,3:28,Robot at the Cypher / Big Henrietta,,
 EXT-SONG-025,song,01_stoop_radio.md,E2,3:40,Five Alarm Fever / Royal Ruckus,,

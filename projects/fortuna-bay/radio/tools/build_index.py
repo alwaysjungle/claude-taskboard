@@ -21,13 +21,13 @@ def words_secs(t):
 rows=[]
 def add(i,typ,src,e,length,title,body):
     rows.append(dict(id=i,type=typ,file=src,era=e,length=length,title=title,characters_named=named(body),flags=flags(body)))
-for path in sorted(glob.glob(os.path.join(D,"*.md"))):
+for path in sorted(p for p in glob.glob(os.path.join(D,"*.md")) if not os.path.basename(p).startswith("99_")):
     fn=os.path.basename(path); txt=open(path,encoding="utf-8").read()
     # split into blocks at headings / list items / table rows
     lines=txt.split("\n")
     # songs
     for l in lines:
-        m=re.match(r'\| (EXT-SONG-\d+) \| "?([^|]*?)"? \| ([^|]*) \| (\d+:\d\d) \| ([^|]*) \|(.*)\|',l)
+        m=re.match(r'\| (EXT-SONG-\d+) \| "?([^|]*?)"? \| ([^|]*) \| (\d+:\d\d|`[^`]*`) \| ([^|]*) \|(.*)\|',l)
         if m: add(m.group(1),"song",fn,m.group(5).strip(),m.group(4),f'{m.group(2)} / {m.group(3).strip()}',l)
     # block-level items: headings with IDs and bold IDs; gather text until next ID
     idre=re.compile(r'^(#+ |- \*\*|\*\*)(EXT-(?:RAD|AD)-[\d]+(?:-[LCI]\d+)?)\*{0,2}\s*(.*)')
@@ -66,6 +66,7 @@ for path in sorted(glob.glob(os.path.join(D,"*.md"))):
 seen={}
 for r in rows: seen[r["id"]]=seen.get(r["id"],0)+1
 dups=[k for k,v in seen.items() if v>1]
+rows.sort(key=lambda x:(x["id"].split("-")[1],x["id"]))
 w=csv.DictWriter(open(os.path.join(D,"06_index.csv"),"w",newline="",encoding="utf-8"),fieldnames=list(rows[0].keys()))
 w.writeheader(); w.writerows(rows)
 from collections import Counter

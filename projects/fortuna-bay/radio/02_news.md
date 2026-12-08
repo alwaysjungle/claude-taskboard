@@ -27,8 +27,8 @@ Each bulletin below gives: ID, era, category, the text as read, and any slot or 
 **EXT-RAD-204** [E1/2] · Crime
 > GAIL: "Police are asking for information after copper wiring was stripped from forty streetlights on Cinder Avenue in the Iron Cradle overnight. The Cradle has no police presence. Police are asking anyway."
 
-**EXT-RAD-205** [E1/2] · Crime
-> REID: "A shootout between two groups of women on Paradise Strip last night left a brunch restaurant without windows. Police describe one group as wearing designer-handbag balaclavas and the other as wearing gold. No arrests. The restaurant's bottomless mimosas will continue."
+**EXT-RAD-205** [E2] · Crime
+> REID: "A shootout between two groups of women on Paradise Strip last night left a brunch restaurant without windows. Police describe one group as wearing designer-handbag balaclavas and the other as wearing gold. No arrests. The restaurant's bottomless mimosas will continue." ⚑ Retagged Era 2 at self-review: the handbag and gold crews are GDD factions, "mostly Era 2" (passdown 6.3).
 
 **EXT-RAD-206** [E1/2] · Crime
 > GAIL: "Four men were arrested on Hype Row last night after a fight in a queue for a shoe that has not yet been released. The shoe's maker, Updraft Athletic, says it 'does not condone violence', and that the release will go ahead on Friday as planned."
@@ -40,13 +40,13 @@ Each bulletin below gives: ID, era, category, the text as read, and any slot or 
 > GAIL: "The Loose Cannon Precinct reports a record month: four hundred arrests, of which three hundred and ninety were for parking. Captain Hank Gorski called it 'a war on disorder'. The Precinct's overtime bill was not released."
 
 **EXT-RAD-209** [E1/2] · Weather
-> LORNA: "A warm front off the bay brings rain to the Docks and Little Italy this afternoon, clearing by evening. Fog in the Overgrown Reserve from about two hundred yards past the park sign, as always; if your GPS dies, that's the fog, not your phone. Over Rookwood Manor on the Cliffs, a permanent localised raincloud. Everywhere else: lovely."
+> LORNA: "A warm front off the bay brings rain to the Docks and Little Italy this afternoon, clearing by evening. Fog in the Overgrown Reserve from about two hundred yards past the park sign, as always; if your GPS dies, that's the fog, not your phone. Everywhere else: lovely." ⚑ Self-review moved the Rookwood Manor raincloud out of this bulletin: a cloud that never leaves one house is an Era 1 anomaly. Era 2 read (209-E2) adds: "Over Rookwood Manor on the Cliffs, a permanent localised raincloud." (see EXT-RAD-449).
 
 **EXT-RAD-210** [E1/2] · Weather
 > LORNA: "Heat warning across Paradise Strip: ninety-four degrees, humid, with a high chance of bad decisions. The Iron Cradle is three degrees hotter because of the slag tips. The Billionaire Cliffs are a pleasant seventy-eight, as the Cliffs always seem to be."
 
 **EXT-RAD-211** [E1/2] · Weather
-> LORNA: "Storm warning for the harbour tonight. Small boats should stay in. Large boats should stay in. The Coast Guard asks that powerboats running without lights 'at least run with a little shame'."
+> LORNA: "Storm warning for the harbour tonight. Small boats should stay in. Large boats should stay in. The Harbour Patrol asks that powerboats running without lights 'at least run with a little shame'."
 
 **EXT-RAD-212** [E1/2] · Markets
 > GAIL: "The markets closed higher today on what analysts called 'quiet confidence' in the city's bond rating. First Fortuna Trust, which underwrites the city's bonds, said the city's credit 'has never been stronger'. The city's libraries closed early to save power." ⚑ The city's credit rests on the Reserve (canon); the bulletin says only what the bank says publicly.
@@ -81,7 +81,7 @@ Each bulletin below gives: ID, era, category, the text as read, and any slot or 
 **EXT-RAD-222** [E1/2] · Bates Foundation PR
 > GAIL: "The Bates Foundation today donated two hundred new computers to the city's schools. Each computer comes pre-loaded with the Foundation's learning software and, a spokesperson said, 'a very small number of optional partner messages'."
 
-**EXT-RAD-223** [E1/2] · Bates Foundation PR
+**EXT-RAD-223** [E1] · Bates Foundation PR
 > GAIL: "Gill Bates opened a new wing of the Foundation's pavilion in New Downtown this morning. He spoke for forty minutes about 'connection'. He said the word one hundred and twelve times. Asked by a reporter whether the Foundation's Brain-Link research involves human trials, Mr. Bates said, 'Every great thing involves humans,' and left by helicopter." [E1] ⚑ Era 1: Brain-Link is a rumour and a research programme only.
 
 **EXT-RAD-224** [E1] · Bates Foundation PR
@@ -109,7 +109,7 @@ Each bulletin below gives: ID, era, category, the text as read, and any slot or 
 > GAIL: "The prison ferry to the Supermax will run a reduced service this week for maintenance. Families visiting inmates are asked to allow extra time. Inmates are asked to allow nothing; it's not their decision."
 
 **EXT-RAD-232** [E1/2] · The city
-> GAIL: "Corbin Rook of Rookwood Manor appeared on daytime television again today to speak about crime in the city. Mr. Rook, who inherited his family's fortune as a child, said the city 'needs someone to do something'. He did not say who."
+> GAIL: "Corbin Rook of Rookwood Manor appeared on daytime television again today to speak about crime in the city. Mr. Rook, who inherited his family's fortune as a child, said the city 'needs someone to do something'. He then announced a charity gala for the Cliffs Historical Society."
 
 ## Story-gated bulletins (Era 1)
 
@@ -163,7 +163,7 @@ Each plays only after the event it reports, and in the world's spin. The gate is
 > GAIL: "Good morning. Every building in the city that was sealed with lead seals has now opened. City Hall says it has 'no record' of what was inside them. Residents are advised not to enter sealed sites. Several residents have entered sealed sites. Several have come out." ⚑ Canon: every seal opens at the end of the story.
 
 **EXT-RAD-248** [E2] · The city · `[STORY: XQ-41 / ED-152, who pays the police and BlackStone, is open; no name]`
-> REID: "The city's payroll restarted this week after what City Hall called 'a pause'. Police and BlackStone are back on the streets. Who is paying them, City Hall won't say. I asked. A man in a grey suit asked me to leave. I left."
+> REID: "The city's payroll restarted this week after what City Hall called 'a pause'. Police and BlackStone are back on the streets. Who is paying them, City Hall won't say. I asked. A man from City Hall asked me to leave. I left."
 
 **EXT-RAD-249** [E2] · Crime
 > GAIL: "Police report a rise in what they call 'invasions': armed crews interrupting other crews' crimes in progress. The Precinct says it will 'not intervene in disputes between private parties', and asks residents to stay out of the crossfire, 'which is usually indoors'." ⚑ C.2 Turf Crash; police have no invader role (8.4).
@@ -172,19 +172,19 @@ Each plays only after the event it reports, and in the world's spin. The gate is
 > REID: "A feud between two crews in the Hood has reached what residents call its sixth round. Each side has raided the other's base twice. Graffiti on both bases now lists what each has taken. Asked when it will end, a neighbour said, 'When one of them lets it go.' Nobody has ever let it go." ⚑ C.4 Blood Feuds: radio reports feuds.
 
 **EXT-RAD-251** [E2] · Weather and wildlife
-> LORNA: "Seventy-four and sunny. Small-craft warning in the harbour, and a large-craft warning, and, for the first time in this station's history, a warning for an animal: a shark estimated at sixty feet was seen breaching off Pier Seven at dawn. Please keep your boats, your arms and your opinions out of the water."
+> LORNA: "Seventy-four and sunny. Small-craft warning in the harbour, and a large-craft warning, and, for the first time in this station's history, a warning for an animal: a shark estimated at seventy-five feet was seen breaching off Pier Seven at dawn. Please keep your boats, your arms and your opinions out of the water."
 
 **EXT-RAD-252** [E2] · Wildlife
 > GAIL: "The Overgrown Reserve's park service reports tracks 'consistent with a very large bird' near the lake, and a shock collar 'of non-standard size' found on the trail. The service asks hikers not to approach anything wearing a collar."
 
 **EXT-RAD-253** [E2] · Wildlife
-> GAIL: "Transit police have closed three stations on the old subway line after reports of six-and-a-half-foot toads on the tracks. One commuter described them as 'armed'. Transit police would not confirm whether they were armed. They confirmed the toads."
+> GAIL: "Transit police have closed three stations on the old subway line after reports of six-foot-five toads on the tracks. One commuter described them as 'armed'. Transit police would not confirm whether they were armed. They confirmed the toads."
 
 **EXT-RAD-254** [E2] · Sport
 > MOOSE: "The Bolt Club, under the old station in the Cradle: a robot built from a dishwasher beat a robot built from a forklift in three rounds. Attendance: nine hundred. Bets: undisclosed. Folks, I called thirty years of baseball. This had better fundamentals."
 
 **EXT-RAD-255** [E2] · Sport
-> MOOSE: "Concrete Jam at the Gold Cage, the city's two-on-two tour: the Hood's home team lost for the first time this season, to a pair from the Docks. A preacher on a bullhorn called it, and set the backboard on fire. I don't know if that's allowed. I'm told it's encouraged."
+> MOOSE: "Concrete Jam at the Gold Cage, the city's two-on-two tour: the Hood's home team lost for the first time this season, to a pair from the Docks. A preacher on a bullhorn called a Five Alarm and the whole cage went with him. I don't know if that's allowed. I'm told it's encouraged."
 
 **EXT-RAD-256** [E2] · Markets
 > GAIL: "Bates Chemicals and Pharmaceuticals reports record sales of its consumer Brain-Link chips, body sculpting and firmware packs. The company says demand for its premium firmware, which starts at one hundred thousand dollars, has 'exceeded projections'. Asked about reports of side effects, a spokesperson said the company 'listens to every customer', and played the company jingle." ⚑ Firmware G1 is $100k (ED-138, decided in Era 2 Gate 7 v2, in review).
@@ -196,7 +196,7 @@ Each plays only after the event it reports, and in the world's spin. The gate is
 > GAIL: "Cookie season begins Saturday. Troop Sixty-Six tables will be on corners across the city. The city reminds residents that the truce applies to everyone, including what the city's statement calls 'new residents of the harbour and the sewers'. Exact change." ⚑ Implies even world bosses keep the truce; a joke about the troop's reputation only.
 
 **EXT-RAD-259** [E2] · The city
-> REID: "A sixty-metre shark's head was mounted in a penthouse in New Downtown this week. The building's co-op board has written to the owner about 'the smell'. The owner has written back. Sources tell me the letter is a photograph of the head."
+> REID: "A seventy-five-foot shark's head was mounted in a penthouse in New Downtown this week. The building's co-op board has written to the owner about 'the smell'. The owner has written back. Sources tell me the letter is a photograph of the head."
 
 **EXT-RAD-260** [E2] · The city
 > GAIL: "Private islands in the city's offshore waters are now for sale. The most expensive plot in the city's history sold this week for an undisclosed sum to an undisclosed buyer, who, a spokesperson said, 'wanted some quiet'. The island is not Stein Island. The city asks buyers to stop asking about Stein Island." ⚑ Hard limit 7: the player's island is never Stein Island; the bulletin restates it as a joke.

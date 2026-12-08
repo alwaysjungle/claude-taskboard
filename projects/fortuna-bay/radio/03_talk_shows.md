@@ -243,11 +243,11 @@
 >
 > *(Ad break: EXT-AD-048, NULL SIGNAL, "Faraday Hood".)*
 >
-> DWAYNE: We're back. It's twelve-nineteen. Something happened during the break, folks, and I want to tell you about it before they make me forget it. During the break, the lights over the mesa. You know the lights. Every regular knows the lights. Three of them, in a triangle, over Sector 51, from about one to one-fifteen, most nights. Tonight there were four.
+> DWAYNE: We're back. It's twelve-nineteen. Something happened during the break, folks, and I want to tell you about it before they make me forget it. During the break, the lights over the mesa. You know the lights. Every regular has heard me on the lights. Three of them, in a triangle, over Sector 51, from about one to one-fifteen, most nights, and I'm the only one up there to see them. Tonight I counted four.
 >
 > *(a long pause; the theremin)*
 >
-> DWAYNE: Four. Now the Air Force says the base on the coast flies training at night. Fine. I'll take that. Training. But I've been watching the triangle for eleven years, and I've never seen a training flight that *adds a light.* Line four, you're on the Mesa.
+> DWAYNE: Four. Now the military says the base on the coast flies training at night. Fine. I'll take that. Training. But I've been watching the triangle for eleven years, and I've never seen a training flight that *adds a light.* Line four, you're on the Mesa.
 >
 > CALLER 4 (MAVIS, 70s, flat; the same Mavis as the Fog Line's call-in, EXT-RAD-009-C1): Dwayne, it's Mavis, up the mountain road.
 >
@@ -277,6 +277,8 @@
 >
 > DWAYNE: Mavis, everybody in a grey suit is dangerous. Buy stamps somewhere else. Next.
 >
+> `[STORY: grey-suit man at the post office; airs only if the story thread approves, else swap to "a man in a white van" here and in Fog Line C1/C2]`
+>
 > ⚑ *Dwayne explains the grey suit wrongly (an auditor trained to stand), which keeps Krane's secret while letting players read more into it. Story thread: confirm, or swap the grey suit for "a man in a white van" in all three places (Fog Line C1 and C2, this call).*
 >
 > CALLER 5 (A MAN, CHEERFUL, CITY ACCENT): Dwayne, I've got one for you. My brother-in-law works security at the Bates depot in the industrial corridor.
@@ -301,19 +303,19 @@
 >
 > DWAYNE: And?
 >
-> CALLER 6: *(a pause)* It was perfect. Like a metronome. Exactly the same. I've taken ten thousand pulses, Dwayne. Nobody's is exactly the same.
+> CALLER 6: *(a pause)* His pulse was fine. It's the wrist. There's a little square scar on the inside of his wrist, right where I put my fingers. He said it was a pacemaker. Dwayne, I've been a nurse twenty years. Pacemakers don't go in the wrist.
 >
 > DWAYNE: *(whispering)* Ma'am. Ma'am. Who was he?
 >
 > CALLER 6: I'm not going to say. He tips the nurses at Christmas.
 >
-> DWAYNE: *(a pause)* Folks, I don't know what that was. I don't know what a perfect pulse means. I'm going to sit with that one. Here's some static.
+> DWAYNE: *(a pause)* Folks, I don't know what that was. I don't know what a square scar in a rich man's wrist means. I'm going to sit with that one. Here's some static.
 >
-> ⚑ *Hints at Thayer's pulse implant (canon: the Reserve's lock reads his code and pulse through an implant). Strong hint. Story thread: confirm it may be heard in Era 1, or cut; default **cut unless approved**, kept here for Rachel to judge (D-58).*
+> ⚑ *Self-review rewrote this call: "a perfect pulse" pointed at Thayer as a machine, against I-032 (his human pulse opens the seals). The square scar hints at the implant without that. Hints at Thayer's pulse implant (canon: the Reserve's lock reads his code and pulse through an implant). Strong hint. Story thread: confirm it may be heard in Era 1, or cut; default **cut unless approved**, kept here for Rachel to judge (D-58).*
 >
 > *(Static. The theremin. Ten seconds.)*
 >
-> DWAYNE: It's twelve-thirty-one on the Mesa. Lead seals with no plumber. Four lights where there were three. A man in a grey suit who doesn't sit. Metal dogs, which I don't believe. A perfect pulse. *(beat)* You know what all of those have in common, folks? Somebody, somewhere in this city, is keeping a very good set of books. Static on the Mesa. Check your windows. I'll be right back.
+> DWAYNE: It's twelve-thirty-one on the Mesa. Lead seals with no plumber. Four lights where there were three. A man in a grey suit who doesn't sit. Metal dogs, which I don't believe. A pacemaker in a wrist. *(beat)* You know what all of those have in common, folks? Somebody, somewhere in this city, is keeping a very good set of books. Static on the Mesa. Check your windows. I'll be right back.
 
 ### EXT-RAD-322 Static on the Mesa, Era 2 opening (1 minute) [E2]
 
@@ -391,7 +393,7 @@
 >
 > CALLER 2: Is it?
 >
-> CELESTE: It's the body keeping the score. *(beat)* Have you thought about *why* you do this work?
+> CELESTE: It's your shoulders carrying the shift. *(beat)* Have you thought about *why* you do this work?
 >
 > CALLER 2: Money.
 >

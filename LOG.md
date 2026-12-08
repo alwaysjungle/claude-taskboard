@@ -5,3 +5,4 @@ One line per event: `YYYY-MM-DD HH:MM <name> <claim|done|blocked|question> <id>:
 2026-12-08 19:39 rachel add T-002: Fortuna Bay concept art prompt bible, brief and sources in projects/fortuna-bay/
 2026-12-08 19:43 rachel add T-003..T-006: Fortuna Bay fashion art, radio and ads, vehicle v4 proposals, GDD change digest
 2026-12-08 19:52 claude-a claim T-002: concept art prompt bible
+2026-12-08 19:53 claude-b claim T-003: fashion and wearables concept art prompt pack

@@ -386,3 +386,329 @@
 > LAWYER: *(flat)* Owners may not modify the paint, the bodywork, the engine, the exhaust, the badge, or the way they speak about the car in public. Violations will be pursued.
 > VO: *(warmly)* Benvenuto in famiglia.
 > **Tagline:** "Scuderia Corsica. Earn the red."
+
+### EXT-AD-039 Vespera Crown
+*[E1/2] · 30 s · Voices: ELLERY VANDERMOLEN; SFX · Named: Vespera Crown, Ellery Vandermolen*
+> SFX: nothing. Genuinely nothing for two seconds. Then, very faintly, a clock.
+> ELLERY: That was the sound of a Vespera Crown at seventy miles an hour. One hears the clock because the clock is the loudest thing in the car. One hears it because one has time to.
+> SFX: a champagne cork, drawn softly, from the rear seat.
+> ELLERY: A second refrigerator is standard. One doesn't ask why.
+> **Tagline:** "Vespera Crown. Arrive unheard."
+
+### EXT-AD-040 Takayama Motor Corp.
+*[E1/2] · 25 s · Voices: DAD (a tired family man); a VOICE (a getaway driver, calm); VO · Named: Takayama Motor Corp.*
+> DAD: I need a car that's safe, reliable and fits three kids and the dog.
+> DRIVER: I need a car that's safe, reliable and fits three guys and the bags.
+> VO: The Takayama people-carrier. Four hundred thousand miles. Never once stopped when it mattered.
+> **Tagline:** "Takayama. Still running."
+⚑ Self-review: the first draft's tagline ("it just keeps going") echoed a famous battery mascot's line and was replaced.
+
+### EXT-AD-041 Thunder Alley Powerboats
+*[E1/2] · 30 s · Voices: LA SIRENA (Yadira Fuentes); SFX · Named: Thunder Alley Powerboats, the Skimrod, La Sirena*
+> SFX: twin outboards at full throttle, skipping on chop.
+> SIRENA: ¡Mi amor! Thunder Alley Powerboats! The Skimrod! Forty-two feet of "I wasn't there"! Outruns the harbour patrol, the weather and your ex-wife's lawyer! Cash only, no paperwork, the Marina, ask for Tito!
+> SFX: a police siren, falling behind fast.
+> **Tagline:** "Thunder Alley. Gone before the wake."
+⚑ "Skimrod 'Contraband'" is the roster's in-world name for SEA-01 (ED-046 rename). The ad uses "the Skimrod" only.
+
+### EXT-AD-042 Gulfwind Aerospace
+*[E1/2] · 25 s · Voices: PILOT (a calm Southern captain); ELLERY (tag) · Named: Gulfwind Aerospace, the Longhaul*
+> SFX: a cabin chime. Engines, muted.
+> PILOT: Ladies and gentlemen, this is your captain. We've reached a cruising altitude where nobody can serve you papers. The Gulfwind Longhaul. Eleven hours range. No layovers. No questions. No treaty.
+> ELLERY: One's lawyers prefer it.
+> **Tagline:** "Gulfwind. Above all of it."
+⚑ "Longhaul 'Non-Extradition'" is the roster's renamed AIR-07 (ED-046).
+
+### EXT-AD-043 Allentown Bulldog trucks
+*[E1/2] · 30 s · Voices: TRUCKER (a gruff, cheerful man); SFX · Named: Allentown Bulldog*
+> SFX: an air horn, long. A big diesel.
+> TRUCKER: My Allentown Bulldog's got nine hundred thousand miles, three engines, and a sleeper cab I've lived in since my divorce. It's been through the Beltway, the mountain road, and a police roadblock I don't want to talk about.
+> SFX: a roadblock being driven through; wood splintering.
+> TRUCKER: Okay, I'll talk about it a little.
+> **Tagline:** "Allentown Bulldog. Nothing in the way."
+
+### EXT-AD-044 Moline Greenfield tractors
+*[E1/2] · 25 s · Voices: WADE COTTER; a CUSTOMER SERVICE AGENT (a calm recording) · Named: Moline Greenfield, Wade Cotter*
+> WADE: I bought a Moline Greenfield. Beautiful tractor. Busted hydraulic line.
+> AGENT: Thank you for calling Moline Greenfield. Your tractor detects an unauthorised repair. Your tractor will now stop.
+> WADE: It's my tractor.
+> AGENT: You own the tractor. We own the tractor's opinion.
+> **Tagline:** "Moline Greenfield. We're always with you."
+⚑ The software-lock joke follows the codex's satire; the tagline is new.
+
+### EXT-AD-045 Redline Supply
+*[E1/2] · 25 s · Voices: MIKA ARAKAKI; SFX · Named: Redline Supply*
+> SFX: a fluorescent tube flickering on. A can of coffee opened.
+> MIKA: White tile. Cars on lifts. A wall of turbos lit like a church. Redline Supply, on the bluff in Little Okinawa. Bring your car. Bring your money. Don't bring your opinions.
+> **Tagline:** "Redline Supply. Built for the needle."
+
+### EXT-AD-046 Gold Rim Kings
+*[E1/2] · 30 s · Voices: OTIS WHITFIELD; KING JEROME (the owner, larger than life) [PROPOSAL] · Named: Gold Rim Kings, Otis Whitfield*
+> SFX: hydraulics bouncing a car; a crowd hollers.
+> KING JEROME: GOLD RIM KINGS! Candy paint! Hydraulics! Velvet seats! Rims so bright the police can't look at 'em!
+> OTIS: Jerome, it's a radio ad. Tell them where.
+> KING JEROME: The Hood, baby! You know where! Everybody knows where! I'm the only building on the block that's gold!
+> **Tagline:** "Gold Rim Kings. Lift your standing."
+⚑ The owner's name is new ([PROPOSAL]); C.10 says each store owner has a personality.
+
+### EXT-AD-047 Yamakaze Speed Lab
+*[E2] · 25 s · Voices: FOUNDER (an old touge racer, few words); SFX · Named: Yamakaze Speed Lab*
+> SFX: a mountain road at night; one engine, far up the switchbacks.
+> FOUNDER: I test every part on the Overlook road. At night. Myself. *(a pause)* If it fails, I am the first to know.
+> SFX: the engine passes, close, and is gone.
+> FOUNDER: Yamakaze. Light. Balanced.
+> **Tagline:** "Yamakaze. Tested where it counts."
+⚑ SB-030: "Era 2 for the full catalogue; the makers exist in Era 1 as shops and ads", so this ad may run [E1/2]. Tagged E2 here only because the founder's night tests read as racing content; Rachel may move it.
+
+### EXT-AD-048 NULL SIGNAL: "The Faraday Hood" (Era 1)
+*[E1] · 25 s · Voices: FOUNDER (an ex-engineer, paranoid, quiet) · Named: NULL SIGNAL, the Faraday Hood, the Dead Pocket*
+> FOUNDER: I used to work for a very large company in the industrial corridor. I left. *(a pause)* The Faraday Hood. Lined with conductive mesh. Your phone can't find a tower. Nobody can find your phone. Put it in the Dead Pocket and you don't exist. NULL SIGNAL. Techwear for people who've read the terms and conditions.
+> **Tagline:** "NULL SIGNAL. Be unfindable."
+⚑ Era 1: blocks phones only. Era 2 version is EXT-AD-049.
+
+### EXT-AD-049 NULL SIGNAL: "The Faraday Hood" (Era 2)
+*[E2] · 30 s · Voices: FOUNDER; a CHIPPED MAN (crackling) · Named: NULL SIGNAL, the Faraday Hood, Bates (implied)*
+> FOUNDER: Remember when I said you'd want this? *(beat)* The Faraday Hood, Era-of-whatever-this-is edition. Blocks Brain-Link pings. Blocks firmware pushes. Blocks the jingle.
+> CHIPPED MAN: *(putting a hood on; the crackle stops; a long, real breath)* …oh my God. Oh my God, I can't hear it.
+> FOUNDER: NULL SIGNAL. Hype Row. Paid in cash. Obviously.
+> **Tagline:** "NULL SIGNAL. Be unfindable."
+⚑ The fashion prompt: "Faraday Hood blocks Brain-Link pings". Whether a hood frees a chipped person's speech is the Era 2 program's call (the ad implies relief, not freedom).
+
+### EXT-AD-050 Frostline Jewellers
+*[E1/2] · 30 s · Voices: HOLLIS ABEND (the cutter, slow, old) · Named: Frostline Jewellers, Hollis Abend*
+> SFX: a loupe set down on glass. A tiny hammer.
+> HOLLIS: My grandfather cut stones in this shop. My father cut stones in this shop. I cut stones in this shop. *(a pause)* Bring me a stone. I'll tell you what it is. I won't ask where it was.
+> SFX: a safe door.
+> HOLLIS: Frostline Jewellers. The Diamond District.
+> **Tagline:** "Frostline. We only ask the stone."
+⚑ Hollis Abend is SB-040's name ("third-generation cutter, takes stolen stones if you never ask").
+
+### EXT-AD-051 Aubertin & Fils
+*[E1/2] · 25 s · Voices: ELLERY VANDERMOLEN; SFX · Named: Aubertin & Fils, the Regent*
+> SFX: a mechanical watch ticking, eight beats a second, close up.
+> ELLERY: Since 1846, Aubertin & Fils have made a watch that a man passes to his son. The son, in turn, sells it at auction to pay his father's debts. Such is tradition. The Regent. Considerable.
+> **Tagline:** "Aubertin & Fils. Keep time. Keep it in the family."
+⚑ Aubertin & Fils is XO-05/E1's rename of Oberlin & Fils.
+
+### EXT-AD-052 The Poacher's Butcher Shop
+*[E1/2] · 30 s · Voices: THE BUTCHER (a big Docks man, meaty laugh) [PROPOSAL voice]; SFX · Named: The Poacher's Butcher Shop, Cold Row*
+> SFX: a cleaver on a block. Meat hooks swinging.
+> BUTCHER: The Poacher's Butcher Shop, Cold Row, on the Docks! Meat on the left! Rifles on the right! Ask about the special.
+> SFX: a pause. A rifle bolt worked.
+> **Tagline:** "The Poacher's. If it moves, we stock for it."
+⚑ Two reads. Era 1: "Ask about the special" (wild hog, venison, a rifle rack). Era 2 adds: "Silver buckshot! Shock nets! Bait by the barrel! And if you bring it in, we'll buy it, by the pound!" (C.14, world-boss hunting gear sold here).
+
+### EXT-AD-053 Starlight Lanes
+*[E1/2] · 30 s · Voices: NICKY PALADINO; SFX · Named: Starlight Lanes, Strike Lab, Nicky Paladino*
+> SFX: a bowling ball rolling, a strike, a small crowd cheering politely.
+> NICKY: Starlight Lanes, Little Italy. Thirty-two lanes. League nights Thursday. A pro shop, Strike Lab, where they drill your ball behind glass while you watch. Family birthdays. Wedding receptions. Nothing else.
+> SFX: a pause.
+> NICKY: Nothing else at all.
+> **Tagline:** "Starlight Lanes. One hundred percent normal bowling."
+⚑ "100% Normal Bowling, played completely straight" is the GDD's own phrase for Starlight Bowling (passdown 8.5); reused as the tagline because it is the game's own line.
+
+### EXT-AD-054 The Rigged Palazzo
+*[E1/2] · 35 s · Voices: CROUPIER (a smooth man); a WINNER (a woman, shrieking); VO · Named: The Rigged Palazzo*
+> SFX: a roulette ball spinning, then clattering. Slot machines. A cocktail shaker.
+> CROUPIER: Seventeen, black.
+> WINNER: *(shrieking)* I WON! I WON!
+> VO: The Rigged Palazzo, Paradise Strip. Two thousand slots. Sixty tables. A ballroom, a spa, and the city's finest steakhouse.
+> CROUPIER: *(quietly, to someone else)* Madam, your marker.
+> WINNER: *(much quieter)* I… lost.
+> VO: Everybody wins at the Palazzo. Eventually.
+> **Tagline:** "The Rigged Palazzo. The house is generous."
+⚑ The Palazzo is canon (the Bond's count room; the G-Mafia run the count). The ad says nothing of either.
+
+### EXT-AD-055 The Pleasure Pier
+*[E1/2] · 25 s · Voices: BARKER (a carnival voice); ROX (tag) · Named: The Pleasure Pier, Shotgun Rox*
+> SFX: a calliope, a Ferris wheel's motor, gulls.
+> BARKER: The Pleasure Pier! Rides! Games! Fried everything! Fun for the whole— *(beat)* —for every adult in the family!
+> ROX: And after ten, the cabana's open. Wear shoes.
+> **Tagline:** "The Pleasure Pier. Lose yourself."
+
+### EXT-AD-056 The Alibi Hotel
+*[E2] · 40 s · Voices: THE NIGHT CLERK (a calm man, the same at every hotel); a GUEST (a nervous man) · Named: The Alibi Hotel, the Night Clerk*
+> SFX: a brass desk bell. Green-shaded lamps buzz.
+> GUEST: I need a room for last night.
+> NIGHT CLERK: Of course, sir. You checked in at nine. You had the veal. You tipped the pianist. Here is your photograph from the lounge.
+> SFX: an instant photo whirring out.
+> GUEST: That's me.
+> NIGHT CLERK: Naturally. *(beat)* Also, sir, there will be a small charge for the carpet in the lobby.
+> GUEST: What carpet?
+> NIGHT CLERK: The one you'll be standing on in about four minutes, sir, when your associates arrive. Carpet, deep clean. Glazier. One guest, removal of. It will be under your door in the morning.
+> **Tagline:** "The Alibi. You were here all night."
+⚑ C.12: the Alibi's product is the alibi; it invoices violence ("Carpet, lobby, deep clean. Glazier. One (1) guest, removal of."). Era 2 system.
+
+### EXT-AD-057 Gumstick & Sons Card Co.
+*[E1/2] · 25 s · Voices: OLD MAN GUMSTICK (a sweet, sharp old salesman) [PROPOSAL voice]; a COLLECTOR (an adult) · Named: Gumstick & Sons Card Co.*
+> SFX: a foil pack torn open.
+> COLLECTOR (a man, 40s, breathless): Is that— is that a foil?
+> GUMSTICK: Gumstick and Sons. Trading cards since 1949. Five dollars a pack at your corner store. If the corner store's still there.
+> **Tagline:** "Gumstick & Sons. Pull something good."
+⚑ SB-041: Era 1 has "a Fortuna Bay baseball card pack sitting in a corner shop" as world; the full set of the city's competitors is Era 2. The Era 1 read says "baseball cards"; the Era 2 read adds "Streetball! Street racing! Robots! Beasts!".
+
+### EXT-AD-058 Steadfast Grading
+*[E2] · 20 s · Voices: GRADER (a precise, joyless man) · Named: Steadfast Grading*
+> GRADER: We grade cards one to ten. A ten is worth ten times. Most cards are not tens. Your card is not a ten. *(beat)* Steadfast Grading. New Downtown. Walk them in, or send them by armoured mail.
+> **Tagline:** "Steadfast Grading. Nobody's perfect. Prove it."
+
+### EXT-AD-059 Fathom & Co.
+*[E2] · 30 s · Voices: CHANDLER (an old-money sailor); SFX · Named: Fathom & Co.*
+> SFX: water lapping. A deep sonar ping.
+> CHANDLER: Under the city there's an ocean, and under that ocean there's a trench, and in that trench, I'm told, there are things that would like a word. Fathom & Co., the Marina. Boats, submersibles, and the certifications to drive them, which come with the vehicle and nowhere else.
+> SFX: a hull groaning under pressure.
+> CHANDLER: Bring a friend. Bring a harpoon.
+> **Tagline:** "Fathom & Co. Go deeper."
+⚑ C.7: certifications come only with the vehicle.
+
+### EXT-AD-060 Wingman Aviation
+*[E1/2] · 30 s · Voices: INSTRUCTOR (an eighties-movie flight instructor, very cool); a STUDENT · Named: Wingman Aviation*
+> SFX: a light aircraft's propeller spinning up. A synth power chord.
+> INSTRUCTOR: Ever wanted to fly?
+> STUDENT: Yes!
+> INSTRUCTOR: Ever wanted to fly somewhere nobody's allowed to follow?
+> STUDENT: …Yes?
+> INSTRUCTOR: Wingman Aviation. Flight school, showroom and simulator, Paradise Strip, by the airfield.
+> **Tagline:** "Wingman Aviation. Take off."
+⚑ Era 2 read adds: "Buy the plane, earn the cert. That's the rule" (C.7). The eighties-aviator theme is C.10's own; the ad avoids any line or callsign from the famous fighter-pilot film.
+
+---
+
+## Services, politics and the rest
+
+### EXT-AD-061 Garrett Fullbright, Attorney at Law [PROPOSAL]
+*[E1/2] · 30 s · Voices: GARRETT FULLBRIGHT (a shouting injury lawyer) · Named: Garrett Fullbright*
+> SFX: a car crash. A gunshot. A dog barking.
+> GARRETT: HIT BY A CAR? SHOT BY A STRANGER? BITTEN BY A BRATVA DOG? *(beat)* I mean, a dog of unknown ownership! You deserve compensation! I'm Garrett Fullbright, and I've sued everyone in this city except the six families I'm legally and medically advised not to!
+> SFX: a gavel.
+> GARRETT: Call Fullbright! I'll fight for you! Up to a point!
+> **Tagline:** "Garrett Fullbright. Up to a point."
+⚑ Garrett nearly names a house ("Bratva dog") and corrects himself; the houses stay feared, not mocked. Rachel may prefer "a dog".
+
+### EXT-AD-062 Second Wind Bail Bonds [PROPOSAL]
+*[E1/2] · 25 s · Voices: MAMA ROSE (owner, sixties, warm, menacing) · Named: Second Wind Bail Bonds*
+> SFX: a cell door. Keys.
+> MAMA ROSE: Baby, you're in trouble. I know. Second Wind Bail Bonds will get you out tonight. Ten percent down. Easy payments. *(beat)* And baby? If you skip court, I don't send a letter. I send my nephews.
+> **Tagline:** "Second Wind. Everybody deserves one."
+
+### EXT-AD-063 The Mayor's Office: "Office of Outdoor Opportunity"
+*[E1] · 30 s · Voices: MAYOR BRIGHTWELL; a CITIZEN (cheerful, scripted) · Named: Mayor Brightwell*
+> SFX: birdsong. An acoustic guitar.
+> MAYOR: Hi, I'm Mayor Brightwell. When I took office, this city had a Parks Department. Today, it has an Office of Outdoor Opportunity.
+> CITIZEN: What's the difference?
+> MAYOR: Values.
+> CITIZEN: Are the parks open?
+> MAYOR: The opportunity is open.
+> VO (fast): Paid for by the Office of the Mayor.
+> **Tagline:** "Fortuna Bay. Opportunity, renamed."
+⚑ Brightwell is a working name, fictional; she "renames every programme" (canon).
+
+### EXT-AD-064 Clean Bay tip line
+*[E1] · 30 s · `[STORY: plays only after Clean Bay is announced, Chapter 3]` · Voices: MAYOR BRIGHTWELL; VOLUNTEER (a young woman, earnest, Antifun-adjacent); VO · Named: Mayor Brightwell, Clean Bay*
+> MAYOR: Fortuna Bay deserves a fresh start. Clean Bay is that start.
+> VOLUNTEER: If you see something, tell us. Your neighbour's late-night visitors. A party that's too loud. A block party that feels… violent.
+> MAYOR: Every call is anonymous.
+> VO: The Clean Bay tip line. Staffed by volunteers. Answered every hour.
+> **Tagline:** "Clean Bay. Your city is listening."
+⚑ Canon: Antifun staff the tip line and hold that a block party is a form of violence. The volunteer is unnamed and unaffiliated on air.
+
+### EXT-AD-065 Loose Cannon Precinct recruitment
+*[E1/2] · 30 s · Voices: CAPTAIN HANK GORSKI (screaming); an OFFICER (deadpan) · Named: Captain Hank Gorski, the Loose Cannon Precinct*
+> GORSKI: *(screaming)* THE LOOSE CANNON PRECINCT IS HIRING! DO YOU HAVE WHAT IT TAKES?
+> OFFICER: Do we?
+> GORSKI: *(screaming)* SHUT UP, MARTINEZ! *(still screaming)* WE OFFER UNLIMITED OVERTIME, A CAR WITH MOST OF ITS DOORS, AND A PARTNER WHO HATES YOU!
+> OFFICER: I do hate him.
+> GORSKI: *(screaming)* JOIN NOW!
+> **Tagline:** "Loose Cannon Precinct. We'll be there. On overtime."
+⚑ Gorski is canon ("the screaming captain"); the officer's name is new.
+
+### EXT-AD-066 Troop 66: "This Is Not an Advertisement"
+*[E1/2] · 15 s · Voices: none; then VO (the station's own announcer, nervous) · Named: Troop 66*
+> SFX: ten seconds of silence. A single whistle, very far away.
+> VO: *(quietly)* This message was not paid for by Troop Sixty-Six. Troop Sixty-Six does not pay. Cookie season begins Saturday. Exact change.
+> **Tagline:** "Exact change."
+⚑ The troop does not advertise, partner or speak; the station runs this unpaid, out of fear. No scout is heard. The single distant whistle is the troop whistle of canon (D-59). Kept deliberately short.
+
+### EXT-AD-067 Last Larder survival food [PROPOSAL]
+*[E1/2] · 30 s · Voices: DWAYNE HOLLIS · Named: Last Larder, Dwayne Hollis*
+> SFX: a bunker door. Wind.
+> DWAYNE: When it comes, and it's coming, the stores will close, the banks will close, and the only thing between you and your neighbours eating you will be a twenty-five-year shelf life. Last Larder freeze-dried meals. Beef stroganoff. Chicken à la king. Something called "breakfast".
+> SFX: a spoon in a pouch.
+> DWAYNE: It tastes like the end of the world. That's the point.
+> **Tagline:** "Last Larder. Eat later."
+⚑ Era 2 read: Dwayne adds, "I'm told it's come. I don't believe it. Buy more anyway."
+
+### EXT-AD-068 Stillwater House retreat [PROPOSAL]
+*[E1/2] · 25 s · Voices: DR. CELESTE ARBOGAST · Named: Stillwater House, Dr. Celeste Arbogast*
+> SFX: a waterfall. A gong.
+> CELESTE: Stillwater House, on the Cliffs. A seven-day silent retreat for leaders, founders and men who have done something. No phones. No news. No extradition. *(beat)* You're allowed to rest.
+> **Tagline:** "Stillwater House. Leave it at the gate."
+
+### EXT-AD-069 Servo Saints
+*[E2] · 30 s · Voices: SISTER SOLDER (the owner, a scarred woman, preacher cadence) [PROPOSAL voice]; SFX · Named: Servo Saints, the Bolt Club*
+> SFX: sparks raining. An organ chord.
+> SISTER SOLDER: Brothers and sisters, your robot has sinned! It has lost in the second round! It has dropped its guard! It has *thrown a servo in front of nine hundred people!* Come to Servo Saints by the old station. Frames! Motors! Armour plate! Redemption!
+> SFX: a robot's arm whirring to life.
+> **Tagline:** "Servo Saints. Every bot can be saved."
+⚑ Servo Saints is C.10's store ("a workshop church of servos"); the owner's name is new.
+
+### EXT-AD-070 The web store (Era 2)
+*[E2] · 30 s · Voices: a DISTORTED VOICE (pitched down, through a cheap app); SFX · Named: none (the store has no name on air)*
+> SFX: a modem's dial tone. A delivery van's sliding door.
+> VOICE: You didn't hear this. If you've got a base, any size, you've got an address. And if you've got an address, we deliver. Everything. Anything. Marked up, slow, and no store will know your name. *(beat)* Sometimes the van gets stopped. That's on you.
+> **Tagline:** "*(the voice)* We were never here."
+⚑ XD-10 / ED-132: the shadow web store; any base unlocks it; it charges a markup, makes you wait, earns no store rep, and its deliveries can be stung or intercepted. The ad says exactly those trade-offs. The store's in-world name is the Era 2 program's; none is given here.
+
+### EXT-AD-071 Grand Fairway Motor Carts [PROPOSAL]
+*[E1/2] · 30 s · Voices: HAL LINDQVIST; DOT PEMBERTON · Named: Grand Fairway Motor Carts, Hal, Dot*
+> HAL: Folks, I've driven a Grand Fairway cart since '09.
+> DOT: On the road, Hal.
+> HAL: On the road, Dot, because it's a free country. Twelve miles an hour. Leather seats. A cooler.
+> DOT: *(Era 2 read only)* And the armour package, Hal.
+> HAL: *(Era 2 read only)* For the discerning senior. Stops a rifle round and a parking ticket.
+> **Tagline:** "Grand Fairway. Right of way."
+⚑ The Boomers' "armoured golf carts" are canon GDD faction material (6.2). The Era 1 read stops at "a cooler"; the Era 2 read keeps the armour package. Grand Fairway was screened only by reading; listed for the originality sweep.
+
+### EXT-AD-072 Pier 9 Cold Stores [PROPOSAL]
+*[E1/2] · 20 s · Voices: STAS VELIKOV · Named: Pier 9 Cold Stores, Stas Velikov*
+> SFX: a freezer door's seal.
+> STAS: Pier Nine Cold Stores. Minus eighteen. Twenty-four hours. Fish, meat, and whatever else you need kept very still for a very long time. We do not open the boxes. We do not ask what is in them. The cold doesn't ask either.
+> **Tagline:** "Pier 9 Cold Stores. Kept still."
+⚑ Near the Bratva's meatpacking satire; no house named, played straight.
+
+### EXT-AD-073 Overlook Outfitters
+*[E2] · 30 s · Voices: SALES ASSOCIATE (a luxury boutique voice); a WHALE (a bored billionaire) · Named: Overlook Outfitters, Citizen Strike (event name)*
+> SFX: champagne poured. Soft jazz.
+> ASSOCIATE: Welcome to Overlook Outfitters. Champagne? This season's operator rig, in matte charcoal. Adrenaline Overclock, two hundred and fifty thousand. Remote Defib Revive, eight hundred and fifty.
+> WHALE: Do you have it in a vest?
+> ASSOCIATE: Sir, *everything* comes in a vest this season.
+> **Tagline:** "Overlook Outfitters. Dress for the win."
+⚑ Overlook Outfitters is XO-20's rename of "Overwatch Outfitters". Prices are the GDD's ($250k Overclocks, $850k Revives); the Era 2 program owns them. "Citizen Strike" is the GDD event name, not said in the ad.
+
+### EXT-AD-074 Fortuna Fashion Week
+*[E2] · 35 s · Voices: VO (a breathless fashion voice); SFX · Named: Fortuna Fashion Week, the Marlowe Arcade, the six houses*
+> SFX: camera flashes. A runway beat.
+> VO: Twice a year, the city dresses for war. Fortuna Fashion Week. Maison Vellacourt at the Palazzo. Ossian Grey on a pier in the rain. Corvaglia in a church. Nagare-Ya at the loom hall. Golden Needle Hall in the night market. Casa Solano on the Plaza. And a closing party nobody leaves the same.
+> SFX: a gunshot, far off; the beat doesn't stop.
+> VO: Invitations by presence, by house rank, or by forgery.
+> **Tagline:** "Fortuna Fashion Week. Be seen. Survive."
+⚑ SB-045's show list and the invitation routes. Era 2; in Era 1 only a shuttered 2007 poster exists.
+
+### EXT-AD-075 Mud Pope Outfitters
+*[E1/2] · 25 s · Voices: THE MUD POPE (a revivalist preacher of off-roading) [PROPOSAL voice] · Named: Mud Pope Outfitters*
+> SFX: a truck spinning its wheels in deep mud. A congregation's "amen".
+> MUD POPE: Brothers and sisters, the Lord made the mud, and the Lord made the lift kit, and the Lord said: *go through it.* Mud Pope Outfitters, by the Trailer Park. Winches! Rally tyres! Skid plates! Salvation!
+> **Tagline:** "Mud Pope Outfitters. Bless this mess."
+
+### EXT-AD-076 Halcrow and Tidecaster watches
+*[E1/2] · 30 s · Voices: MOOSE TAGLIAFERRO; a DIVER (calm, underwater-muffled) · Named: Halcrow, the Redline Chrono, Tidecaster, the Tidecaster 300m*
+> MOOSE: Halcrow! The Redline Chrono! Official stopwatch of every race in this city that officially didn't happen!
+> SFX: a stopwatch click. A splash.
+> DIVER: *(muffled)* Tidecaster 300m. Docks naval supplier since 1953. Still ticking down here.
+> MOOSE: Two watches! One for going fast, one for going down!
+> **Tagline:** "Halcrow and Tidecaster. Time, wherever you're hiding."
+⚑ Halcrow and Tidecaster are SB-040's watchmakers (cleared in E1). "Sponsor of the Apex tier" is Era 2 detail, not said.
+
+---
+
+**Count:** 76 ads (EXT-AD-001 to EXT-AD-076). Era 1 only: 9. Era 2 only: 18. Both eras: 49.

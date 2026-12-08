@@ -12,7 +12,7 @@
 | `03_talk_shows.md` | *Principal* (finance), *Static on the Mesa* (conspiracy), *The Boundary Hour* (self-help): each with a 10-minute segment and a 1-minute Era 2 opening | 3 shows, 10-min segment each |
 | `04_ads.md` | 76 ads: 53 both eras, 7 Era 1, 16 Era 2 | 60+, 20 to 45 s |
 | `05_reactive_lines.md` | Trigger table and 63 lines (37 both eras, 26 Era 2) | 50+ |
-| `06_index.csv` | 1,031 rows (1,030 items plus the header): every station, song, link, call-in, ident, bulletin, show, segment, ad and reactive line, with era, length, canon names, flags. Rebuild with `python3 tools/build_index.py .` | every item |
+| `06_index.csv` | 1,031 items: every station, song, link, call-in, ident, bulletin, show, segment, ad and reactive line, with era, length, canon names, flags. Rebuild with `python3 tools/build_index.py .` | every item |
 
 Totals: 312 songs (EXT-SONG-001 to 312; 313 retired; EXT-SONG-022 is C-Note's 1996 single, a story slot), 406 DJ links, 26 call-ins, 65 idents. Lengths for links and lines in the CSV are estimates at 2.5 words a second.
 

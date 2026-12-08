@@ -711,4 +711,4 @@
 
 ---
 
-**Count:** 76 ads (EXT-AD-001 to EXT-AD-076). Era 1 only: 9. Era 2 only: 18. Both eras: 49.
+**Count:** 76 ads (EXT-AD-001 to EXT-AD-076). Era 1 only: 7. Era 2 only: 16. Both eras: 53. Lengths 20 to 40 s, except EXT-AD-066 (15 s, a deliberate silent gag; see 99).

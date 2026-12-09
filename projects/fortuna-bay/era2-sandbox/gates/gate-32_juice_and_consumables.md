@@ -435,3 +435,8 @@ Gate 12 C lists two rows owned by Gate 32. Both are done here, and "Gate 32" is 
 | C2 | Field 10 | 4.1 ERP against 2.0 (ED-263) |
 
 **Open.** Gate 29's pass (XQ-53, XQ-61); the Shakes (XQ-54); the sellers' sites (XQ-62); MI-150's recipes, Rachel's ingredient flag and the Wai Sang Tong near-hit (XQ-57, XQ-63); Gate 34's notes (XQ-64); logging the questions; Gate 12 C's marks at logging.
+
+## Gate 32 passed (attempt 2, 9 December 2026)
+
+Attempt 2 (`reviews/gate-32/findings_a2.md`, fresh critic, Opus 5.5 max, 22:52Z to 23:26Z): **PASS**, 0 required, 9 minor (XF-643) and 3 optional (XF-644). Attempt 1's R-1 to R-6 are confirmed fixed. The minors wait for the Gate 98 repair pass or Gate 34's integration, whichever comes first. Gate 29's figures cited here (Rejection limit 12, one step per Habit level, the Heart and lungs slot) stand as written in Gate 29 v3, which is parked (ED-286); if Gate 29 changes them when it passes, Gate 34 reconciles.
+

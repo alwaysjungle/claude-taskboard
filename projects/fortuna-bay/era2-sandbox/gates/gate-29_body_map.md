@@ -1,4 +1,4 @@
-# Gate 29: The bionic body map (Version 2)
+# Gate 29: The bionic body map (Version 3)
 
 Roadmap entry: `../01_roadmap.md`, "### 29." *(spec)*. **Needs:** Gates 6, 7, 12 (all passed). **Acceptance:** S1 to S4, and C0 (a) to (l). Written 9 December 2026 on branch `era2-program`; version 2 answers critic report a1 ("Fixes in version 2"; version 1 in `working/`). Paths are repo paths (`PATHS_IN_THIS_REPO.md`).
 
@@ -84,7 +84,7 @@ Two **fixed entries** sit outside the twelve: the **spine cell** (CEL, every chr
 | VOX | Sound amplifier | S | `hear`: footsteps and speech at 10 / 15 / 20 / 25 / 30 m; through one wall from T3; Push adds one wall |
 | VOX | Voice changer | P | `voice`: copies a voice heard for 30 s; holds 1 / 2 / 3 / 4 / 5 voices (SB-015; Gate 39) |
 | VOX | Throat speaker | B | `shout`: stagger cone 2 / 3 / 4 / 5 / 6 m |
-| JAW | Steel jaw | P | `ko_resist`: melee knockdown chance −20 / 30 / 40 / 50 / 60%. Trick in competition: cannot be knocked out (Gate 6 C.6's words) |
+| JAW | Steel jaw | P | `ko_resist`: melee knockdown chance −20 / 30 / 40 / 50 / 60%. Trick in competition: survives the first knockout of a match (Gate 6 C.6 L159's bounded form; v3, a2 R-1) |
 | SPN | Stabiliser | P | `recoil`: recoil sway −10 / 20 / 30 / 40 / 50%. Trick in competition |
 | SPN | Shock absorber | P | `fall`: safe fall 6 / 8 / 10 / 13 / 16 m |
 | SPN | Reinforced spine | P | `carry`: +10 / 20 / 30 / 40 / 50% carry; +1 belt pocket (SB-058, Gate 32) |
@@ -430,7 +430,7 @@ For Gate 12 C's "done" column (ED-226) and Gate 10's Codes sheet; all **entered 
 | M-5 | Whole-build sum: 3 + 6 + 3 s, about 13 points (field 15) |
 | M-6 | Assumptions stated; hours from Gate 4 D (field 11; ED-270) |
 | M-7 | Fitting at Habit 3+ drops Habit to 2; `shakes_cut` acts on the skipped steps' Shakes (7.2; ED-268) |
-| M-8 | Reflex booster's trick marked; the jaw's in Gate 6's own words, so no note is owed (7.2) |
+| M-8 | Reflex booster's trick marked; the jaw reads Gate 6 C.6's bounded form, "survives the first knockout of a match", which Gate 6 L159 itself sets, so no note is owed (corrected in v3 after a2 R-1) (7.2) |
 | M-9 | Recorded (fields 3, 24, 27): searches, near-hit (XQ-60), XO-04 per ED-040; XO rows and Gate 6, 8, 10 notes owed, as no other file is edited |
 | M-10 | Entered at logging, 9 Dec v2, XG-004's owner included (section C) |
 | M-11 | Questions listed with where logged (field 27; ED-274) |
@@ -468,3 +468,9 @@ Version 2, after critic report a1 (REVISE).
 | **C2.3** | **Not applicable:** no contest; Gate 6's 2-point gap holds in competitions | Shown anyway: +24 against at most about 13 |
 
 **Left open:** XO-04's veto; XQ-48 to 52, 58 to 60; Gate 3's searches; notes at Gates 6, 8, 10 and field 27's logging lines; Gate 27's EMP numbers; Gate 31's servicing prices and raids.
+
+## Version 3 (9 Dec 23:40Z) and parking
+
+Attempt 2 (`reviews/gate-29/findings_a2.md`) was REVISE with one Required finding: 7.2's steel jaw trick had been changed in version 2 to "cannot be knocked out", which removes a loss condition and breaks passed Gate 6 C.6 (L159) and G (L384). Version 3 restores Gate 6's bounded form, "survives the first knockout of a match", in 7.2 and corrects the Fixes table's M-8 line (fix items 1 and 2); the other four tricks are unchanged (item 3). Nothing else changed; a2's minors M-1 to M-11 and optionals go to the ledger (XF-640, XF-641).
+
+**Parked (ED-286).** Under michael's cost rules a gate gets at most two critic passes; a2 was the second. Gate 29 is therefore not passed and is parked as backlog (XF-642) with version 3 ready for one critic pass when the backlog is worked. Gates 30, 31 and 34 need Gate 29 passed before they can be reviewed (roadmap Needs).

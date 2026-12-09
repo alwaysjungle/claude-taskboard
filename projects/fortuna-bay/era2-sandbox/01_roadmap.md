@@ -15,7 +15,8 @@
 > - **Resumed (9 Dec 20:40Z, ED-233):** Phase 2 skipped and parked (XF-627) on michael's word. Next: idea session 3 (body), then Gates 29 to 32 and 34 (33 waits for 27). Cost rules: at most 2 agents at once, at most 2 critic passes per gate, then park.
 > - **Idea session 3 stopped (9 Dec 20:45Z):** the idea man for the body (game-design-only brief, brief v5) was stopped by the same safety filter before writing anything. Every agent launch since 09:31Z has been stopped, whatever the subject (the last launches that worked were Gate 12's critics). Not retried; the program waits for michael.
 > - **Takeover (9 Dec 20:50Z, new session, coordinator's note).** The safety-filter block is gone: short, self-contained game-design briefs launch fine (ED-234; fallback if blocked again: relaunch once on Sonnet). Idea session 3 voted: 12 adopted, 2 declined (ED-235). Gates 29 and 32 v1: attempt 1 REVISE (XF-628; XF-631 to XF-636). Version 2 of both written (ED-265 to ED-285); attempt 2 is the last pass under the cost rules, then park.
-- **Next free IDs:** ED-286, XF-639, XQ-65, XC-10, XE-05, SB-063, XL-164, GP-17, XG-148.
+- **9 Dec 23:40Z: Gate 32 PASSED at attempt 2; checker count 13.** Gate 29 attempt 2 REVISE on one narrow point (the steel jaw, XF-639), fixed in v3 and parked (ED-286): it used its two passes. Gates 30, 31 and 34 wait for Gate 29's backlog pass. Next: one retry of Phase 2 with a game-systems-only brief (if blocked, log and skip), then Phase 4 (crimes) from its idea session.
+- **Next free IDs:** ED-288, XF-645, XQ-65, XC-10, XE-05, SB-063, XL-164, GP-17, XG-148.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >

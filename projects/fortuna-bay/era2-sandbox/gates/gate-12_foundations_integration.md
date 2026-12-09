@@ -237,8 +237,8 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-064 | Project TOMORROW | 68; 50 | — | Solo, co-op, invadable (the heist); co-op (Kuthulu, A4) |
 | XG-065 | Citizen Strike | 71 | — | Solo, competitive |
 | XG-066 | The Era 1 "taste-test" hustles | 8 | Gate 8 C1 | Solo, competitive (Era 2) |
-| XG-067 | Bates Juice | 32 | Gate 32 (pending its pass) | Solo; goods |
-| XG-068 | Bootleg Bates Juice | 32 | Gate 32 (pending its pass) | Solo; goods |
+| XG-067 | Bates Juice | 32 | Gate 32 (passed 9 Dec, attempt 2) | Solo; goods |
+| XG-068 | Bootleg Bates Juice | 32 | Gate 32 (passed 9 Dec, attempt 2) | Solo; goods |
 | XG-069 | The Dark Stalker's GDD kit | 45; 21 | — | World |
 | XG-070 | Rookwood's guano cave and its Tier 6 response | 45 | — | World |
 | XG-071 | The Chinchilla Kings (F-38) | 58 | — | Solo, competitive |

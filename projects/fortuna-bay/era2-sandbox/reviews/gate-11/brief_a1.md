@@ -84,3 +84,40 @@ All numbers are placeholders (R-10). Apply the test strictly. Rachel: "the goal 
    6. What you read and what you did not.
 2. Do not edit any file. Do not write to any Claude Doc.
 3. End with the verdict, then the R-n and M-n lists, one line each.
+
+## Required report format, and where the files are now (added 9 December 2026 for the taskboard, T-007)
+
+**Where the files are.** The program moved from `/mnt/project-files/` into the git repository `alwaysjungle/claude-taskboard`, unchanged. Read every `/mnt/project-files/...` path in this brief through `projects/fortuna-bay/era2-sandbox/PATHS_IN_THIS_REPO.md` (for example, `/mnt/project-files/era2-sandbox/` is `projects/fortuna-bay/era2-sandbox/`, and the GDD, the roster, DOC-04, the story directions and the map files are under `projects/fortuna-bay/sources/`). On this machine `/mnt/project-files/` is a different folder: do not use it. The Claude Doc of the story plan may not open for you; if it does not, use the exports in `projects/fortuna-bay/sources/story/story_plan_doc/` and say so.
+
+**What you review.** The author gives you a commit sha and a read-only checkout of the repository at that commit. Read the repository at that commit only (the checkout, or `git show <sha>:<path>`). Commit nothing and edit nothing.
+
+**The shape of your report.** The author saves your final message verbatim as `reviews/gate-11/findings_a1.md` and may not edit it, and a checker script (`tools/check_gates.py`) rejects a report that does not follow this shape. Put this at the top, then the sections below it, in this order:
+
+```
+Reviewed commit: <full git sha the critic read>
+Deliverable: gates/gate-11_information_rule.md
+Critic: <agent type>, Opus 5.5, max effort, launched <ISO time>
+Started: 2026-12-09T15:04Z
+Finished: 2026-12-09T15:41Z
+Tool calls: <number>
+Verdict: PASS | REVISE | INSUFFICIENT EVIDENCE
+
+### Criterion (1)
+Met: yes | no
+> E: gates/gate-NN_<name>.md L123: "exact text copied from that line, at least 20 characters"
+<reasoning>
+... one section per acceptance criterion (1)..(n) of the gate's roadmap entry ...
+### C0 (a)
+... one section for each C0 letter a b c d e f g h i j k l (Met: n/a with a reason where it does not apply) ...
+### Required corrections
+### Minor findings
+### Optional
+### Earlier passed gates still stand
+### What I read
+```
+
+Rules the checker applies to that shape:
+- **Started** and **Finished** are your real start and finish times in UTC (run `date -u +%Y-%m-%dT%H:%MZ` at your first and last step). **Tool calls** is your own honest count. Never round them up.
+- One `### Criterion (k)` section for each acceptance criterion of the gate's roadmap entry, and one `### C0 (x)` section for each of the twelve letters a b c d e f g h i j k l, each with a `Met: yes`, `Met: no` or `Met: n/a` line.
+- **Every** one of those sections, n/a ones included, has at least one evidence line in exactly this form, on a line of its own: `> E: <path> L<line>: "<exact text, at least 20 characters>"`. The text must appear in that file at the reviewed commit within 5 lines of the line number. `<path>` is relative to `projects/fortuna-bay/era2-sandbox/`, or to `projects/fortuna-bay/` when it starts with `sources/`. Copy the text exactly from the file (use `grep -n` or `sed -n`), on one line, with no quotation marks inside it.
+- The rest of the report (required corrections R-n with what a fix must show, minor findings M-n, optional points, the check that passed gates still stand, what you read) is as the Output section above asks; keep the R-n and M-n numbering.

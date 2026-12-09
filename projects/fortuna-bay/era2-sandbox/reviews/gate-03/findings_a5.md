@@ -1,0 +1,19 @@
+# Gate 3, attempt 5: critic's findings
+
+A fresh general-purpose session (Opus 5.5, effort max) reviewed Gate 3 version 5 (355 lines) under `brief_a5.md` on 7 December 2026 (about 34 minutes, 150 tool calls). Saved by the author before any edit; evidence in short form.
+
+## 1. Verdict
+**REVISE: 2 Required, 7 Minor.** Attempt 4's R-1 (Downpour Gullwing) and R-2 (Pier 04) are closed. Criteria 2, 3, 5, 6 met; 1 and 4 partly. C0 (e) not met; (b), (f), (g), (h), (i), (k) met; (c) partly. No R-8 breach; nothing under D-58. Brief task 3: yes, with three small gaps.
+
+## 3. Required
+- **R-1. The Men In Suits' cars and roof rig keep the 1997 film's calling cards.** GDD p21: "'Standard Issue Sedan' — Black Crown Vic splitting open to reveal confiscated alien hover-jets. | 'Look Right Here' Neuralyzer: Roof-mounted flashbulb whites out rival screens for 3 seconds and scrambles steering/weapon inputs backward"; p18 "jet-turbine unmarked Crown Vics"; p17 pocket neuralyzers that flash. V5 changed names only. A5 on the sedan: look, signature (red-button car with rocket engines) and buff (car-mounted neuralyzer, as in the 2002 sequel) match; fails. Item test on the rig: look (flashbulb) and effect (a blanking flash) match; fails. Fix: give the vehicles their own trick (no splitting open, no hidden jets); keep the rig's buff but without a flash (for example Blanker gas), rename the rig, make p17's Blankers puff; write XO-36's A5 lines and the item test; owners add Gates 59 to 62 and 66; no sanitising.
+- **R-2. "Orbiter" and "Talons" are real sneaker models.** PUMA Orbiter / Future Orbiter / Speed Orbiter, FILA Orbit Low; PUMA Talon OG and WTR, Giuseppe Zanotti Talon. E1 cleared both; XO-02 proposes both. Fix: rename keeping each joke and buff; C3 lines with PUMA and FILA recorded; update XO-02, E1, H.
+
+## 4. Minor
+M-1 near-hits unrecorded: Kiri (Bel Group's cheese), Everwind (a survival game), Downpour (Silent Hill: Downpour); older: Wingman Aviation (real flight schools, same trade), Tilly (till software), Hellbox (Hellion turbo kits), Breach Boot (Smith & Wesson Breach, Merrell Breacher). M-2 the Kazekiri cell renames Kaze to Kiri, then clears Kaze. M-3 section H out of date (XO-01 to XO-34; C0 (b) list lacks the Men In Suits and Death Race; waiting list lacks XQ-34 and the Crow-arangs). M-4 XO-36 (rows 45, 93) and XO-37 (row 51) lack 19.4 row and era (all Era 2). M-5 C1.3 does not point to the item test inside A6. M-6 no written threshold for a product or maker name sharing its distinctive word with a real model or mark in the same trade; E1 applies it unevenly (Lurk changed; Kurogane Tokei and Tundra Ox kept; Orbiter and Talons cleared). M-7 XG-140 (D-40: satire through specific behaviour; a group label is no substitute for personality) neither carried nor marked.
+
+## 5. Optional
+O-1 screen SB-039's edition and street names ("Lunar Sample" beside Nike's Lunar line; "Saucers", "Felonies", "Bladders"). O-2 the sedan never transforms; alien tech visible, bolted on; the rig puffs Blanker gas. O-3 "The Night Clerk" is a 2020 film; "Alibi" a UK TV channel. O-4 keep Brother Wexley's and the Reverend Rimshot's voices distinct.
+
+## 6. Read
+Brief; program v5; roadmap v7 (C0, criteria, Gates 1 to 3, change logs); Gate 3 v5 and diff; findings a1 to a4; ledger XF-128 to 188; Gate 1 C, XQ-10, XQ-11, E, XG rows naming Gate 3; Gate 2 in part; Appendix D in full; sandbox idea ledger; Appendix C (C.5, C.7, C.10 to C.16); GDD v2.12 passages; D-55 to D-86; roster v3 by script; DOC-04 rows, map and story idea ledgers by grep; about 45 web searches. Sources: Shmoop, Nerdist, IMCDb, Wikiquote, Men in Black wiki, footballfashion.org, Farfetch, SoccerBible, Unisport, PUMA, Sportano, Hypebeast, Highsnobiety, Groupe Bel, Steambase, Konami, MapQuest, Capterra, Turbosmart, TacticalGear.

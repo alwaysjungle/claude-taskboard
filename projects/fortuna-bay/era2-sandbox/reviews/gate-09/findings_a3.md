@@ -1,0 +1,14 @@
+# Gate 9 v3 (attempt 3): critic's findings
+
+(Saved by the author from the critic's returned report, 9 December 2026, in short form.)
+
+**Verdict: REVISE (3 Required, 13 Minor).** Attempt 2's R-2, R-4, R-5, R-6 fixed; R-1's drain fixed (buy peace opened a new hole); R-3 partly fixed. Met: acceptance 1, 2, 4, 5, 6; Gates 2, 5, 6, 7, 8 hand-offs; C0 (g), (h), (j), (k), R-8. Not met: acceptance 3; Gate 4 I12, J8; C0 (b), (d).
+
+**Required:**
+- R-1. A7 still lets other worlds feed one world: a host winning their own public event keeps visitors' buy-ins (X12 counted as "paying out"; the purse stays inside one world; alt accounts are not pairs); a host's harvest of an invader's chrome has no row (and F7's take-back none); Open Wire's +25% is paid on a staged drop-in that quits at once (against ED-175 and J8). Fix: buy-ins that end in a purse count against the inbound cap and the pair deduction whoever wins; rows for a host's harvest and the take-back; Open Wire under test 3 and the pair rule, or paid only if the invader stays a set time or loses; I, K, ED-174.
+- R-2. F6's buy peace burns live Vendettas and Return Addresses for about 2% of an hour at the buyer's stage; Made Peace keeps no matchmaking distance; a Return Address can be waited out away or Offline; F5's Return Address can expire before the target's world applies the hit. Against MD-03 and H. Fix: buy peace never burns a live token against the buyer; bought Made Peace keeps the pair apart 30 days; the Return Address cannot be waited out (clock runs only while its owner's world runs, or its holder can hire hitmen); F5's Return Address starts when the result is applied; H, I, ED-176.
+- R-3. A3 maps base size to stage (Large S3, Skyscraper or Island S4) against Gate 4 C (stage by net worth capped by holding: H1 S1, H2/H3 S2, H4 tower S3, H5 completed tower + $500M S4); the J8 cap and A7's cap run 2.4 to 11 times over J8; J8 misquoted as "the payer's" (it is "the target's").
+
+**Minor:** M-1 records (sources line, ED-170/176 "I2's cap", ED-177 in-game days, links X1 to X13, K 7(d)); M-2 floor plan in-game days, the Wall is T4's and weekly; M-3 D3's rank-8 sentence, C4's "D3's measure"; M-4 no Rep for feud raid, feud won, capture; M-5 "gangs at war" undefined beyond F6; M-6 a baseless player's hold as a feud target, a baseless raider's X4; M-7 visitor death narrows Gate 7 B4 without a record; M-8 D4's crime-level cap vs C.13's weekly cooling, district vs area; M-9 A7 lets alts feed head mounts (Notoriety) and Rep; M-10 co-op guests in and raids during open story content after Day 1; M-11 labels XG-011, 032, 090, 111; M-12 X14 cite I1's Gavel row not I8, fence refuses taken mounts; repair is Gate 6 E; M-13 gang-switch smurfing.
+
+**Optional:** O-1 F5's price as Gate 45's ceiling; O-2 A7's S1 cap below many cars (send to Gates 59 to 65); O-3 does a feud raid on a Return Address leave a Return Address.

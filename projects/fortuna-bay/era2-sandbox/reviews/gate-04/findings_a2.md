@@ -1,0 +1,21 @@
+# Gate 4, attempt 2: critic's findings (condensed)
+
+Fresh critic (Opus 5.5, effort max), brief_a2.md, 7 December 2026. Reviewed version 2 (text, workbook and generator). Read only.
+
+## Verdict: REVISE (2 Required, 18 Minor)
+
+Arithmetic exact: the critic's own simulation written from the text reproduces D to the step; both files rebuild byte-identical; LibreOffice recalculation matches. Criteria (1), (3), (4) met; (2) met in arithmetic but stands only once R-1 and R-2 close. Attempt 1: R-1, R-3, R-4, R-6 closed; R-2 and R-5 partly closed. C0 (b) partly, (d) not met; others met or n/a.
+
+## Required
+
+**R-1. The Gavel and resale rules still farm money and sell no-cash prizes.** (a) Store-new piece bought at 75% (I6), worn in one win, sells at The Gavel at 90% to 300% clean: +20% per cycle at $4M watches or $8M chains, uncapped (no lot limit, no whale budget, MI-116's monthly themed sales not carried; no expected hammer stated). (b) Bolt Club heads (MI-114) and E3 challenge trophies can be sold to NPC whales, undoing C.5's zero-cash rule and E3's "never cash". (c) Cars have two prices (dealers 50%/60% vs The Gavel for a named rival's car). (d) SB-040's full set (2x) and forged papers not in I1. (e) "Taken in a famous heist" contradicts "No stolen goods". (f) Self-bets (I12) are a loss on average across bettors, not per bettor; a skilled player or a thrown match profits. Fix: no store-new piece sells above its least buy price except for provenance the player cannot create at will, or a stated expected hammer with demand caps; no-cash prizes unsellable; one car rule; SB-040 inside I1; heist provenance defined or dropped; odds per bettor or net win capped; D restated or shown to stand.
+
+**R-2. Dirty cash still becomes clean outside the fronts.** (a) Uncertified cars bought dirty (F019) and sold back to dealers at 60% clean. (b) Any-cash watches, chains (F124, F125, against XQ-18) and taxidermy reach The Gavel for clean. (c) Cage bets with dirty stakes pay clean at sanctioned venues. (d) Hull cover: dirty-bought bots insured and lost pay 80% clean; who keeps a paid-out wreck is unstated. (e) Deeds taken by force auctioned for clean after a week. (f) F088 marks the Big Store take clean, A03 and B pay cons dirty. A no-capacity route moves H2 from 7 to 16 h to 3 to 10 h. Fix: every clean-paying channel fed by dirty value is a listed laundering route, pays in the colour it was given, or is closed; I10 says who keeps the wreck; restate I8, B's Stage 1 and D.
+
+## Minor
+
+M-1 Alibi laundry from the first hour vs C.12's E-rank start (laundry at D rank). M-2 MI-105's insured fly-out impossible under F063 and I10. M-3 L's Fix lines missing: MI-116 Critic C (C.13 would move it after its vault heist; say how); MI-113 (not the Reserve's insurer); MI-131 (the trunk vs MI-141's four-month sale rule). M-4 clean-only prices (F043, F049 to F051, F066, F071, F087, F141) not on B's clean list. M-5 "Shot-caller" repeats C.2's rank 7. M-6 gate pointers (Gate 9 not 10; 49 not 50; 89 not 87, with XQ-30, XC-04; 62 not 61; 65 not 63-64; Gate 76 is games integration; Gates 13 to 20 missing). M-7 F065 cites I13 for I12; "I2" both a title and a rule. M-8 Clean Money Road wording vs D, G, A; say where washed cash waits; automatic run; only purchases hauled. M-9 no cash type for raid loot, invasion loot, tribute, protection. M-10 A05 conservative (pink-slip cars sold to dealers pay clean); say so. M-11 J10 "never cash" vs MI-175's loot share. M-12 E3's week of Presence is declined SB-047's mechanic; stacking under I6. M-13 XQ-22's revenge for NPC-champion challenges. M-14 roster names awaiting XO-11, XO-20 renames not marked pending. M-15 GDD s8 figures missing ($25k space-gold tips, $100k sweepstakes, $10M+ rosters, six-figure Concrete Jam finals buy-ins, $15k grails). M-16 H omits the blood-tax and collectables. M-17 no DOC-04 19.4 rows cited (e.g. 17, 47, 51, 53, 116). M-18 islands' fronts have no capacity or cut.
+
+## Optional
+
+O-1 strengthen small per-activity big buys; add a show-off column. O-2 a sculpt never clears heat, a blacklist or a feud. O-3 launder through the cheapest route first (up to 7.6 h faster). O-4 the street label's front is not simulated (under 0.6 h). O-5 check map MD-09, MD-12 (OQ-115 islands), MD-13 under R-9 next record. D-58: nothing.

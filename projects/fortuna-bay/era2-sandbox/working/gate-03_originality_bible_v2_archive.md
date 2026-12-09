@@ -1,0 +1,298 @@
+# Gate 3: The originality and naming bible (version 2)
+
+This is the deliverable of roadmap Gate 3 (`../01_roadmap.md` version 7). It needs only Gate 1, which passed on 7 December 2026. It builds on program R-5 (originality), R-8 (the limits) and Gate 1 section C (the XO register, XO-01 to XO-34, and the borderline list).
+
+It holds:
+- **A.** The naming rules, by kind of name.
+- **B.** The references Rachel named: what each may and may not echo.
+- **C.** The checklist a critic applies to any new name.
+- **D.** A proposed fix and decision owner for every XO row.
+- **E.** The cleared-name list: every brand and maker name in sandbox idea session 1 (XS-11) and Appendix C, checked against its trade.
+- **F.** Gate 1's borderline names, each marked.
+- **G.** Carried for Rachel: the robot club's name (XQ-10) and the questions this gate raises.
+- **H.** The record.
+
+**Version 2 (7 December 2026)** fixes attempt 1's five required findings: the Night Stalker is left to Rachel (R-1), the aircraft and boat names are rebuilt on the roster's own makers (R-2), six names that hit real marks are replaced (R-3), four look-alikes are rebuilt (R-4), and one likeness test and the missing trade classes are written (R-5). It also fixes several small findings. The table at the end of section H lists the fixes.
+
+**What "cleared" means here.** A name is cleared when the checklist (section C) finds no real brand, maker, title, character or catchphrase in the same trade or in the reference list, using a web search screen. This is a design screen, not a legal clearance. A trademark search by counsel before release is outside this program (as SB-014 already says: "Legal still clears the final design"). Every proposed fix is a proposal: nothing in the GDD changes here, and each row names who decides.
+
+## A. The naming rules
+
+### A1. The core rule (program R-5)
+
+Mechanics and feel may echo the references Rachel named (section B), plus general genre conventions. Every name, brand, logo, character, catchphrase, track, item and look is the game's own. In-game text (signs, item names, menus, barks, commentary, subtitles, loading tips) never names a real brand, maker, product, model designation, title, character or living person.
+
+Design labels are different. A note in the GDD such as "(MIB Parody)" or "Golden-Era FPS" is a reference for the team and may stay as a design note. It never reaches in-game text (the **label rule**, from XO-10, XO-18 and XO-27).
+
+### A2. Rules by kind of name
+
+| Kind | Rule | Good pattern | Never |
+| --- | --- | --- | --- |
+| **Brands and makers** (arms houses, tuning houses, fashion houses, labels, shoe companies, watchmakers, stores) | An invented word, a founder's invented surname, or a plain-English compound. Screen against the trade's class (C2) and against famous marks in any trade | "Barrow Vault Co.", "Hellbox Forced Induction", "Updraft Athletic" | A real surname-brand (Mauser, Beretta, Brannock), a real mark with one letter changed, a famous mark in another trade (a "Rolex" bakery) |
+| **Product and model names** | A nickname, a number, or a word; model codes are short and invented | "Updraft 14", "NJ-1 Assault Low", "Tidecaster 300m" | Real model codes (A-10, Mi-8, G650, R34, Mk48, 747, 172, XI) or a real product's nickname ("Cement", "Bred", "Space Jam", "Black Air Force Energy") |
+| **Weapons and vehicles** | Named by kind ("belt-fed light machine gun", "armoured SUV") or by an in-world maker (Gate 23's arms houses; the vehicle roster's in-world name column). The story's rule applies everywhere: "A script names a roster vehicle by its in-world name or by its kind, never by the roster's column of real-world models" (DOC-04 section 3) | "a 1940s semi-auto service rifle", "the Gulfwind Quickstep bizjet" | Uzi, Beretta, Kevlar, Hellfire, Stinger (as a name), Crown Vic, G-Wagon |
+| **Characters, creatures, robots and vehicles with a personality** | The kind may be a genre convention (a killer clown, a burrowing worm, a giant robot, an alien hunter, a possessed car). It must pass **the likeness test** (A5) | The Brood (SB-014) | Anything that fails A5: a borrowed name, two matching elements, or one calling card |
+| **Catchphrases, announcer calls and on-screen warnings** | Written fresh for the character who says them, under D-70 and D-71's voice. No quoted or near-quoted line from a game, film or song | The Reverend Rimshot's calls (SB-018) | "He's on fire", "Boomshakalaka", "Danger to manifold", "Release the Kraken" |
+| **Places, venues and tracks** | Fortuna Bay's own geography and slang; tracks named after places in the city | "The Beltway", "Okinawa Overlook" | A real venue or a reference game's track or area name |
+| **Modes, killstreaks and rules** | Describe what happens, in the game's voice | "Last Fuse" | A reference game's mode, killstreak or map name |
+| **Real people** | Parodies stay fictional (R-8). No real person's name or nickname, living or dead, including famous criminals' nicknames | "Lawn-Chair Lonnie" | "Lawn-Chair Larry" (a real man), "the Night Stalker" (a real killer's press name) |
+| **Real organisations** | Not named in in-game text. Real agencies and groups may stay in design labels only (A1) | "a black-budget defence lab" | DARPA, Girl Scouts, the Olympics in in-game text |
+| **Common words that are trademarks** | Use the generic word | nitrous, hook-and-loop, aramid, stun gun, instant photo, wave bike, motorhome | NOS, Velcro, Kevlar, Taser, Polaroid, Jet Ski, Winnebago, Xanax |
+
+### A5. The likeness test (one test, used by A2 and C1.3)
+
+A character, creature, robot or vehicle with a personality is compared with the best-known work of its kind on four elements:
+1. **Name**, including nickname and title.
+2. **Look**: silhouette, colours, costume or body, signature props.
+3. **Signature**: the move, behaviour, line or plot it is known for.
+4. **Weakness or buff**: how it is beaten, or the power it gives.
+
+It **fails** if any of these is true:
+- the name matches, or is one sound or one letter away;
+- two or more of elements 2 to 4 match one work;
+- any single element is a **calling card**: something a player would name the work from on its own. Examples: a colour-and-weapon set on four mutant fighters; a clown head on an ice-cream truck; 88 mph and lightning on a gullwing car; "mark it zero" at a bowling lane.
+
+Otherwise it passes. The critic writes the four elements beside the source work, one line each.
+
+### A3. Story and map names
+
+Names that story canon or the map program owns (the Castellano Commission, BlackStone, Troop 66, Bates, Brain-Link, map MI names) are not renamed from here. Where one is flagged, the fix is put to Rachel through the owning thread, and this program uses the name as it stands until she rules (R-1, R-2).
+
+### A4. Kept by Rachel's ruling
+
+A likeness Rachel has kept by her own call is recorded, not challenged: the "Fight Club" callback (C.5) and the R-800 reveal (C.14), XO-19. The Dark Stalker parody and the Crow-arangs are kept by story D-65 and D-66. In-game text still never uses the film or comic name.
+
+## B. The references Rachel named
+
+Each may set mechanics, feel and pacing. None may lend a name, character, catchphrase, track name, logo or look. The "may not" column lists the things most at risk.
+
+| # | Reference (R-5) | Rachel's words | Sandbox gates | May echo | May not echo |
+| --- | --- | --- | --- | --- | --- |
+| B1 | The arcade two-on-two basketball game | "basket ball plays just like NBA jams" (XD-01) | 55 to 58 (Concrete Jam) | Two-on-two, exaggerated dunks, turbo, shoves with no fouls, a hot-streak state, a loud announcer, secret codes at the start screen | The announcer's lines (XO-01), its "on fire" name for the hot streak, its big-head code names, its real-team rosters. **Catch-up logic is not echoed**: P13 bars rubber-banding; question for Rachel, section G |
+| B2 | The night-highway duel racer | "racing plays like tokyo extrem racing" (XD-01) | 59 to 62 | Flashing the headlights to challenge on the move, the spirit-point bar drained by the gap and by contact, a loop of highway, named rivals met on the road, rival teams and bosses who appear under conditions | "Wanderers" (XO-07), its rivals' names, its "SP battle" wording, its real highway's names as track names, its car list |
+| B3 | Modern racing-game garages | "customimzation in a garage feels like changing parts in modern day racing game" (XD-01) | 63 to 65 | Parts by slot with visible stat changes, tune sheets, dyno pulls, tiers of parts, livery editors | Any real parts maker or car maker (R-5's real-brand rule; SB-030's makers replace them) |
+| B4 | The combo-input action game, for dance | "think ninja gaiden combos inputs but for dancing" (MD-01) | 72 | Timed input strings, cancels, chains, a combo counter, a rank for style | Its hero, moves' names, enemies, look, its "Ultimate Technique" wording |
+| B5 | The boxing-robot film, for robot fights | "think reelsteel movie" (MD-01) | 67, 68 | Remote-piloted boxing robots, underground venues, the scrapyard rebuild, the shadow-control idea as a mechanic | Its robots' names and looks, its characters, its league's name, its father-and-son story |
+| B6 | The trick-skating games and the extreme-sports event | "tony hawk style play", "an x -games type event" (MD-01) | 73 | Trick strings, manuals linking lines, a score multiplier, two-minute runs with goals, gap names, an invitational event with medals | The pro skaters (real people), its letters-spelling goal word, its levels, the event's name and medal look |
+| B7 | The car-combat games | "the demolition twisted metals death matches" (MD-01) | 66 | Arena death matches, pickups, special weapons per vehicle, a driver per rig with a back story | Its rigs' names (the ice-cream truck, XO-17), its host, its tournament, its clown |
+| B8 | Souls-like games, for invasions and feuds | "similar to souls like games" (MD-03) | 9 | Invading another player's world, signs and summons, a hunted host, invasion items | Its items' names, its covenants, its "you died" style screen text |
+| B9 | The 2013 open-world crime game, for dialogue, voice and absurdity | D-70 "gta 5 did this well"; D-32; D-37; D-28 | Every gate (fields 17 and 20) | Voice: profane, prejudiced, satirical radio and barks, absurd set-ups played by committed characters | Its characters, stations, brands, catchphrases and places |
+| B10 | The superhero brawler, for the Dark Stalker's pursuit | D-65 "think being on the other end of the arkham city game" | 45, and wherever the Dark Stalker hunts | Predator-style stalking from the hunted side: gargoyle perches, silent takedowns, fear of the dark | Its hero's names, logos, gadgets' names; the Crow-arangs are kept by D-66 |
+| B11 | The crime films named for the story | D-02, D-33: Blow, Casino, John Wick, Face Off, Pulp Fiction, the street-racing film series ("not literally but on a broader scale") | Crime (36 to 46), heists, racing | Feel: a smuggling rise and fall, casino skims, a hitman's code and his hotel, swapped identities, crossing stories, crew-as-family racing | Lines ("danger to manifold", XO-29), character names, the hitman's hotel brand and coin (XO-16), titles ("2 Fast 2 Familia", XO-17) |
+| B12 | Tokyo Xtreme Racer's name in C.11 | Appendix C.11 text | 59 to 62 | As B2 | The title in in-game text |
+
+## C. The critic's checklist
+
+Run on every new name before a gate passes. A name fails if any step finds a match.
+
+### C1. The five searches (from Gate 1 section C)
+1. **Brand and model.** Search the exact name plus its trade ("Hartgrave safe", "Updraft sneakers"). Search one-letter and one-sound variants.
+2. **Catchphrases and lines.** Search the line in quotes, with "quote" and "game" or "film".
+3. **Likeness.** For a character, creature, robot or vehicle with a personality: apply A5, writing the four elements beside the source work.
+4. **Trademarks as common words.** Check A2's common-word list and add to it.
+5. **Real organisations and real people.** Search the name with "real", "agency", "killer", "nickname".
+
+### C2. The trade classes to screen
+
+| Trade in the game | Screen against |
+| --- | --- |
+| Arms houses, gunsmiths, engravers | Firearms and ammunition makers; optics and ballistics instruments |
+| Chrome houses, clinics | Medical devices and prosthetics makers; cosmetic-surgery chains |
+| Safes and locks | Safe, vault and lock makers |
+| Tuning houses, garages, car-parts stores | Car makers; aftermarket parts, oils and tuning brands |
+| Fashion houses, street labels | Clothing, bags and accessories; streetwear and surf brands |
+| Shoe companies | Footwear brands and their model names and nicknames |
+| Watches and jewellers | Watchmakers (including microbrands) and jewellers |
+| Cards, toys, records | Trading-card makers and grading firms; toy lines; record labels |
+| Stores and venues | Retail chains, hotels, casinos, clubs |
+| Modes, items, killstreaks | Game titles, modes and items in the reference list and in each genre's best-sellers |
+| Vehicles (cars, motorcycles, aircraft, boats, military vehicles) | Makers, marques, model names, model codes and numbers, and nicknames (the aircraft's "Warthog", the car's "Godzilla"); the roster's in-world column (story canon, D-74) and its invented makers first |
+| Food and drink | Food and drink brands and product names (cookies, sweets, marshmallows, drinks) |
+| Mascots and characters | Brand mascots in any trade; characters in film, TV, comics, games and toys |
+| Media | Radio and TV stations, shows, songs, films, books and their famous lines |
+| Leagues, events and organisations | Sports leagues, events, scouting and youth bodies, agencies, charities, and their marks (badges, ranks, slogans) |
+| Firms | Banks, funds, security and military contractors, law and finance firms |
+
+### C3. How a result is written
+Each checked name gets one line in section E or in the gate's own record: the name, its trade, what the search found, and "cleared", "changed (to what)" or "open (owner)".
+
+## D. Proposed fixes for every XO row
+
+Each fix keeps the joke, the kind and the buff, and changes the name, look or line. The owner decides. The 19.4 row and era are given where Gate 1 B1 has them.
+
+| XO | Proposed fix (in full) | Decision owner | Status |
+| --- | --- | --- | --- |
+| XO-01 | The Reverend Rimshot's calls, as SB-018 has them: "SMOKE ALARM! SMOKE ALARM!" (heating up), "FIVE ALARM! SOMEBODY CALL THE CITY!" (on fire), "PUT IT ON THE COLLECTION PLATE!" (big dunk), and "FIRE DEPARTMENT!" when a block puts it out. The hot state is named **Five Alarm**, not "on fire". Row 98 area (Concrete Jam); Era 2 | Rachel; GDD thread | Open (proposal) |
+| XO-02 | SB-039's names: **Orbiter Lows** (Space Force Ones), **Triple-Black Corbel 31 "Felony"** (Felon 1s; the "Black Air Force Energy" nickname is dropped; "Mercer" becomes Corbel, see XO-21), **Rookwood Talons** (Crow-Dan XIs), **1991 Updraft Inflator Hi** (High-Top Pumps), **Harbor Pour Mids** (Harbor Cement IVs; "Concrete" was too close to "Cement"; SB-039's "Cement Shoes" becomes **Pour Shoes** to match), **Grass-Stained Groundskeepers** (Monarchs; Lawnmaster is a mower brand). Every joke and buff stays | Rachel; GDD thread | Open (proposal) |
+| XO-03 | **The Brood** (SB-014): four 6'5" scarred cane-toads, no colour code, no franchise weapon set, the word "Teenage" dropped. Names **The Gaff**, **Old Lantern**, **Wet Nurse** and **The Mute**, with new weapons (SB-014). The **Plague Sensei** stays as their blind jailer, not their father or teacher, controlling them with a censer. The working title "Teenage Mutant Toads & Plague Sensei" becomes **"The Brood and the Plague Sensei"**. Row 61, XG-030; Era 2 | Rachel; GDD thread; art | Open (proposal) |
+| XO-04 | **chop-doc** for the back-alley installer; "licensed clinic" for the legal kind (SB-009, SB-010) | Rachel; GDD thread | Open (proposal) |
+| XO-05 | "gold watches", or a named piece from SB-040's watchmakers (a **Mainspring Brothers** gold dress watch) | Rachel; GDD thread | Open (proposal) |
+| XO-06 | By kind: "Uzis" → **machine pistols**; "gold Micro-Uzis" → **gold-plated micro machine pistols**; "Mk48" → **belt-fed light machine gun**; "plasma-rigged MP40s" → **plasma-rigged wartime SMGs**; "M1 Garands" → **1940s semi-auto service rifles**. Gate 23's arms houses may give them in-world maker names. The cookie-table gun (19.4 row 77) goes to the story thread | Rachel; GDD thread; story thread (row 77) | Open (proposal) |
+| XO-07 | **Strays** (SB-024) | Rachel; GDD thread | Open (proposal) |
+| XO-08 | By kind: "Gucci/LV" → **designer bags**, or SB-034's Maison Vellacourt; "Honda Odyssey" → **a family minivan**; "G-Wagon(s)" → **armoured luxury SUVs**; "Toyota pickups" → **pickups**; "Crown Vic(s)" → **ex-police sedans**; "Civic" → **a tuned compact**; "Corvettes" → **sports cars**; "BearCats" → **armoured police trucks**; "Pinto" → **a 1970s compact that burns**; "Ray-Bans" → **aviators**. Where the vehicle roster has an in-world name, use it (DOC-04 section 3) | Rachel; GDD thread; story thread | Open (proposal) |
+| XO-09 | Troop 66's cookies: "Thin Mints" → **Mint Medallions**; "Samoa" → **Coconut Canoes**. Names built on them follow: "Thin Mint Mafia" (p17) → **the Medallion Mafia**; "Thin Mint Mincer" (p22) → **the Medallion Mincer**; "The Samoa Shredder" (p16) → **the Canoe Shredder**; the carton drones (p8) carry the new cartons. "Girl Scouts" → **Troop 66** (or "the scouts") in all in-game text; no scouting body's marks (badges, ranks) are used (D-85's reading: "its own hat and sash; no real organisation's name or branding"). Row 118; Era 1 and 2 | Rachel; story thread (Troop 66 is canon) | Open (proposal) |
+| XO-10 | The label rule (A1): "Nuketown Throwback", "Golden-Era FPS" and "COD LAN" stay as design notes only. The in-game map is **Atom-Ville '58**; the arena column is **the Classic Arena** list; the event is **the LAN Night** | Gate 3 (rule, done here); GDD thread for the file | Rule set; file edit open |
+| XO-11 | Built on roster v3's own invented makers, with no real number or code. Roster in-world names (AIR rows) become: AIR-03 "Skyhawker 172" → **Wichita Skyworks Prairie Hopper** (light plane); AIR-07 "G-650 'Non-Extradition'" → **Gulfwind Longhaul 'Non-Extradition'**; AIR-08 "Lear-35" → **Gulfwind Quickstep** (bizjet); AIR-11 "An-12" → **the Steppe Hauler** (Soviet-era freighter); AIR-12 "Mi-8" → **the Workhorse** (Soviet-era transport helicopter); AIR-13 "Hind-24 'Krokodil'" → **the Swamp King** (gunship; the real nickname "Krokodil" goes too); AIR-15 "Robbie R-44" → **Bellwether Kitebug** (light helicopter); AIR-19 "Warthog A-10" → **the Bullhorn** (ground-attack jet). Screened by C2's vehicle class: no aircraft by these names found | Rachel; story thread (roster is canon, D-73, D-74); GDD thread | Open (proposal) |
+| XO-12 | Confirmed changed in Appendix D: tommy-pattern, the Rolex tell, Brannock and Steinhoff, Lob City, The Halo, G-Wagon, Fathom 300, 1000% sizes. Still to change: **Kestrel & Bramwell → Tallis & Bramwell** (SB-003, SB-004; Gates 24 and 25 carry it); declined SB-002's **Krasny Molot → Krasny Kuznets** ("Red Smith") and SB-005's **Mauser-pattern → the Black Bell bolt rifle**, if either is reconsidered (Gates 22, 23). SB-002's other houses are screened in E1 | This program | Changed (Appendix D items); proposals for the rest |
+| XO-13 | By kind: "dual Berettas" → **twin pistols**; "surplus stinger missiles" → **surplus shoulder-fired missiles**; "Homing Hellfires" and "Hellfire salvos" → **guided missiles** and **missile salvos**; "Twin A-10 30mm Rotaries" → **twin 30 mm rotary cannons**; "Soviet BTR-80" → **a Soviet eight-wheeled armoured carrier**; "Kevlar" → **aramid** (or "body armour") | Rachel; GDD thread | Open (proposal) |
+| XO-14 | **jumbo jet**, or the roster's in-world name | Rachel (roster); GDD thread | Open (proposal) |
+| XO-15 | Each creature keeps its kind and gets a new name, look and signature: the Crater Graboids → **Crater Sappers** (armoured, eyeless, hunting by heat and the smell of fuel, not by sound; no tentacle tongues); "Penny-Dreadful" the clown → **Mister Merriment**, a boardwalk funhouse barker in a mildewed ringmaster's coat (no sewer, no balloons, no shape-shifting into fears); the Concrete Trophy-Hunter → **The Taxidermist**, a human-sized hunter in stitched hides who mounts what he kills (no cloaking, no mandibles, no tri-laser); the anaconda "from the 1997 movie" → **Old Wallace**, a giant constrictor with no film reference. Each passes A5. Gates 48 and 49 write the sheets. Rows 57 and 59 area; Era 2 (nothing supernatural in Era 1) | Rachel; GDD thread; art | Open (proposal) |
+| XO-16 | "Brick-Top's Starved Hog Pen" → **the Swill Yard**; the "Goldfinger Car Crusher" → **the Gilt Press**; "The Peninsula Club (The Continental Parody)" → **The Cornerstone Club** (a criminals' hotel with house rules; no gold-coin currency, see B11); "John Wick-reflex" → **cold-read reflex**; the possessed 1958 coupe "Ruby" (roster DOM-22) → **Old Mercy**, a possessed 1949 funeral-home limousine that hums hymns through its horn and pulls toward every cemetery it passes; its buff replaces self-healing: it never runs dry and no one but its owner can open its doors (A5: name, look, signature and buff all new; no 1958, no self-repair, no revenge drives); roster DOM-21 "Flux-88 Gullwing" → **Stormchaser Gullwing**, which sparks in any storm (no 88 mph, no time travel) | Rachel; GDD thread; story thread (roster DOM-21, DOM-22 are canon) | Open (proposal) |
+| XO-17 | "2 Fast 2 Familia" → **Familia Floor It**; "Twisted Metal-style" → **car-combat** (label only); **the Sundae Hearse** keeps its name but loses the clown head: it is topped with a giant cracked fibreglass sundae whose cherry fires cherry bombs (A5: no clown on an ice-cream truck); Frostbite stays; the Toads' "Sewer Party Wagon" → **the Bilge Van**; the Ghost Crushers → **the Haunt Haulers**, with a **1962 hearse-van and salt-fog throwers** in place of the 1959 ambulance and "nuclear laser streams"; neuralyzers → **Blankers**, a lighter-sized puffer of violet gas, plus the **Blanker flashbulb** roof rig (p21) and **Blanker drones** (p16); the league bowler → **Deacon Pruitt**, a lay preacher in a powder-blue league shirt who makes anyone who steps over the line kneel on the lane and confess to the whole house (no Vietnam vet, no aviators, no gun, no "zero", no ashes); "Chopper Gunner" → **Rotor Rain**; "Tactical Micro-Nuke" → **The Sunrise**; "Boneyard 141" → **The Plane Graveyard** | Rachel; GDD thread; Gates 45, 66, 69, 71 | Open (proposal) |
+| XO-18 | The label rule (A1): design notes only | Gate 3 (rule, done here); GDD thread | Rule set; file edit open |
+| XO-19 | Kept by Rachel's ruling. No proposal. In-game text uses no film name | Rachel (recorded only) | Kept by ruling |
+| XO-20 | "G-650 jet" → **the Gulfwind Longhaul** (as XO-11, AIR-07); "Top-Gun 38" (roster SEA-01, a go-fast powerboat, "Contraband") → **Thunder Alley Smuggler 'Contraband'** (still a boat, by the roster's own powerboat maker; the real "38" goes); "JDM-14 Gojira R-34" → **JDM-14 "Thunder Lizard"** (no real model code or nickname); "Overwatch Outfitters" → **Overlook Outfitters** | Rachel; story thread (roster); GDD thread | Open (proposal) |
+| XO-21 | "Anvil Hoodie" → **the Forge Hoodie** (Anvil is a real blank-apparel maker); "Mercer Court", "Mercer 31", "Mercer Club", "Mercer Deck" → **Corbel Court**, **Corbel 31**, **Corbel Club**, **Corbel Deck** (a real sneaker label uses Mercer) | This program (Gates 79, 80) | Changed (proposal stands until those gates) |
+| XO-22 | Passed on to the story thread | Story thread | Passed on |
+| XO-23 | "Chippy" → **Tilly**, a grinning cartoon cash register who pops up mid-bleedout with upsells and rings herself up; the "Blue Screen of Death" and the 4-note chime → **the Tangerine Screen** and a three-note descending kazoo; "Chippy Mute" → **Tilly Mute**. Screened by C2's mascot class | Rachel; GDD thread | Open (proposal) |
+| XO-24 | BlackStone stays until Rachel and the story thread rule. If renamed, the proposal is **Slatehouse Asset Group** (no "Black-" pattern; no firm found by that name). The "BlackRock/Blackwater" description stays a design note only (A1) | Rachel; story thread; GDD thread; map thread | Open (story) |
+| XO-25 | "The Pull-A-Part Cathedral" → **The Salvage Cathedral** (Saint Scrap's), keeping the scrap-cathedral look | Rachel; GDD thread | Open (proposal) |
+| XO-26 | "Winnebagos" → **motorhomes**; "Velcro-suited" → **hook-and-loop-suited**; "Xanax-" → **pill-popping**; "Olympic cyber-commando" → **world-class cyber-commando** | Rachel; GDD thread | Open (proposal) |
+| XO-27 | The label rule (A1). Factions and their content stay as written (D-58) | Gate 3 (rule, done here); GDD thread | Rule set; file edit open |
+| XO-28 | Modes: Hardpoint → **Hill Hold**; "Chip Confirmed" → **Chip Collect** (the chip-yanking gag stays); 1-life Search & Destroy → **Last Fuse**. A best-of-five bracket is a genre convention and stays | Rachel; GDD thread; Gate 71 | Open (proposal) |
+| XO-29 | The tuning laptop's warning → **"BOOST GREED DETECTED"**; the gag stays (the laptop warns, the engine blows). Gate 63 carries it with SB-027 | Rachel; GDD thread; Gate 63 | Open (proposal) |
+| XO-30 | **nitrous** | Rachel; GDD thread | Open (proposal) |
+| XO-31 | The Scrapyard Blob → **The Slurry**, a rust-red ooze of coolant, oil and iron filings that swallows scrap and grows plated; its weakness is a magnet pulse that rips the iron out of it, fired from a Lab Coat magnet cannon (not cold) | Rachel; GDD thread; Gate 48 | Open (proposal) |
+| XO-32 | The concussed Cold War giant robot → **Civil Defence Unit 9**, an orange-and-cream riveted civil-defence robot with a cracked siren dome and a stutter, who thinks it is still 1962 and keeps evacuating people; no friendship-with-a-boy story, no eating metal | Rachel; GDD thread; Gates 68, 75 | Open (proposal) |
+| XO-33 | The Tomorrow-Man keeps the reactor and the crackly PA; new slogans: "REMAIN CALM, CITIZEN. CALM IS MANDATORY.", "THIS NEIGHBOURHOOD HAS BEEN APPROVED.", "PLEASE ENJOY YOUR FREEDOM IN AN ORDERLY FASHION." | Rachel; GDD thread; Gate 68 | Open (proposal) |
+| XO-34 | "Size 12 Hyperstrike" → **a size 12 Friends-Only** (the city's term for a release so small only friends of the maker get it; it matches SB-036's "friends-and-family" tier) | Rachel; GDD thread; Gates 66, 80 | Open (proposal) |
+
+## E. The cleared-name list (XS-11 session 1 and Appendix C)
+
+Screened by the checklist on 7 December 2026 with web searches by name and trade. Names that are common words, invented words or plain descriptions with no hit in their trade are cleared. A hit in another trade is noted and cleared unless the mark is famous.
+
+### E1. Session 1 (Appendix D, SB-001 to SB-048)
+
+| Name | SB | Trade | Result |
+| --- | --- | --- | --- |
+| Kestrel & Bramwell | 003, 004 | Gunsmith, engraver | **Changed → Tallis & Bramwell** (Kestrel is a real ballistics-meter brand, XO-12) |
+| Bates Biomechanics, Bates SecureVault | 010, 016 | Prosthetics; safes | Canon name (Bates); cleared for this program |
+| Volkov Prosthetic Combine | 010 | Prosthetics | Canon faction name; cleared |
+| Hōsei Medical | 010 | Prosthetics | Cleared (a university shares the word; different trade) |
+| Sawbones Salvage, Sector 51 Salvage | 010 | Prosthetics | Cleared |
+| Barrow Vault Co., Hartgrave | 016 | Safes | Cleared (no safe maker found) |
+| Yamakaze Speed Lab, Ironmonger Performance, Velluto Corse, Candela Customs, Mudlark Rally, Hellbox Forced Induction, Quiet Hours EV, Sixteen Valve Saints | 030 | Tuning houses | Cleared (no parts maker found; Candela and Mudlark are names in other trades) |
+| Maison Vellacourt, Ossian Grey, Sartoria Corvaglia, Nagare-Ya, Golden Needle Hall, Casa Solano | 034 | Fashion houses | Cleared |
+| BLOCKSMITH, HAMMERHAND, NULL SIGNAL, VELVET ROPE, COLD SHOULDER | 035 | Street labels | Cleared (NULL SIGNAL is not "No Signal"; the others are common phrases with no clothing mark found) |
+| SALTRAT | 035 | Surf label | **Changed → TIDEWRACK** (too close in sound to a real surf brand in the same trade) |
+| Anvil Hoodie | 035 | Hoodie | **Changed → Forge Hoodie** (XO-21) |
+| Throne Tracksuit, Tide Chart Shirt, Wipeout Shorts, The Pour Jacket, Kneecap Doubles, Faraday Hood, Dead Pocket, Honey Trap Puffer, Diamond Tee, Pit Jacket, Coverall One | 035 | Garments | Cleared (descriptive; "Wipeout" is a common surf word, see F) |
+| Updraft Athletic (Updraft 1 to 14, Rimrattler, Glasshouse), Deadweight (Vulc 9, Grind Pro, Slab), Tallow & Hide (Ranger 10-inch, Engineer, Wader Hi), Nightjar (NJ-1 Assault Low, Ghost Mid, Breach Boot) | 036 | Shoe companies and lines | Cleared (Glasshouse is a fragrance name in another trade) |
+| Hayate (maker; lines Kaze, Ikazuchi, Sora) | 036 | Running-shoe maker | **Changed → Kazekiri** (a major maker sells a "Wave Hayate" running shoe). Its lines Kaze, Ikazuchi and Sora are common words; no shoe line found by those names alone; cleared |
+| THRIFT KING | 035 | Store | Cleared (spot check, no collision) |
+| Gumstick & Sons Card Co. | 041 | Card maker | Cleared |
+| SB-002's houses (declined): Ostvald Werke, Calavera Armas, Tsurugi Kōsaku, Golden Carp Arsenal, Liberty Hollow Firearms Co., Bates Defense Solutions | 002 | Arms houses | Cleared (no arms maker found; Bates is canon) |
+| Mercer (Court, 31, Club, Deck) | 036 | Shoe company | **Changed → Corbel** (XO-21) |
+| Sully Paints | 038 | Custom painter | Cleared |
+| Orbiter Lows, Rookwood Talons, Updraft Inflator Hi | 039 | Shoe models | Cleared (Rookwood is a pottery name in another trade) |
+| Grass-Stained Lawnmasters | 039 | Shoe model | **Changed → Grass-Stained Groundskeepers** (Lawnmaster is a mower brand) |
+| Harbor Concrete Mids, Triple-Black Mercer 31 "Felony", Cement Shoes | 039 | Shoe models | **Changed → Harbor Pour Mids; Triple-Black Corbel 31 "Felony"; Pour Shoes** (XO-02) |
+| Oberlin & Fils | 040 | Watchmaker | **Changed → Aubertin & Fils** (a real US watch company trades as Oberlin) |
+| Kurogane Seiki | 040 | Watchmaker | **Changed → Kurogane Tokei** ("Seiki" beside a Japanese watch house echoes the best-known one) |
+| Tidecaster 300m, Mainspring Brothers, Halcrow, Frostline Jewellers, Harbor Link | 040 | Watches and jewellery | Cleared (Halcrow and Frostline are names in other trades) |
+| Steadfast Grading, Flip Ten | 041 | Card grading, cards | Cleared |
+| Grimlings | 042 | Toys | Cleared |
+| Black Wax Records | 042 | Record label | **Changed → Graveyard Groove Records** (a "Black Wax" mark exists in entertainment; "Tar Pit" is also held by a label) |
+| The Reverend Rimshot, Sister Swish | 018 | Announcers | Cleared |
+| Ring crews and racers: The Late Shift, Sodium, Ninety Proof, The Undertakers, Northbound, The Accountants, Silk, Strays, The Pale Mile, Mr. Overtime, Saint Agnes, Full Moon Freddie, The Commuter, Lady Lightning, Zero | 024 | Rival names | Cleared |
+| Paper Moon | 024 | Rival crew | Cleared (a common phrase; the crew does not echo the film) |
+| Wall names: Lantern Ghost, The Mortician, Coffee Can, Saint of the Span, Clean Sheet | 026 | Legends | Cleared |
+| Payday | 026 | Legend | Cleared (a common word; no echo of the game series) |
+| Pull-offs: The Ashtray, The Vending Row, Harbour Lights, The Lantern Deck, Okinawa Overlook | 023 | Places | Cleared |
+| The Mirage | 023 | Pull-off 6 | **Changed → The Shimmer** (a famous casino brand) |
+| Court names: The Gold Cage, The Pier Court, The Roof, The Platform, The Lot, The Cage Yard, Boardwalk Court, The Pit, Rookwood Court | 021 | Venues | Cleared |
+| The Brood, The Gaff, Old Lantern, Wet Nurse, The Mute, Plague Sensei | 014 | Bosses | Cleared under A5 ("The Brood" is also a comics race and a 1979 film title; the toads share neither's look or story, so it is a common word here). Note for Rachel: "Sensei" means teacher; SB-014 makes him a jailer, and she may want a new title |
+| The Pylon Moth, The Salt Wyrm, The Rougarou, The Goat-Sucker, Big Hairy, The Bates Chimera, The Dredge | 013 | Cryptids | Cleared (folklore names: the rougarou and the goat-sucker are public folklore) |
+| Wren Bao, Mott, Yuki Sato | 048 | Photographers | Cleared |
+| "Flash" Delgado | 048 | Photographer | **Changed → "Flash" Moreno** (clashes with the GDD's Tomy Delgado) |
+| Grandpa Lev | 048 | Photographer | **Changed → Grandpa Rudi** (clashes with the story's Lev, PG-05) |
+| Marlowe Arcade | Critics' fixes | Mall | Cleared |
+
+### E2. Appendix C names
+
+| Name | Section | Trade | Result |
+| --- | --- | --- | --- |
+| Alibi Hotel | C.10 | Hotel | Cleared |
+| Atelier Veloce | C.10 | Store | Cleared |
+| Chrome & Co. | C.10 | Chrome store | Cleared (a bag and shoe maker uses "Chrome" in another trade) |
+| Cut & Sew, Neon Two-Stroke, Gold Rim Kings, Mud Pope Outfitters, Servo Saints, Shisa Martial Supply, Slag Bros Armoury, Strike Lab, The Poacher's Butcher Shop, Wingman Aviation | C.10 | Stores | Cleared |
+| Hang Time | C.10 | Store | Cleared (a common phrase; the arcade game's sequel used "Hangtime" as one word, in another trade: a skate store) |
+| Fathom & Co. | C.10 | Store | **Changed → Sounding & Co.** ("Fathoms" is a famous dive-watch line) |
+| Redline Supply | C.10 | Car-parts store | **Changed → Tachline Supply** (Redline is a real parts and oil brand in the same trade) |
+| Overwatch Outfitters | C.10 | Store | **Changed → Overlook Outfitters** (XO-20) |
+| The Pull-A-Part Cathedral | C.10 | Junkyard | **Changed → The Salvage Cathedral** (XO-25) |
+| Bolt Club / Fist Club | C.5, C.16 | Robot club | Open: Rachel (XQ-10, section G) |
+| The Fur Coat Economy, Turf Crash, Deeds | C.16 | Placeholders | Working names; store names and sites are the map program's (XQ-25). Screen when final |
+| Movie Kraken | C.14 | Boss label | Label rule (A1): design note only; the boss sheet (Gate 48) names it |
+| Wanderers | C.11 | Rivals | **Changed → Strays** (XO-07) |
+
+## F. Gate 1's borderline names
+
+Every "Changed" here and in section E that renames a GDD or Appendix C name is a proposal owned by Rachel, with the GDD thread for the file; names from session 1 are owned by this program at the gate that carries them.
+
+| Name | Result |
+| --- | --- |
+| Barnacle Davey | Cleared (sea folklore, not a franchise character) |
+| The raptor and the genetics hatch | **Changed in look**: raptors are a genre convention; no amber, no mosquito, no "park" branding, no hatchery logo; the hatch is a Lab Coat Cabal incubator. Gate 48 writes it |
+| "1938 silver arrows" | **Changed → 1938 silver streamliners** (a car maker's racing nickname) |
+| "Sleeping With Fishes" | Cleared (a common idiom) |
+| "Release the Bear" | **Changed → "Let the Bear Out"** (echoes a film line) |
+| "Citizen Strike" | Open for Rachel: echoes a famous shooter title by one word. Proposal **Citizen Fire** |
+| "Hang Time" | Cleared (common phrase; see E2) |
+| "Unsinkable 17" | Roster SEA-05, canon (A3); the real boat maker is marketed as "unsinkable". Open: story thread, as a note only |
+| Lawn-Chair "Larry" | **Changed → Lawn-Chair "Lonnie"** (a real man's nickname) |
+| "Ghost Mid" | Cleared |
+| "Redline Supply" | **Changed → Tachline Supply** (E2) |
+| "Polaroids", "Tasers", "jet skis" | **Changed → instant photos, stun guns, wave bikes** (A2). Owner: Rachel; GDD thread |
+| The Night Stalker (p8, p14, p18, p22, p59) | **Open: Rachel, through the story thread (and the map thread for MI-008).** He is Corbin Rook's racing persona, the same man as the Dark Stalker (D-65; GDD p13, p18), so any new name would cover only the race persona and his cars. The flag: the name is also a real killer's press nickname. This program keeps "the Night Stalker" until she rules, and proposes no name; any proposal must pass C1.5 |
+| "Zorg & Kevin" (p21) | **Changed → "Vreeb & Kevin"** (Zorg is a film villain; Zarn, the first proposal, is a TV alien). Owner: Rachel; GDD thread |
+| "PTA Punisher" (p20) | **Changed → "PTA Enforcer"** (a comic character's name) |
+| "Foreclosure Prime" (p21) | Cleared (wordplay on a common word) |
+| The Castellano Commission (p7) | Open: story thread. It borrows a real mob family's surname and a real body's name; canon owns it |
+| DARPA (p4, p10, p13, p18) | Label rule: design notes only; in-game text says **a black-budget defence lab** |
+| "The Nosferatu" (p10) | Cleared (the 1922 film is public domain and the word is folklore) |
+| "Fathom & Co" (C.10) | **Changed → Sounding & Co.** (E2) |
+| "Tokyo Xtreme Racer" in C.11 | Reference only; never in in-game text (B12) |
+| "The Rigged Palazzo" (p5, p9) | Cleared (a common Italian word) |
+| "Chinatown Wangan rotaries" (p18) | Cleared ("wangan" is a common Japanese word for the bayshore road) |
+| "Total Annihilation cash jackpot" (p6) | **Changed → the Clean Sweep jackpot** (a game title) |
+| "Ricochet Bombs, Remote C4" (p20) | Cleared (generic) |
+| Kurogane Seiki, Paper Moon, Payday, The Mirage, Wipeout (session 1) | See E1: Kurogane Tokei; cleared; cleared; The Shimmer; cleared |
+| "Grandpa Lev", "'Flash' Delgado" | See E1: Grandpa Rudi; "Flash" Moreno |
+| The Dark Stalker, the Crow-arangs | The Dark Stalker is kept by D-65. The Crow-arangs are kept on Gate 1's reading of D-65 and D-66, which cover a parody; the gadget's name itself is put to Rachel (section G) |
+
+## G. Carried for Rachel
+
+1. **The robot club's name (XQ-10).** D-80 settles that it is robots only. The story uses "the Fist Club"; the GDD uses the working name "Bolt Club"; map MC-05 is open on the name. "Bolt Club" screens clean. "Fist Club" is one sound from a film title and stands only because Rachel kept that callback (XO-19, A4). This program calls it "the robot club" until Rachel rules, and Gate 67 designs it under either name. Owner: Rachel, through the story thread.
+2. **New question XQ-33: catch-up in Concrete Jam.** The arcade basketball game Rachel named is known for hidden catch-up logic. P13 bars rubber-banding, and her direction ranks above P13 (Gate 2's ranking). Working assumption: echo turbo, shoves and the hot streak, with no hidden catch-up. Owner: Rachel. Asked in the thread on 7 December.
+3. **The Crow-arangs' name.** Kept so far on Gate 1's reading of D-65 and D-66; Rachel's words cover a parody, not this gadget name.
+4. **Every XO proposal in section D** is hers to rule on, with the GDD thread for the file and the story thread where canon uses the name.
+
+## H. Record (author's self-check, 7 December 2026)
+
+**Acceptance.**
+- **(1) Every XO row has a fix and a decision owner.** Section D gives a fix and owner for XO-01 to XO-34. Rows Rachel has not ruled on are marked "Open (proposal)"; XO-19 is "Kept by ruling"; XO-22 is "Passed on".
+- **(2) Every brand and maker name in XS-11 is checked against its trade.** Section E1 lists every arms house, chrome house, safe maker, tuning house, fashion house, street label, shoe company, watchmaker, card, toy and record maker in session 1, each marked cleared or changed. Section E2 adds Appendix C's stores.
+- **(3) The rules list every reference Rachel named.** Section B lists all of R-5's references (B1 to B11, with B12 for the title in C.11), with what may and may not be echoed.
+- **(4) The Toads, real-name sneakers, catchphrases and weapons.** XO-03 (the Toads, C.16), XO-02 (sneakers), XO-01, XO-29 and XO-33 (catchphrases), XO-06 and XO-13 (weapons).
+- **(5) The robot club's name** is carried in section G1.
+- **(6) Every borderline name in Gate 1 section C** is marked in section F.
+
+**C0.** (b) Canon: canon names are never renamed from here (A3); the Night Stalker, the Castellano Commission, BlackStone, the roster's names and Troop 66 go to their owners. (c) Era: XO-03, XO-09, XO-15 and XO-01 give their rows; the rest are filled when each owning gate writes its sheet (ledger). (e) Originality: this gate is the rule. (f) Limits: one real person's name is removed (Lawn-Chair Larry). (g) Ideas: SB-014, SB-018 and SB-039, which land here, are carried in XO-03, XO-01 and XO-02. (h) Proposals: every fix is a proposal for its owner. (i) Gate 1 stands; this gate writes the fixes Gate 1 section C deferred.
+
+**Limits of the screen.** Web searches are a design screen, not a legal search (see the opening). A miss is possible; later critics re-run section C on any name they doubt.
+
+**Waiting on others:** Rachel's rulings on section D; XQ-10; XQ-33.
+
+### How attempt 1's required findings were fixed (version 2)
+
+| Finding | Fix |
+| --- | --- |
+| R-1: the Night Stalker renamed as decided | F marks it open for Rachel through the story thread (map thread for MI-008), keeps the name, records that he is the Dark Stalker's race persona, lists every page, and proposes no name; the R-8 claim is dropped from H |
+| R-2: aircraft and boat names keep real codes; SEA-01 turned into an aircraft | XO-11 and XO-20 rebuilt on roster v3's invented makers with no real numbers or codes (AIR-03, 07, 08, 11, 12, 13, 15, 19); "Krokodil" dropped; SEA-01 stays a boat (Thunder Alley Smuggler "Contraband"); the story thread added as owner; A2's example changed |
+| R-3: Hayate, Sunny, Mint Merit Badges, Tar Pit Records, Blackmoor, Zarn | Kazekiri (maker), Tilly, Mint Medallions and Coconut Canoes, Graveyard Groove Records, Slatehouse Asset Group, Vreeb; each screened |
+| R-4: Delilah, the bowler, the Ghost Crushers, the Sundae Hearse | Old Mercy (new name, look, signature and buff), Deacon Pruitt (new look and punishment), the Haunt Haulers, the sundae-topped Sundae Hearse; each written to A5 |
+| R-5: three pass marks; missing trade classes | A5 is one likeness test, used by A2 and C1.3; C2 adds vehicles, food and drink, mascots and characters, media, leagues and organisations, and firms |
+
+Small findings fixed early: M-1 (missing names screened), M-2 (gate numbers), M-3 (XO-21 gates), M-4 (SB-018's lines), M-5 (cookie-name knock-ons), M-7 (XQ-25 placeholders), M-8 (owners), M-10 (Fist Club), M-11 (Cement Shoes), M-12 (Slab, Mule and Ghost echoes), M-13 (Blankers), M-14 (Crow-arangs to Rachel), M-15 (Movie Kraken), M-16 (wave bikes), M-17 (DOC-04 section 3), part of M-6 and M-18, and O-3 and O-6. The rest are in the findings ledger for Gate 98.
+

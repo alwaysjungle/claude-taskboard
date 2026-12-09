@@ -1,0 +1,24 @@
+# Gate 4, attempt 1: critic's findings (condensed)
+
+Fresh critic (Opus 5.5, effort max), brief_a1.md, 7 December 2026. Reviewed version 1 (text and workbook). Read only.
+
+## Verdict: REVISE (6 Required, 15 Minor)
+
+Arithmetic recomputed exactly (12 style rates, 66 hours figures); workbook matches text cell for cell. Criteria: (1) met with small omissions; (2) not met (R-1, R-4); (3) met (XC-01 carried; fits DOC-04 19.3 point 3); (4) met. C0: (b) not met (R-3); (d) not met (R-1, R-5, M-7); (g) not met (R-6); (h) partly; (l) partly; (c), (e), (f), (i) met.
+
+## Required
+
+- **R-1** D's hours ignore the model's own laundering rule (ten of eleven purchases are clean only; Hustler income 84 to 100% dirty, Mogul 56 to 88%) and I2's repeat cut; G charges upkeep for holdings D never buys. With B's cuts and capacities: Hustler Medium plot about 22 h not 5; Mogul about 56 h not 14; Mogul's sub outside the "first 40 hours". Fix: laundering-adjusted hours; holdings bought along the way or not charged; I2 applied or stated; claims matched.
+- **R-2** Clean and dirty split dead-ends at S1 (all-dirty Hustler; no front below a Medium base; Medium plot and Bates bandwidth clean only; start cash type unstated; C.12's D-rank Alibi laundry missing). Capacity per front or per base unclear (C.3: Large 2 fronts, Skyscraper 8 plus 4 fronts plus one per module floor). Payout channels (fences, Frostline, The Gavel, resale floor, pink-slip car sales, bounties) have no cash type; a clean-paying Gavel would launder outside I8. A03's clean pay misreads SB-015 ("clean" = no heat).
+- **R-3** The Bolt Club pays no cash (C.5 "zero-cash rule"; GDD p10; adopted MI-114 "paid in the loser's head"), but A08 pays it, B lists Bolt Club purses, E3 sells Bates challenges there. Move robot-fight income to the Smelter Pit (the paying version, "triple payouts"); keep the Bolt Club zero-cash; or raise a conflict.
+- **R-4** The 1.5x sponsor's bonus is new money: stackable on every rival (7 x $5M in, $52.5M back), hourly against NPC champions; breaks even above two wins in three. XD-05 describes a paid troll. Fix: no cash return above the fee (or a transfer from the loser's stake); per-event and real-time per-rival caps.
+- **R-5** Resale priced two ways: A's fence-ladder-only rule and I3's 70% cap against F103/F104 resale, F106's floor, A16, F101, F111 and adopted SB-037. Sealed buys (packs, blind boxes, Estate Box) have no expected-value cap; provenance on store-new pieces unclear; no vehicle or part resale rate. Fix: one resale rule per family consistent with I6; the floor's limits (finite counts, same-face raffle ban, 9% cut, supply-set prices); an EV cap.
+- **R-6** Seven of eight map ideas landing in Gate 4 not carried: MI-105 (Flight Line; certification survives a crash), MI-111 (Clean Money Road; laundering as a convoy; no cashier's draft), MI-112 (Cage Desks; betting on yourself; robbed cage tougher not richer), MI-113 (Hull Underwriters; % of value per week; insure-wreck-claim loop), MI-116 (The Gavel; player auctions; 20% buyer's premium; NPC whales; deeds taken by force), MI-121 (finds are rights; pending Rachel), MI-174 (Lost Lode mine income, claim sale). Only MI-131 carried. Add a C0 (g) line.
+
+## Minor
+
+M-1 F019 leftover codes. M-2 roster top is SEA-11 MY Sovereign $600M, not the G-650; C.6 says "and up"; say whether SEA-11 is for sale. M-3 missing: C.1's Bates 15% of Brain-Linked earnings; section 8's 15% murder-pot skim, $12M table pot, six-figure mech dredge; Root Key 0% wages. M-4 costs named without figures (war-rig, insurance, refits, foreclosure, tribute, protection, Lo Pike's tip, hitmen, Open Wire and invaded payouts, Most Wanted multiplier, Alibi invoices and minibar, C.1's coats, pimpmobile, throne room, severance; SB-023 tolls and vending; SB-026 murals; SB-029 kits, paint, labour). M-5 declined ideas SB-002, SB-012, SB-047 labelled Adopted; SB-047's club used as a front. M-6 cash column vs SB-010 (licensed clinics clean only) and XQ-18 (Atelier Veloce). M-7 G does not add up from F045 and F046; S2 repairs below S1. M-8 Unlisted Isle $1.2B replaces MI-131's island tier and $90M placeholder unrecorded; "peak of wealth" on the wrong rung; which cash for back taxes. M-9 XQ-20, XQ-26 (misread), XQ-27 to XQ-29 and MI-121 not marked. M-10 P4 not shown per activity. M-11 workbook has no formulas, thresholds, bonus; Upkeep money as text. M-12 K omits C0 (g), (k); "no new names" wrong; "Kingpin" clashes with a GDD title. M-13 Bates kiosk bills a chore vs G's automatic draw. M-14 corpse-cleanup fee buys nothing. M-15 E3 needs XQ-11's line for Troop 66 as NPC champions.
+
+## Optional
+
+Workbook as a working model; P4 per activity in D; lower Citizen Strike's S1 rate (the Granny tier loses); count spent half at fence value or state the simplification; how C.12 streak bonuses and C.2 payouts enter the rates; island rungs' contents.

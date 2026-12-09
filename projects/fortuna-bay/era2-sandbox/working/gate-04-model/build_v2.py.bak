@@ -1,0 +1,404 @@
+import sys; sys.path.insert(0,'/mnt/project-files/era2-sandbox/working/gate-04-model')
+from data import *
+from prices import P
+import openpyxl
+from openpyxl.styles import Font
+from openpyxl.utils import get_column_letter
+
+def m(x):
+    if x is None or x=="": return "—"
+    if isinstance(x,str): return x
+    if 0<abs(x)<1: return f"{x*100:.0f}%"
+    if abs(x)>=B: return f"${x/B:g}B"
+    if abs(x)>=M: return f"${x/M:g}M"
+    if abs(x)>=K: return f"${x/K:g}k"
+    return f"${x:,.0f}"
+def band(lo,hi):
+    if lo in ("",None) and hi in ("",None): return "—"
+    if lo==hi: return m(lo)
+    return f"{m(lo)} to {m(hi)}"
+def h(x): return "not within 3,000 h" if x is None else f"{x:.0f}"
+
+CASH={"C":"Clean only","D":"Any cash","E":"Any cash","-":"Not cash","CE":"Clean for certified vehicles, else any cash"}
+PAYS={"C":"Pays clean","D":"Pays dirty"}
+SC=[s[0] for s in STAGES]
+HD={x[0]:x for x in HOLDINGS}
+SIM={s:simulate(s)[1] for s in STYLES}
+HRS={(s,n):(simulate(s,p,c)[0],simulate(s,p,c,0.5)[0]) for s in STYLES for n,p,c in BIG}
+L=[]; w=L.append
+
+w("# Gate 4: The Era 2 economy model (version 2)")
+w("")
+w("This is the deliverable of roadmap Gate 4 (`../01_roadmap.md` version 7). It needs Gates 1 and 2, which have both passed. It builds on Appendix C.6 (\"Gearing Up Costs Money\"), C.13 and C.14 (anti-farming), session 1 (Appendix D, SB-001 to SB-048), Rachel's XD-04 and XD-05, Gate 1's XC-01, XQ-01, XQ-18, XQ-20 to XQ-22 and XQ-26 to XQ-29, the eight map ideas that land here (section L), and Gate 2's pillars P4 (money has a purpose), P6 (permanent stakes), P9 (no chores) and P13 (no forgiveness).")
+w("")
+w("**Version 2 (7 December 2026)** fixes attempt 1's six required findings: the hours now come from a simulation that launders dirty cash through the fronts the player actually buys, and pays upkeep only on holdings owned (R-1); the start cash, the first laundering route and every payout's cash type are set (R-2); the Bolt Club stays zero-cash and robot-fight income comes from the Smelter Pit (R-3); the sponsor challenge never pays cash (R-4); one resale rule per family of goods (R-5); and the eight map ideas that land here are carried (R-6, section L).")
+w("")
+w("**Every number in this model is a tuning placeholder (program R-10).** The numbers still add up: one item has one price, and the workbook `gate-04_economy_model.xlsx` holds the same numbers as this text. Both are written from one data file (`../working/gate-04-model/`), whose simulation produces section D. Gate 92 re-checks every later gate's prices against this model.")
+w("")
+w("It holds:")
+for x in ["**A.** What money is: physical cash, and what is not cash (XC-01).","**B.** Clean and dirty money, laundering, and the cash type of every payout.","**C.** Stages, income by activity, and three play styles.","**D.** The simulation, and hours of play to each big purchase.","**E.** The three ladders no source prices: plots up to the island, body sculpting, the sponsor challenge.","**F.** The price register.","**G.** Upkeep.","**H.** Sinks, and the purpose test.","**I.** Resale and anti-farming rules.","**J.** Open questions, and costs handed to later gates.","**K.** Record (author's self-check).","**L.** The map ideas that land here."]:
+    w("- "+x)
+w("")
+w("**Units.** Earn rates and upkeep are per hour of play. Where a source prices something per in-game day, week or year, this model reads one in-game day as one hour of play, a week as 7 hours and a year as 365 hours (a placeholder until the world clock is set; J2). A front's laundering capacity per in-game day is therefore its capacity per hour of play.")
+w("")
+# A
+w("## A. What money is (XC-01)")
+w("")
+w("**Working assumption (XQ-01, pending the story thread):** in Era 2 the player's own money is physical cash. DOC-04 19.3 rules that \"No Funny Money\" is not a rule of the world and leaves \"whether the player's own money must be carried and stored\" to the economy (19.3 point 3: \"No line promises it either way\"). C.6 makes it Rachel's call for Era 2 (\"every big purchase is also a haul\"). This model takes C.6's reading for the player's own money only: the world keeps its banks, cards and wires, but the player's empire runs on cash, because it is dirty, watched and fought over. XC-01 stays pending in the conflict register until the story thread confirms (J1).")
+w("")
+w("| Form | Physical? | How it moves | Notes |")
+w("| --- | --- | --- | --- |")
+w("| Cash, dirty and clean | Yes | Carried, driven, flown or shipped; stored in safes | $1M in hundreds weighs about 10 kg (C.6). Raiders take at most 25% of a safe per raid (C.3) |")
+w("| Goods that hold value (watches, chains, art, cards, sneakers, trophies, pedigreed guns) | Yes | Carried, displayed, stolen | Turn back into cash only by the routes in I1 |")
+w("| Vehicles and pink slips | Yes | The title paper travels with the car | A pink slip is the stake in C.11 and SB-022 |")
+w("| Deeds and mining claims | Yes | Hauled to the seller with the cash (C.3); filed at the county recorder (MI-174) | |")
+w("| Bates bills (bandwidth, Premium Tier, SmartShot subscriptions) and wages | Paid in cash, automatically | Drawn from the base safe with the rest of the upkeep (G); no trip, no kiosk (P9) | An unpaid bill throttles the service; unpaid henchmen walk out |")
+w("| Store reputation, Presence discounts | No | A price effect, not money | Capped (I6) |")
+w("| Bank accounts, cards, wires | Not for the player | The world has them (19.3); the player's empire does not use them | If the story thread rules otherwise, A and B change, and the hauls go (J1) |")
+w("")
+w("**Carrying cash.** Pockets $20k; a backpack $500k (5 kg); a duffel $1M; a car boot $20M; a van $60M; an armoured truck $150M; a cargo plane or a ship beyond that. The private island at "+m(PLOTS[6][3])+" is about "+f"{PLOTS[6][3]/M*10/1000:g}"+" tonnes of cash: a convoy or a ship, and the biggest haul in the game (MI-111).")
+w("")
+# B
+w("## B. Clean and dirty money")
+w("")
+w("**Start cash (J3).** The survivor walks into Era 2 with "+m(START_DIRTY)+" in dirty cash and no clean cash: everything the story's crew carried out is crime money.")
+w("")
+w("**Who wants clean cash:** dealers of certified vehicles, flight schools and marinas (C.6, MI-105); deed sellers for Medium plots and up (a Small plot, a house, a trailer or a corner unit, takes any cash); the fashion houses (SB-034), the high-end stores and tuners (XQ-18, working assumption yes) and the licensed chrome clinics (SB-010); The Gavel and the art trade; Bates for body sculpting and sponsor challenges, which are public and on the record; and every sanctioned buy-in. Everyone else takes any cash: street labels and the resale floor, arms counters, back-alley chrome, robot-bot sellers, street buy-ins and pink-slip nights, fences, the Eclipse's narco-sub, and Bates's automatic bills. F marks each price.")
+w("")
+w("**Laundering.** Dirty cash becomes clean cash only through a laundering route, each with a capacity per in-game day and a cut. Capacity is **per front**, and C.3 sets how many fronts each base has.")
+w("")
+w("| Route | Fronts | Capacity per front per in-game day | Cut |")
+w("| --- | --- | --- | --- |")
+w(f"| The Alibi laundry (C.12, D rank: \"launders small amounts\"), open from the first hour | 1 | {m(ALIBI_LAUNDRY[0])} | {ALIBI_LAUNDRY[1]*100:.0f}% |")
+for hid in ["H2","H3","H4","H5"]:
+    x=HD[hid]; fr=x[8]
+    w(f"| {x[1]} | {len(fr)} | {m(fr[0][0])} | {fr[0][1]*100:.0f}% |")
+w("| Your street label (SB-044), once it trades | 1 | $500k | 12% |")
+w("")
+w("A Small base has no front (C.3), so in Stage 1 the Alibi laundry is the only route; it washes enough for a Medium base within about 16 hours of play (D). **The Clean Money Road (MI-111):** washed cash does not appear in a safe by itself. Each day's washed batch is counted at the counting bank in New Downtown and carried as clean cash by convoy from the fronts to the bank and on to the dealer; there is no cashier's draft (its critics' Fix). The convoy can be robbed at its choke points, and a robbed batch is lost to the player and becomes the robber's dirty cash.")
+w("")
+w("**What every payout pays.**")
+w("")
+w("| Channel | Pays |")
+w("| --- | --- |")
+for a,b_ in [("Crime takes: robberies, heists, hijacks, contracts, cons (SB-015's \"clean\" means a con that ends without heat, not clean money)","Dirty"),
+             ("Street racing purses and pink-slip nights; the cage at a street venue (MI-112)","Dirty"),
+             ("Sanctioned purses: the Apex tiers, the death matches, Citizen Strike, Concrete Jam gate money, the Smelter Pit","Clean"),
+             ("The Bolt Club","No cash: the prize is the loser's bot head (C.5, MI-114)"),
+             ("Boss bounties and live capture (C.14)","Clean"),
+             ("Fences, the pawnshop and Frostline (SB-040)","Dirty"),
+             ("The Gavel (MI-116)","Clean, for lots with provenance; it takes no stolen goods (I1)"),
+             ("The resale floor (SB-037)","Dirty"),
+             ("Chop shops for stolen cars and parts","Dirty"),
+             ("Dealers buying a car won by pink slip (the title is clean)","Clean"),
+             ("Rackets, the pimp empire, fakes","Dirty"),
+             ("The street label and Fashion Week sales; the Lost Lode's ore at the assay office (MI-174)","Clean"),
+             ("Hull-cover claims (MI-113)","Clean")]: w(f"| {a} | {b_} |")
+w("")
+# C
+w("## C. Stages, income and play styles")
+w("")
+w("**Stages** are set by net worth: cash, plus holdings at their purchase price.")
+w("")
+w("| Stage | Name | Net worth | Holding its rates need |")
+w("| --- | --- | --- | --- |")
+for c,n,d,_,_ in STAGES: w(f"| {c} | {n} | {d} | {STAGE_HOLD[c]} and those before it (G) |")
+w("")
+w("A stage's rates assume its holding: crews come from bases, rackets need operation slots, and the bigger jobs need the garages and henchmen a bigger base holds. A player whose net worth passes a threshold without owning that stage's holding earns at the highest stage whose holding they own.")
+w("")
+w("**Income by activity**, net per hour of play after that activity's own running costs (buy-ins, ammo, repairs, crew cuts). \"—\" means not open at that stage. The rates assume the player moves between districts, as C.13 intends; staying put cuts a crime rate by I2's 20% per repeat, which the model does not charge because its players move on.")
+w("")
+w("| ID | Activity | Source | Cash | "+" | ".join(SC)+" |")
+w("| --- | --- | --- | --- | --- | --- | --- | --- |")
+for a in ACTS: w(f"| {a[0]} | {a[1]} | {a[2]} | {PAYS[a[3]]} | "+" | ".join(m(x) for x in a[4])+" |")
+w("")
+w("**The Bolt Club pays no cash** (C.5's zero-cash rule; GDD p10; MI-114). Its prize is the loser's bot head for the reliquary; robot-fight income is the Smelter Pit's (A08), the big-stage league C.5 keeps. A10's Stage 1 rate is low on purpose: the $100K Granny tier loses to whale rigs (C.8), so a fresh player earns there only with stolen kit or the oddball weapons. A17 is an optional holding (MI-174) and is in no style's mix.")
+w("")
+w("**Play styles.** Each style is a mix of activities by stage. The table gives the gross rate and how much of it is dirty.")
+w("")
+for sname,(desc,mix) in STYLES.items():
+    w(f"**{sname}** ({desc}).")
+    w("")
+    w("| Stage | Mix | Gross per hour | Of which dirty |")
+    w("| --- | --- | --- | --- |")
+    for st in SC:
+        d,c=style_split(sname,st); mx=", ".join(f"{a} {f*100:.0f}%" for a,f in mix[st].items())
+        w(f"| {st} | {mx} | {m(d+c)} | {m(d)} ({d/(d+c)*100:.0f}%) |")
+    w("")
+# D
+w("## D. The simulation, and hours of play to each big purchase")
+w("")
+w(f"Section D comes from a step-by-step simulation in steps of {DT} hours of play (`../working/gate-04-model/data.py`, function `simulate`). Each step:")
+w("1. The style earns its rate for the stage its net worth and holdings allow (C), split into dirty and clean cash.")
+w("2. Upkeep for the holdings owned is drawn, dirty cash first (G).")
+w("3. Every laundering route owned washes dirty cash up to its capacity, less its cut (B).")
+w("4. The player buys the next holding (H1 to H5, G) as soon as the right cash covers it; H1 is bought at once with the start cash.")
+w("5. A big purchase is reached when the right cash on hand covers its price (clean cash for clean-only goods).")
+w("")
+w("\"Save half\" spends half of every hour's income (on gear, fun and show) before anything else; upkeep and holdings are paid in full. Spent money is not counted toward net worth, a simplification that makes \"save half\" slower than a player who keeps goods at fence value.")
+w("")
+w("**When each holding is bought** (hours from the start of Era 2, saving everything):")
+w("")
+w("| Holding | Price | "+" | ".join(STYLES)+" |")
+w("| --- | --- | --- | --- | --- |")
+for hid in MILESTONES:
+    w(f"| {hid}: {HD[hid][1]} | {m(HD[hid][2])} | "+" | ".join(h(SIM[s].get(hid)) for s in STYLES)+" |")
+w("")
+w("**Hours to each big purchase**, saving everything and, in brackets, saving half. The player keeps buying holdings along the way.")
+w("")
+w("| Purchase | Price | Cash | "+" | ".join(STYLES)+" |")
+w("| --- | --- | --- | --- | --- | --- |")
+for n,p,c in BIG:
+    w(f"| {n} | {m(p)} | {'Clean only' if c=='clean' else 'Any cash'} | "+" | ".join(f"{h(HRS[(s,n)][0])} ({h(HRS[(s,n)][1])})" for s in STYLES)+" |")
+w("")
+w("**What the numbers show.** The Hustler gets its first toy fastest and is held back by laundering: its clean purchases wait on the fronts. The Competitor earns clean money and reaches the island first. The Mogul is slowest throughout: most of its income is dirty and waits on the fronts, which is why the Mogul builds them first. Every style has a first big buy inside about 60 hours of saved play (the Hustler's bot at 13, the Competitor's at 29, the Mogul's at 52); the per-activity table below shows that every activity also has a big thing of its own to save for (P4).")
+w("")
+PA=[("A01, A02","Robbery and heists","A heist crew's armoured truck or a tier 4 gear slot","$1.5M"),("A03","Cons","The Big Store set-up (SB-015)","$500k"),
+    ("A04","Alibi contracts","S-rank standing, and the reinstatement fee if blacklisted (C.12)","$2M to $10M"),("A05","Street racing","A pink-slip-night stake car and the full tune (C.9)","$100k to $500k"),
+    ("A06","The Apex tiers","The Apex buy-in and an Apex car","$1M plus the car"),("A07","Concrete Jam","A glass court (SB-021)","$2M"),
+    ("A08","The Smelter Pit","A champion bot","$3M"),("A09","Cradle Carnage","The Death Race buy-in and the war-rig build (J8)","$1M plus the rig"),
+    ("A10","Citizen Strike","A whale rig","$1M to $15M"),("A11","Boss hunts","A full Megalodon mount","$5M"),
+    ("A12","The pimp empire","The throne room and a skyscraper's club floors (J8)","$1.5M a floor and up"),("A13","Base rackets","A tower","$25M to $60M"),
+    ("A14","Street label","Your own Fashion Week show (SB-044)","$2M"),("A15","Fakes","A Ghost-grade run (SB-046)","$500k"),
+    ("A16","Resale floor","A one-of-one sample (SB-036)","$100k to $2M"),("A17","The Lost Lode","The claim and its diggers","$25k plus wages")]
+w("| Activity | | Its own big buy | Price |")
+w("| --- | --- | --- | --- |")
+for a in PA: w("| "+" | ".join(a)+" |")
+w("")
+# E
+w("## E. The three ladders")
+w("")
+w("### E1. The plot ladder (C.3, XD-05)")
+w("")
+w("| Rung | Plot | Source | Price | Cash |")
+w("| --- | --- | --- | --- | --- |")
+for r in PLOTS: w(f"| {r[0]} | {r[1]} | {r[2]} | {band(r[3],r[4])} | {r[5]} |")
+w("")
+w("The island rungs sit above every tower, fully built, as the map roadmap's Gate 76 requires (acceptance 5: \"priced above every tower\"). The private island and the Unlisted Isle share the top band: both are the peak of wealth. MI-131 priced the Unlisted Isle \"at the island tier\" with a $90M placeholder; the tier is now set here, so its price follows the tier, paid as back taxes at City Hall in clean cash. How many islands there are is XQ-21 (working assumption: a small fixed number, sold once each in each player's game). Stein Island and the Supermax island are never for sale (R-8). Island upkeep and contents are in G and E1.")
+w("")
+w("### E2. The body-sculpting ladder (XD-04: \"it wont be cheap million easy to do it\")")
+w("")
+w("| Rung | What changes | Price |")
+w("| --- | --- | --- |")
+for r in SCULPT:
+    pr="The price of the rung it reverses" if r[2] is None else band(r[2],r[3])
+    w(f"| {r[0]} | {r[1]} | {pr} |")
+w("")
+w("Clean cash only, paid to Bates Pharmaceuticals. Sculpting changes looks only and no stat (XQ-20's working assumption); it opens only after the postgame ends, so story-owned content never meets a sculpted survivor (XQ-26's working assumption). Procedure, recovery and limits are Gate 33's, including R-8: no sculpt ever produces a childlike body. The ladder starts at "+m(SCULPT[0][2])+", as program section 7 records.")
+w("")
+w("### E3. The sponsor challenge (XD-05; XQ-22, XQ-27 to XQ-29)")
+w("")
+w("Pay the event's sponsor, Bates Pharmaceuticals, to challenge a competitor mid-event. Clean cash only. The fee is a sink: Bates keeps it, win or lose.")
+w("")
+w("| Rung | Event tier | Against a player | Against an NPC champion (XQ-22) |")
+w("| --- | --- | --- | --- |")
+for r in SPONSOR: w(f"| {r[0]} | {r[1]} | {m(r[2])} | {m(r[3])} |")
+w("")
+w("**What a win pays: never cash.** The winner gets the broadcast moment (the announcer's call, the replay, the flashes; P8), a week of Presence in that district (SB-033) and a challenge trophy for the base. The loser loses what the event itself stakes, and nothing more goes to the winner. **Limits:** one sponsor challenge per player per event; the same rival, player or NPC champion, can be challenged once per real-time day. The challenge runs in the challenged player's world, the challenged player is the host the challenger trolls, and the host's revenge is a one-off invasion (XQ-27 to XQ-29's working assumptions; Gate 9 sets it). Troop 66's champions, the Citizen Strike clan and the \"Samoa Shredder\", follow XQ-11: no scout is ever hurt (D-59).")
+w("")
+# F
+w("## F. The price register")
+w("")
+w("Every price in Appendix C v2.12 and session 1 (Appendix D v1), the GDD prices those sections cite, and the prices of the map ideas that land here. \"Adopted\" keeps the source's price. \"Set here\" gives a number where the source names a cost but no figure. \"Mapped\" turns a symbol into C.6's bands. Prices from declined session 1 ideas (SB-002, SB-012, SB-047) are kept as placeholders for the gates that reconsider them. No price in the sources is superseded; one placeholder is replaced: MI-131's $90M for the Unlisted Isle (E1).")
+w("")
+w("| # | Source | Item | Price | Unit | Cash | Status |")
+w("| --- | --- | --- | --- | --- | --- | --- |")
+for i,(src,item,lo,hi,unit,cash,st) in enumerate(P,1):
+    w(f"| F{i:03d} | {src} | {item} | {band(lo,hi)} | {unit} | {CASH.get(cash,cash)} | {st} |")
+w("")
+w("**Consistency checks.** (1) SB-001's weapons, SB-009's chrome and SB-033's armour-weave linings all price inside C.6's tiers ($25k to $5M a slot), and SB-002's $ to $$$$$ marks map onto the same five tiers. (2) The robot bots match C.5 and C.6. (3) The GDD's $50k ad skip and SB-009's $50k match; the GDD's $500 Shoe-Shine Thrones and SB-038's match. (4) SB-044's own Fashion Week show ($2M) is the top of SB-045's slot band. (5) SB-011's harvested parts (30% to 60% of new) sit inside the fence ladder. (6) Resale above the fence ladder exists only on the resale floor, at The Gavel and for sealed pulls, each under its own rule in I1.")
+w("")
+# G
+w("## G. Upkeep")
+w("")
+w(f"Upkeep is built from F's prices: wages per henchman per in-game day (grunt {m(WAGE['grunt'])}, soldier {m(WAGE['soldier'])}, specialist {m(WAGE['specialist'])}), Bates bandwidth at {m(SLOT)} per slot per in-game day, and each holding's fixed running cost. It is drawn from the base safe without a chore (P9): the count drops and the henchmen are paid. Unpaid henchmen walk out, and some sell your floor plan to a feud rival (C.6). The model's player buys these holdings in order (D):")
+w("")
+w("| Holding | Price | Staffing the model assumes | Bandwidth slots | Fixed | Upkeep per hour |")
+w("| --- | --- | --- | --- | --- | --- |")
+for x in HOLDINGS:
+    st=", ".join(f"{n} {k}s" for k,n in x[5].items())
+    w(f"| {x[0]}: {x[1]} | {m(x[2])} | {st} | {x[6]} | {m(x[7])} | {m(hold_upkeep(x))} |")
+w("")
+w("A player can staff below these figures (C.3's henchman numbers are caps) and pay less, at the cost of raid defence. The islet and the private island add $400k and $1M an hour (a garrison, the harbour, the airstrip, the house staff); they repay it with operation slots and fronts (E1) as well as show. Repairs after raids, races and fights are inside each activity's net rate (C). Protection payments are a choice (C.6).")
+w("")
+# H
+w("## H. Sinks and the purpose test")
+w("")
+w("C.6's test: a sink passes if it buys something you can feel (a stat, a win, a place you can now go, a vehicle you can now take) or show off.")
+w("")
+SINKS=[("Gear tiers, chrome, weapon mods, sneakers","Feel: direct stat increases (C.6, C.8)"),
+("Crew upgrades and henchman wages","Feel: a stronger crew, bigger hunting and raid parties"),
+("Robot bots and repairs","Feel and show: Smelter Pit purses; Bolt Club heads for the reliquary (MI-114)"),
+("Plots, floors, the penthouse, the islands","Feel and show: operation slots, fronts, bandwidth, a landmark on other players' skylines"),
+("Base upkeep","Feel: the base keeps its slots, guards and fronts working"),
+("Buy-ins","Feel: entry to a purse that pays more than the buy-in"),
+("Vehicles and their certifications","Feel: new places and vehicles you can now steal and fly"),
+("Repairs (cars, bots, gear, clothes)","Feel: the stat comes back; worn gear is weaker (C.8)"),
+("Laundering cut","Feel: clean cash opens the dealers, houses, deeds and Bates"),
+("Bates bandwidth, Premium Tier, subscriptions","Feel: chipped workers and SmartShots keep working; no ad freezes"),
+("Hull cover (MI-113)","Feel: a wrecked rig, bot, sub or tower is paid out instead of cubed"),
+("The Gavel's buyer's premium","Show: the room watches you win the lot"),
+("Taxidermy","Show: mounts, and a small base bonus (C.14)"),
+("Body sculpting","Show: a new body"),
+("Sponsor challenges","Feel and show: a duel on air, Presence, a trophy (E3)"),
+("Fashion, jewellery, tattoos, cuts, dry cleaning, tailoring","Feel and show: Presence moves prices and opens doors (SB-033)"),
+("Bottle service, clubs, DJs","Show: Presence for a week in that district (SB-047)"),
+("Tuition, the Codex, the dyno, track rent","Feel: styles, handling bonuses, a better tune"),
+("Fence losses","Feel: goods turned back into spendable cash"),
+("Reinstatement fee","Feel: the Alibi Hotels open again"),
+("Ref bribes, the Reverend's call, fire-colour packs","Feel and show: a crowd and a ref on your side, your colours"),
+("Bates's 15% cuts (Brain-Linked earnings, murder pots)","Feel: the price of using Bates's chips and Bates's arenas")]
+w("| Sink | What it pays back |")
+w("| --- | --- |")
+for a,b_ in SINKS: w(f"| {a} | {b_} |")
+w("")
+w("One cost buys nothing back on purpose: the GDD's $5k corpse-cleanup fee (s8) is a stake of losing in Citizen Strike, a penalty like a lost pink slip (P6), not a sink. Nothing else only drains: there is no way to buy down an area's Crime Level (C.13), and no tax that buys nothing.")
+w("")
+# I
+w("## I. Resale and anti-farming rules (C.13, C.14)")
+w("")
+w("### I1. One resale rule per family of goods")
+w("")
+RS=[("Goods sold to the fence ladder (anything, stolen included)","Pawnshop 30%, fence 50%, Frostline 70% if graded (SB-040)","Dirty"),
+    ("The Gavel (MI-116)","Lots with provenance only: graded, record-grade, worn in a win, taken in a famous heist, or once owned by a named character. No stolen goods. Hammer prices are bid by players and NPC whales; SB-040's 90% to 300% is the range of hammer prices against store value; the buyer pays a 20% premium. A deed can be auctioned; a deed taken by force (C.3) only after the player has held it for an in-game week","Clean"),
+    ("The resale floor (SB-037: sneakers, streetwear, collabs, customs)","A market: prices follow supply. Each limited release has a fixed count; retail pairs come only through the campout, the raffle (one entry per face) or the back door at 3 times retail; The Tape takes 9%. A general-release item is never scarce, so it sells for at most 70% of retail. This is A16's income, and it ends when a release sells through","Dirty"),
+    ("Store-new pieces (watches, chains, art from a dealer, fashion)","At most 70% anywhere, until play gives them provenance (a win, a heist, a named owner); grading alone does not","As the buyer pays"),
+    ("Sealed buys (card packs, rare boxes, blind boxes, the Estate Box)","The expected resale value of the contents is at most 60% of the price (70% for the Estate Box). Rare pulls exist; on average the house wins","As the buyer pays"),
+    ("Vehicles","Stolen cars and parts to chop shops at 30% of roster price; cars won by pink slip to dealers at 50%; your own titled cars to dealers at 60%","Dirty for chop shops; clean for dealers"),
+    ("Car and gun parts you remove","40% of the part's price","As the buyer pays")]
+w("| Family | Rule | Pays |")
+w("| --- | --- | --- |")
+for a in RS: w("| "+" | ".join(a)+" |")
+w("")
+w("### I2. Anti-farming rules")
+w("")
+AF=[("I2","Repeat targets cost more. Each repeat robbery of the same kind of target in the same area adds a permanent security tier and pays the same or less (C.13); each repeat within an in-game week cuts that activity's net rate by 20%. Moving to another district resets it."),
+("I3","No payout grows with heat. Takes, purses and bounties never rise with an area's Crime Level or a store's security tier (C.13: \"Only harder, never richer\")."),
+("I4","Bosses come back late and somewhere new. A killed boss returns only after a long time (placeholder: one real-time week, as C.13's cooling), at a new site, and must be tracked again (C.14). Its bounty is paid once per spawn; live capture pays three times (C.14)."),
+("I5","Competitions pay once. A purse is paid once per event instance, and every entry has a buy-in. The sponsor challenge never pays cash (E3)."),
+("I6","Discounts are capped. Store rep (up to 15%) and Presence (up to 15% off) together never take more than 25% off a price, so the cheapest a piece can be bought (75%) stays above the most a store-new piece fetches (70%, I1)."),
+("I7","Contracts pay the same anywhere. Alibi contracts avoid targets you have hit and pay the same whatever the area's Crime Level (C.13)."),
+("I8","Laundering is capped per front per in-game day (B), and goods sold for clean cash go only through The Gavel, which takes no stolen goods; so stolen value cannot be washed outside the fronts."),
+("I9","No catch-up money. No payout, price or opponent changes because the player is ahead or behind (P13)."),
+("I10","Insurance cannot pay a profit. A hull-cover claim (MI-113) pays 80% of insured value, never more than the purchase price, after at least one in-game week of premiums; a wreck the policyholder caused in their own world with no opponent is refused. Insure, wreck and claim always loses money."),
+("I11","Robbed cages and vaults come back tougher, not richer (MI-112, MI-116; C.13)."),
+("I12","Betting on yourself (MI-112) is capped at 5 times your own buy-in, at house odds that keep the average bet a loss; you cannot bet against yourself."),
+("I13","Sealed buys lose on average (I1), so no pack, box or crate can be bought to farm.")]
+w("| Rule | What it says |")
+w("| --- | --- |")
+for a,b_ in AF: w(f"| {a} | {b_} |")
+w("")
+# J
+w("## J. Open questions, and costs handed to later gates")
+w("")
+w("| ID | Question | Owner | Working assumption |")
+w("| --- | --- | --- | --- |")
+for r in [("J1 (XC-01, XQ-01)","Is the player's Era 2 money physical cash?","Story thread; Rachel","Yes, as A sets out. XC-01 stays pending"),
+          ("J2","How long is an in-game day in hours of play?","The world clock's owner; Gate 92","One hour of play"),
+          ("J3","How much cash, of which kind, does the player bring into Era 2?","Story thread; Rachel",m(START_DIRTY)+", all dirty"),
+          ("J4 (XQ-18)","Do high-end stores want clean money?","Rachel","Yes (B)"),
+          ("J5 (XQ-21)","How many islands are for sale?","Rachel; map thread","A small fixed number, sold once each in each player's game"),
+          ("J6 (XQ-22, XQ-27 to XQ-29)","Sponsor challenges against NPC champions; whose world; who is the host; what revenge","Rachel","As Gate 1 assumes (E3)"),
+          ("J7","Is roster SEA-11, the MY Sovereign ($600M), for sale?","Rachel; story thread (the roster's owner)","No: it is an Era 2 arena and raid target (XO-35). If it is sold, it prices at the island tier"),
+          ("J9 (XQ-20, XQ-26)","Does sculpting change stats; how does story content meet a sculpted survivor?","Rachel; story thread","Looks only; sculpting opens after the postgame (E2)"),
+          ("J10 (MI-121)","Is a find the right to something money then builds?","Rachel (pending, map session 5)","Yes: finds give rights (a deed, a claim, a key), never cash; building on them costs F's prices")]:
+    w("| "+" | ".join(r)+" |")
+w("")
+w("**J8. Costs the sources name without a figure, handed to their gates.** Each gate sets the figure inside the limit given here, and Gate 92 checks it.")
+w("")
+w("| Cost | Source | Gate | Limit this model sets |")
+w("| --- | --- | --- | --- |")
+for r in [("The war-rig build","C.6; GDD s8","66","Tier 3 to tier 5 gear prices ($400k to $5M a part)"),
+          ("Pressure-seal refits for subs","C.6","50","10% of the sub's price per refit"),
+          ("BlackStone's foreclosure fee","C.3","87","More than the plot's price: fast and expensive"),
+          ("Turf tax, protection, tribute, Lo Pike's tip, contracted hitmen","C.2, C.4, C.6","36 to 46, 45","No more than 10% of the target's hourly income"),
+          ("Open Wire and invaded-mission bonuses; the Most Wanted multiplier","C.2","10","Inside I3: they reward risk, never heat"),
+          ("Alibi invoices and the minibar","C.12","46","Small: under $50k an invoice"),
+          ("Coats, pimpmobile upgrades, the throne room, severance","C.1","42","Gear and floor-module prices (C.6, C.3)"),
+          ("Night Ring tolls and pull-off vending","SB-023","60","Under $1k a toll"),
+          ("Murals","SB-026","61","Like the sign-writer: $2k to $50k"),
+          ("Body kits, paint and labour","SB-029","63, 64","C.9's part bands")]:
+    w("| "+" | ".join(r)+" |")
+w("")
+w("**Gates that take prices from here:** 6 (gear tiers and Kit Rating), 9 and 74 (sponsor challenges), 21 to 35 (arms, chrome, sculpting), 36 to 46 (crime payouts), 47 to 54 (bosses, taxidermy, bounties), 55 to 75 (buy-ins and purses), 76 to 87 (fashion, sneakers, collectables, auctions), 87 and 89 (plots, fronts and the island), and 92 (the re-check).")
+w("")
+# L
+w("## L. The map ideas that land here (C0 g)")
+w("")
+w("| Idea | What it sets for the economy | Carried as | Critics' Fix lines |")
+w("| --- | --- | --- | --- |")
+for r in [("MI-105 The Flight Line","Planes are bought in clean cash on the apron and flown out at once; a crash on take-off is a total loss without hull cover","B (clean cash); I10; F's C.7 prices","A certification survives a crash; Gate 18 settles the VIP hangar"),
+          ("MI-111 The Clean Money Road","Laundering is a convoy from the fronts to a counting bank and on to the dealer, robbable at choke points","B","No cashier's draft: dealers take laundered cash only"),
+          ("MI-112 The Cage Desks","Buy-ins are paid in duffels at a visible cage; the purse sits in a glass vault; players can bet on themselves","F (bet cap); B (cage pays as its venue); I11, I12","A robbed cage comes back tougher, not richer"),
+          ("MI-113 The Hull Underwriters","Hull cover on war-rigs, bots, subs and towers at a percentage of value per week; a paid claim keeps a wreck out of the crusher","F (1% a week; claims pay 80%); I10","The cubing line is GDD p20; \"acts of Kuthulu\" only on Era 2 policies"),
+          ("MI-116 The Gavel","Player lots of cars, trophies and deeds; 20% buyer's premium; NPC whales; auctions set city prices; its vault is a heist","I1; F (premium); I11","Not FG-42 or FG-43"),
+          ("MI-121 The Hiding Grammar","A find is the right to something money then builds","J10 (pending Rachel)","—"),
+          ("MI-131 The Unlisted Isle","Sold only to the holder of its burned deed, at the island tier, as back taxes","E1 (L8); J5","—"),
+          ("MI-174 The Lost Lode","A staked mine worked by hired diggers for a steady, dangerous income, or the claim sold","A17; F (filing, sale)","The digger income is Era 2's (C.3, C.6); claims are mining rights, not base plots, and not the island tier")]:
+    w("| "+" | ".join(r)+" |")
+w("")
+# K
+w("## K. Record (author's self-check, 7 December 2026)")
+w("")
+w("- **(1) Every price in Appendix C and session 1 is in the model, or marked superseded with a reason; the plot, sculpting and sponsor ladders are in it.** F lists "+str(len(P))+" price lines. The session 1 entries not listed carry no price. No source price is superseded; MI-131's $90M placeholder is replaced (E1). Costs named without a figure go to their gates with limits (J8). E1 to E3 hold the ladders.")
+w("- **(2) Hours to each big purchase at three play styles, and no sink that only drains.** D (from the simulation, with laundering and holdings) and H.")
+w("- **(3) XC-01 is resolved, or carried as pending with a working assumption.** Carried (A, J1).")
+w("- **(4) The spreadsheet's numbers match the text.** Both are written from one data file. The workbook's Inputs sheet holds the start cash, thresholds, wages, slot price and laundering routes; its Styles sheet computes each gross rate by formula from the Activities sheet; its Upkeep sheet computes each holding's upkeep by formula; its Hours and Milestones sheets hold the simulation's results, which `data.py` reproduces from the inputs.")
+w("- **C0.** (b) Canon: no story fact is set; the Bolt Club keeps its zero-cash rule; the island rungs follow map Gate 76 and MI-131; Stein Island and the Supermax island are excluded. (c) Era: everything here is Era 2. (d) Numbers: placeholders, consistent (F's checks; D from the simulation). (e) Originality: the new labels are plain words (the stages Fresh out, Operator, Shot-caller and Magnate; the styles Hustler, Competitor and Mogul); \"Kingpin\", a GDD title, is no longer used. (f) Limits: R-8 holds (no minors; sculpting limits are Gate 33's; never Stein Island or the Supermax). (g) Ideas: no session 1 idea lands here; the eight map ideas that do are carried in L. (h) Proposals: J. (i) Gates 1, 2 and 3 stand. (k) Troop 66: E3 follows XQ-11. (l) No chores: upkeep and Bates bills are drawn automatically (A, G).")
+w("")
+w("### How attempt 1's required findings were fixed (version 2)")
+w("")
+w("| Finding | Fix |")
+w("| --- | --- |")
+for r in [("R-1: D ignored laundering and charged upkeep for holdings never bought","D now comes from a simulation that launders through the fronts owned, buys holdings H1 to H5 along the way and charges upkeep only on those owned; C and D's claims restated from its results; I2's repeat cut stated as left out because the model's players move on"),
+          ("R-2: the clean and dirty split dead-ended at Stage 1","Start cash $1M dirty; the Alibi laundry open from the first hour; capacity per front with C.3's front counts; a cash type for every payout channel; cons pay dirty (SB-015's \"clean\" means no heat)"),
+          ("R-3: Bolt Club cash purses and paid challenges","The Bolt Club pays no cash; robot-fight income and challenge tiers move to the Smelter Pit"),
+          ("R-4: the sponsor's bonus could be farmed","A win pays the broadcast moment, Presence and a trophy, never cash; one challenge per event; one per rival per real-time day"),
+          ("R-5: resale priced two ways; sealed buys uncapped","I1 sets one rule per family (fence ladder, The Gavel, the resale floor, store-new pieces, sealed buys, vehicles, parts), each consistent with I6"),
+          ("R-6: seven map ideas not carried","Section L carries all eight with their Fix lines; I10 to I12 add the insurance, cage and betting checks; K has a C0 (g) line")]:
+    w("| "+" | ".join(r)+" |")
+w("")
+w("Small findings fixed early in version 2: M-1, M-2 (J7), M-3, M-4 (J8), M-5, M-6, M-7 (G built from F), M-8, M-9, M-10 (D's per-activity table), M-11 (formulas and inputs), M-12, M-13, M-14 and M-15. Optional points taken: Citizen Strike's Stage 1 rate lowered; the islands' contents stated.")
+open('/mnt/project-files/era2-sandbox/gates/gate-04_economy_model.md','w').write("\n".join(L)+"\n")
+
+# ---- Workbook
+wb=openpyxl.Workbook(); ws=wb.active; ws.title="README"
+for r in [["Gate 4: The Era 2 economy model (version 2)"],["Every number is a tuning placeholder (program R-10). This workbook and gate-04_economy_model.md are written from one data file (working/gate-04-model/)."],["Styles and Upkeep compute by formula from Activities and Inputs. Hours and Milestones are the simulation's results (data.py, simulate)."]]: ws.append(r)
+def sheet(name,head,rows):
+    s=wb.create_sheet(name); s.append(head)
+    for c in s[1]: c.font=Font(bold=True)
+    for r in rows: s.append(list(r))
+    return s
+inp=sheet("Inputs",["Input","Value","Note"],[("Start dirty cash",START_DIRTY,"J3"),("Start clean cash",START_CLEAN,"J3"),("Step (hours)",DT,"")]+
+    [(f"Stage {c} lower bound",lo,n) for c,n,_,lo,_ in STAGES]+[(f"Wage, {k}",v,"per in-game day") for k,v in WAGE.items()]+[("Bandwidth slot",SLOT,"per in-game day"),("Alibi laundry capacity",ALIBI_LAUNDRY[0],"per in-game day"),("Alibi laundry cut",ALIBI_LAUNDRY[1],"")])
+wrow={k:i+2 for i,k in enumerate(["Start dirty cash","Start clean cash","Step (hours)"]+[f"Stage {c} lower bound" for c in SC]+[f"Wage, {k}" for k in WAGE]+["Bandwidth slot"])}
+sheet("Prices",["#","Source","Item","Low","High","Unit","Cash","Status"],[(f"F{i:03d}",src,item,lo if lo!="" else None,hi if hi!="" else None,unit,CASH.get(c,c),st) for i,(src,item,lo,hi,unit,c,st) in enumerate(P,1)])
+act=sheet("Activities",["ID","Activity","Source","Cash"]+SC,[(a[0],a[1],a[2],PAYS[a[3]])+tuple(a[4]) for a in ACTS])
+arow={a[0]:i+2 for i,a in enumerate(ACTS)}
+sty=wb.create_sheet("Styles"); sty.append(["Style","Stage"]+[a[0] for a in ACTS]+["Gross per hour (formula)","Dirty per hour (formula)"])
+for c in sty[1]: c.font=Font(bold=True)
+for sname,(desc,mix) in STYLES.items():
+    for st in SC:
+        col=get_column_letter(5+SC.index(st))
+        weights=[mix[st].get(a[0],0) for a in ACTS]
+        r=sty.max_row+1
+        sty.append([sname,st]+weights)
+        terms=[f"{get_column_letter(3+i)}{r}*Activities!{col}{arow[a[0]]}" for i,a in enumerate(ACTS) if mix[st].get(a[0],0)]
+        dterms=[f"{get_column_letter(3+i)}{r}*Activities!{col}{arow[a[0]]}" for i,a in enumerate(ACTS) if mix[st].get(a[0],0) and a[3]=="D"]
+        sty.cell(r,3+len(ACTS),"="+"+".join(terms)); sty.cell(r,4+len(ACTS),"="+("+".join(dterms) if dterms else "0"))
+up=wb.create_sheet("Upkeep"); up.append(["Holding","Price","Cash","Grunts","Soldiers","Specialists","Slots","Fixed","Upkeep per hour (formula)"])
+for c in up[1]: c.font=Font(bold=True)
+for x in HOLDINGS:
+    r=up.max_row+1; s5=x[5]
+    up.append([x[0]+": "+x[1],x[2],x[3],s5.get("grunt",0),s5.get("soldier",0),s5.get("specialist",0),x[6],x[7]])
+    up.cell(r,9,f"=D{r}*Inputs!B{wrow['Wage, grunt']}+E{r}*Inputs!B{wrow['Wage, soldier']}+F{r}*Inputs!B{wrow['Wage, specialist']}+G{r}*Inputs!B{wrow['Bandwidth slot']}+H{r}")
+sheet("Laundering",["Route","Fronts","Capacity per front per in-game day","Cut"],[("Alibi laundry (C.12, D rank)",1,ALIBI_LAUNDRY[0],ALIBI_LAUNDRY[1])]+[(HD[hid][1],len(HD[hid][8]),HD[hid][8][0][0],HD[hid][8][0][1]) for hid in ["H2","H3","H4","H5"]]+[("Street label (SB-044)",1,500*K,.12)])
+sheet("Milestones",["Holding","Price"]+list(STYLES),[(hid,HD[hid][2])+tuple(round(SIM[s][hid],2) if hid in SIM[s] else None for s in STYLES) for hid in MILESTONES])
+sheet("Hours",["Purchase","Price","Cash"]+[f"{s} (save all)" for s in STYLES]+[f"{s} (save half)" for s in STYLES],
+      [(n,p,c)+tuple(None if HRS[(s,n)][0] is None else round(HRS[(s,n)][0],2) for s in STYLES)+tuple(None if HRS[(s,n)][1] is None else round(HRS[(s,n)][1],2) for s in STYLES) for n,p,c in BIG])
+sheet("Ladders",["Ladder","Rung","Item","Low","High","NPC price"],[("Plot",r[0],r[1],r[3],r[4],None) for r in PLOTS]+[("Sculpt",r[0],r[1],r[2],r[3],None) for r in SCULPT]+[("Sponsor",r[0],r[1],r[2],r[2],r[3]) for r in SPONSOR])
+sheet("Resale",["Family","Rule","Pays"],RS)
+sheet("Sinks",["Sink","Pays back"],SINKS)
+sheet("AntiFarming",["Rule","Text"],AF)
+wb.save('/mnt/project-files/era2-sandbox/gates/gate-04_economy_model.xlsx')
+print("ok",len(P))

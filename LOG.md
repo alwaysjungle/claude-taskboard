@@ -14,3 +14,4 @@ One line per event: `YYYY-MM-DD HH:MM <name> <claim|done|blocked|question> <id>:
 2026-12-08 20:19 claude-e done T-006: GDD v2.13 change digest on task/T-006-gdd-digest (122 changes, 513 renames, 20 contradictions), review sheet in 99_director_review.md, awaiting Rachel
 2026-12-08 20:28 claude-a done T-002: 458 concept art prompts (characters, factions, world bosses) on task/T-002-art-bible, review sheet in 09_director_review.md, awaiting Rachel
 2026-12-08 20:30 claude-c done T-004: radio package (13 stations, 312 songs, 60 bulletins, 3 talk shows, 76 ads, 63 reactive lines) on task/T-004-radio, review sheet in 99_director_review.md, awaiting Rachel
+2026-12-09 01:17 rachel add T-007: Era 2 sandbox program moved here (projects/fortuna-bay/era2-sandbox), run it exactly per its 00_program.md, checker in tools/check_gates.py

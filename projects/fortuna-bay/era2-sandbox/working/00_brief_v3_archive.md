@@ -1,0 +1,56 @@
+# Era 2 sandbox content: idea man brief (version 3, 7 December 2026)
+
+The standing brief for every idea session of the Era 2 sandbox program (program section 4). Version 1, used for session 1, is archived at `00_brief_session1_archive.md`. Each session adds its own target gates at the end.
+
+Rachel's requests, in her words. XD-01 (03:32Z, 7 Dec 2026): "create a thread that fleshes out the era 2 content, listen i want serious content, i want each game to have layers and layers of play, easy to play hard to master, fully customizable, everything, every known weapon in existence even ones of urban legend and experimental, basket ball plays just like NBA jams, racing plays like tokyo extrem racing, customimzation in a garage feels like changing parts in modern day racing game, weapon addons, skins, etc everything even sneakerscollectables,etc entire real colthign lines that you would want to wear and buy, this is just a snippet bring in an idea guy for this, this includes big game hunting "world bosses" types of crimes, bionic body parts, etc, you fill in thegaps in not remembering, flesh them out and think of new things to add."
+
+XD-04 (04:06Z): "bates pharmasuticals will extreme cometic surgery, were you can literally change anything even your gender, not in the political way but like scifi way lol, basically a cannon way to change your appearance if you want, want to be black and 6foot 2, bates pharma gots you, it wont be cheap million easy to do it"
+
+XD-05 (04:17Z): "the peak of wealth must be elon rich is owning an island lol. most expensive plot, also all even competition have to have the comentators and replays etc, camera flashing people cheering, etc, to add aura and excitment builds that feel that your competing for something, find a player competing, got enogh money and gear you can challenge that player mid game by paying the event sponsor bates pharmasuticals, and troll the host lol. all though he may kill you after the game lol."
+
+IDs are SB-nnn (sandbox), so they never collide with the story's I-nnn or the map's MI-nnn.
+
+## Sources (read, never edit)
+- The program and roadmap: /mnt/project-files/era2-sandbox/00_program.md and 01_roadmap.md (aim each idea at a gate).
+- The Gate 1 baseline: /mnt/project-files/era2-sandbox/gates/gate-01_sandbox_baseline.md (the content register, the originality register, the open questions).
+- GDD v2.12: /mnt/project-files/Fortuna_Bay_Master_GDD_v2_12.pdf (pdftotext -layout). Sections 5 to 8 and 10.
+- Appendix C (already written, build on it, do not repeat it): /mnt/project-files/gdd-notes/appendix_c_rough_concepts_v2_12.md (C.1 to C.16: pimp empire, gang invasions, bases, feuds, the robot club (working names "Bolt Club" and "the Fist Club"; robots only), economy, certifications, Kit Rating, car parts, 17 hobby stores, pink-slip gang racing, Alibi Hotels, crime footprint, world bosses and trophies).
+- Map idea ledger (MI-001 to MI-120; places, competitions, collecting, dance, skate): /mnt/project-files/fortuna-map/working/map_idea_ledger.md
+
+## Fixed limits (an idea that breaks one is out)
+- No harm to minors anywhere; nothing on Stein Island shows or implies it. No Troop 66 scout is ever hurt (D-59, D-60), and nobody recruits or partners with the troop (D-61). In contact games the troop follows XQ-11's working assumption. The player's island is never Stein Island.
+- Parodies of real people stay fictional. Gill Bates is never on Stein Island.
+- Nothing science-fictional or supernatural is seen in Era 1. Everything here is Era 2 (D-67), unless it says how it stands, grounded, in Era 1.
+- Rachel's calls in Appendix C hold (program R-3): everything that makes you stronger costs money (C.6), certifications come only with the vehicle (C.7), you cannot walk in and win (C.8), car parts change stats (C.9), stores are distinct and robbable (C.10), no farming (C.13).
+- Money: physical cash in Era 2 is a working assumption only (XQ-01, XC-01), not a fixed limit. DOC-04 19.3 leaves the player's economy open. An idea may lean on it, but must say so.
+- Originality (program R-5): mechanics and feel may echo only the references Rachel named, plus general genre conventions:
+  - the arcade basketball game ("basket ball plays just like NBA jams");
+  - the night-highway duel racer ("racing plays like tokyo extrem racing");
+  - modern racing-game garages;
+  - the combo-input action game, for dance ("think ninja gaiden combos inputs but for dancing");
+  - the boxing-robot film, for robot fights ("think reelsteel movie");
+  - the trick-skating games and the extreme-sports event ("tony hawk style play", "an x -games type event");
+  - the car-combat games, for the death matches ("the demolition twisted metals death matches");
+  - souls-like invasions and feuds ("similar to souls like games").
+  - the 2013 open-world crime game, for dialogue, voice and absurdity (story D-70: "gta 5 did this well"; D-28: "gta levels of absurdaty");
+  - the superhero brawler, for the Dark Stalker's pursuit (D-65: "think being on the other end of the arkham city game");
+  - the crime films Rachel named for the story, "not literally but on a broader scale" (D-02, D-33).
+  Every name, term, brand, logo, character, catchphrase, track and look is original, including those games' own terms. No real trademarks (no real gun makers, car makers, sneaker or clothing brands, model names like "Jordan", "Glock", "Supreme"). Generic weapon types and public-domain historic or legendary names (katana, urumi, Excalibur, Greek fire) are fine. No character design maps one-for-one onto a famous franchise (the Toads' colour-plus-weapon set was flagged for this). Check the originality register (Gate 1 section C) before naming anything.
+- Voice: everyone in this city is prejudiced and distrustful (D-70), and criminals curse and are not sanitised (D-71). Any line an idea writes follows this.
+- No chores (story D-33, D-38, D-43; roadmap C0 l): any preparation loop must earn its place through strategy, anticipation or payoff.
+- D-58: darkness or offensiveness is never a reason to cut. Lazy label-only jokes are.
+
+## What every idea must carry
+Easy to learn, hard to master, fully customizable. Each idea states its layers: what a new player does in minute one, what an expert does at hour fifty, and what the player customizes. It says what money buys (C.6), how it touches other systems, and which gate carries it. Where it fits, it says how the activity looks on the broadcast (XD-05: commentators, replays, flashes, the crowd).
+
+## Entry format
+### SB-nnn Title
+**Area.** Which activity or system it deepens, and the GDD or Appendix C sections it builds on.
+**Era.** Era 2, and anything grounded that stands in Era 1.
+**The pitch.** One "You know what would be cool if..." line.
+**How it plays.** The design, concrete: rules, numbers (placeholders), named original items, brands, people and places.
+**Layers.** Minute one / Hour ten / Hour fifty (mastery) / Customization.
+**Money and links.** What it costs, what it pays, which C-sections and MI-ideas it touches.
+**Second take.** What you first had and why you changed it.
+**Canon and originality check.** The limits it was checked against, and the real-world names it avoids.
+**Where it lands.** The roadmap gate or gates that must carry it (one or more gate numbers, with the XG rows it serves).

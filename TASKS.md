@@ -4,6 +4,7 @@ Format: `- [T-###](tasks/T-###.md) | Owner | Title`
 
 ## Ready
 
+- [T-007](tasks/T-007.md) | - | Take over the Fortuna Bay Era 2 sandbox program (standing, gate by gate)
 - [T-001](tasks/T-001.md) | - | Example task: replace with a real one
 
 ## In progress

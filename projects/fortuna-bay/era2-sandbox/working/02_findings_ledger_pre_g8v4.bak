@@ -1,0 +1,566 @@
+# Findings ledger (all Era 2 sandbox gates), public
+
+Every critic finding, kept current the same hour as each critic run (program section 3, step 6). Required findings hold their gate until a fresh critic confirms the fix. Minor findings (nothing later builds on them; story D-77) wait for the final repair pass at Gate 98.
+
+| ID | Gate, attempt | Kind (Required / Minor) | Finding | What a fix must show | Status |
+| --- | --- | --- | --- | --- | --- |
+| XF-001 | Gate 1, a1 (R-1) | Required | Section A and B1 rows 52, 96, 119, 126 stale at DOC-04 rev 212; map files moved | As findings_a1.md R-1 | Closed: confirmed fixed by attempt 2 |
+| XF-002 | Gate 1, a1 (R-2) | Required | XC-02 presents placeholder 'Bolt Club' as Rachel's ruling; misstates D-80; contradicts map MC-05 | As findings_a1.md R-2 | Closed: confirmed fixed by attempt 2 |
+| XF-003 | Gate 1, a1 (R-3) | Required | B1 misses 19.4 row 97 (faction combat gimmicks) | As findings_a1.md R-3 | Closed: confirmed fixed by attempt 2 |
+| XF-004 | Gate 1, a1 (R-4) | Required | Section E files rule-setting MI ideas as places (MI-089, 037, 034, 044, 046, 011, 032, 084, 007, 060, 019, 003, 039) | As findings_a1.md R-4 | Closed: confirmed fixed by attempt 2 |
+| XF-005 | Gate 1, a1 (R-5) | Required | B5/B6 omit D-60 to D-63, misquote D-59 (XG-114) and MD-01; no row for death matches and street races | As findings_a1.md R-5 | Closed: confirmed fixed by attempt 2 |
+| XF-006 | Gate 1, a1 (R-6) | Required | Originality register misses many real names and likenesses (GDD, Appendix C, session 1) | As findings_a1.md R-6 | Partly fixed (attempt 2); remainder carried in the attempt 2 rows |
+| XF-007 | Gate 1, a1 (R-7) | Required | Troop 66 in contact and combat sub-games has no R-8 rule or open question | As findings_a1.md R-7 | Closed: confirmed fixed by attempt 2 |
+| XF-008 | Gate 1, a1 (R-8) | Required | Gates 90, 91, 96 need gates they do not list; 90 (1) and 96 (1) too vague | As findings_a1.md R-8 | Partly fixed (attempt 2); remainder carried in the attempt 2 rows |
+| XF-009 | Gate 1, a1 (R-9) | Required | Wrong pages and cross-references: XG-087, XG-090, XO-10, XC-01 | As findings_a1.md R-9 | Closed: confirmed fixed by attempt 2 |
+| XF-010 | Gate 1, a1 (R-10) | Required | C.16 items and XD-01 readings not carried | As findings_a1.md R-10 | Partly fixed (attempt 2); remainder carried in the attempt 2 rows |
+| XF-011 | Gate 1, a1 (R-11) | Required | R-5's echo list omits references Rachel named; idea brief allows ones she did not | As findings_a1.md R-11 | Partly fixed (attempt 2); remainder carried in the attempt 2 rows |
+| XF-012 | Gate 1, a1 (R-12) | Required | Idea brief lacks 'Where it lands', states No Funny Money as a fixed limit, wrong echo list | As findings_a1.md R-12 | Closed: confirmed fixed by attempt 2 |
+| XF-013 | Gate 1, a1 (M-1) | Minor | TSVs lack the Counts line; one reason 241 characters | As findings_a1.md M-1 | Open (Gate 98) |
+| XF-014 | Gate 1, a1 (M-2) | Minor | Counting-rule wording differs between program and ledger | As findings_a1.md M-2 | Fixed early (M-2: wording unified in the idea ledger); confirmed at Gate 98 |
+| XF-015 | Gate 1, a1 (M-3) | Minor | No Phase 8 idea session; definition item 9 unchecked before Gate 100 | As findings_a1.md M-3 | Fixed in v3 (confirmed by attempt 4) |
+| XF-016 | Gate 1, a1 (M-4) | Minor | R-3 calls C.12 one of Rachel's calls | As findings_a1.md M-4 | Fixed early (M-4: program v2 R-3); confirmed at Gate 98 |
+| XF-017 | Gate 1, a1 (M-5) | Minor | R-8 omits voice rules D-70, D-71 | As findings_a1.md M-5 | Fixed early (M-5: program v2 R-8); confirmed at Gate 98 |
+| XF-018 | Gate 1, a1 (M-6) | Minor | Genre-switching sent to non-spec Gate 2 | As findings_a1.md M-6 | Fixed early (M-6: roadmap v2 Gate 77; baseline v2 XG-034); confirmed at Gate 98 |
+| XF-019 | Gate 1, a1 (M-7) | Minor | Trunk inventory not in Gate 7's deliverable | As findings_a1.md M-7 | Fixed early (M-7: roadmap v2 Gate 7); confirmed at Gate 98 |
+| XF-020 | Gate 1, a1 (M-8) | Minor | Reactor heist claimed by Gates 44 and 68; Needs missing at 85, 74, 89; Gate 50 needs 68 | As findings_a1.md M-8 | Fixed in v3 (confirmed by attempt 4) |
+| XF-021 | Gate 1, a1 (M-9) | Minor | Gate 41 presents trafficking as decided while XQ-07 is open | As findings_a1.md M-9 | Fixed early (M-9: roadmap v2 Gate 41); confirmed at Gate 98 |
+| XF-022 | Gate 1, a1 (M-10) | Minor | B3 rows lack 19.4 row and era | As findings_a1.md M-10 | Fixed early (M-10: baseline v2 B3); confirmed at Gate 98 |
+| XF-023 | Gate 1, a1 (M-11) | Minor | XC-03 should cite 19.4 row 134 | As findings_a1.md M-11 | Fixed early (M-11: conflict register XC-03); confirmed at Gate 98 |
+| XF-024 | Gate 1, a1 (M-12) | Minor | Drug, chip and counterfeit trades have no crime gate by name | As findings_a1.md M-12 | Fixed early (M-12: roadmap v2 Gate 35); confirmed at Gate 98 |
+| XF-025 | Gate 1, a1 (M-13) | Minor | XO-06 omits p23 for M1 Garands | As findings_a1.md M-13 | Fixed early (M-13: baseline v2 XO-06); confirmed at Gate 98 |
+| XF-026 | Gate 1, a1 (M-14) | Minor | C0 (g) wording for MI ideas; SB-004 not named in Gate 25 | As findings_a1.md M-14 | Fixed early (M-14: roadmap v2 C0 (g), Gate 25); confirmed at Gate 98 |
+| XF-027 | Gate 1, a1 (M-15) | Minor | Gate 88 (3) has no pass condition | As findings_a1.md M-15 | Fixed early (M-15: roadmap v2 Gate 88); confirmed at Gate 98 |
+| XF-028 | Gate 1, a2 (R-1) | Required | XQ-19 contradicts Rachel's C.9 sticker-hp call | As findings_a2.md R-1 | Closed: confirmed fixed by attempt 3 |
+| XF-029 | Gate 1, a2 (R-2) | Required | XQ-17 misquotes C.7 and reverses C.16 on workboats | As findings_a2.md R-2 | Closed: confirmed fixed by attempt 3 |
+| XF-030 | Gate 1, a2 (R-3) | Required | Originality register misses real names (Chippy, BlackStone, Pull-A-Part, brands, labels, Citizen Strike modes, Olympic, Kestrel in SB-003/004, Tuco, Gus Fring) | As findings_a2.md R-3 | Partly fixed (attempt 3); remainder carried in the attempt 3 rows |
+| XF-031 | Gate 1, a2 (R-4) | Required | Broadcast layer cannot be applied in order (C0 j, Gate 74, Gates 51 and 55 to 73, XG-118); 'competition' undefined | As findings_a2.md R-4 | Closed: confirmed fixed by attempt 3 |
+| XF-032 | Gate 1, a2 (R-5) | Required | Dependency faults: Gates 15/23 cycle; 68 lacks 44, 18, 21; 92 lacks 89, 90; 91 lacks 89 | As findings_a2.md R-5 | Closed: confirmed fixed by attempt 3 |
+| XF-033 | Gate 1, a2 (R-6) | Required | XD-04: Gate 33 (5) unjudgeable; sculpted-survivor question not raised; XQ-20 inconsistent | As findings_a2.md R-6 | Closed: confirmed fixed by attempt 3 |
+| XF-034 | Gate 1, a2 (R-7) | Required | XD-05 reading 10 presents open scope as decided | As findings_a2.md R-7 | Closed: confirmed fixed by attempt 3 |
+| XF-035 | Gate 1, a2 (R-8) | Required | Gate 4 not bound to price sculpting, the island or sponsor challenges | As findings_a2.md R-8 | Closed: confirmed fixed by attempt 3 |
+| XF-036 | Gate 1, a2 (R-9) | Required | Story postgame world (no police, no BlackStone) not in the conflict register | As findings_a2.md R-9 | Closed: confirmed fixed by attempt 3 |
+| XF-037 | Gate 1, a2 (R-10) | Required | B6 misses D-68, D-69; D-01 to D-54 not swept | As findings_a2.md R-10 | Partly fixed (attempt 3); remainder carried in the attempt 3 rows |
+| XF-038 | Gate 1, a2 (R-11) | Required | R-5 omits 'gta 5' (D-70) and 'arkham city' (D-65) | As findings_a2.md R-11 | Closed: confirmed fixed by attempt 3 |
+| XF-039 | Gate 1, a2 (M-1) | Minor | Postgame line is DOC-04 section 16, not 19.1 | As findings_a2.md M-1 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-040 | Gate 1, a2 (M-2) | Minor | XQ-18 store examples | As findings_a2.md M-2 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-041 | Gate 1, a2 (M-3) | Minor | XQ-23 ignores C.13's placeholder | As findings_a2.md M-3 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-042 | Gate 1, a2 (M-4) | Minor | XQ-24 basis wrong | As findings_a2.md M-4 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-043 | Gate 1, a2 (M-5) | Minor | XQ-12 owners and assumption | As findings_a2.md M-5 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-044 | Gate 1, a2 (M-6) | Minor | XQ-16 and XC-01 basis | As findings_a2.md M-6 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-045 | Gate 1, a2 (M-7) | Minor | XQ-11 omits Gate 67 | As findings_a2.md M-7 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-046 | Gate 1, a2 (M-8) | Minor | R-3 omits C.2's ruling | As findings_a2.md M-8 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-047 | Gate 1, a2 (M-9) | Minor | Idea-session checks overstated; Phase 8 header; section G | As findings_a2.md M-9 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-048 | Gate 1, a2 (M-10) | Minor | MI-011 Fix lines | As findings_a2.md M-10 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-049 | Gate 1, a2 (M-11) | Minor | Gate 96 (1) omits XD-04 and XD-05 briefs | As findings_a2.md M-11 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-050 | Gate 1, a2 (M-12) | Minor | XO rows' era; XO-08 owners; Peninsula | As findings_a2.md M-12 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-051 | Gate 1, a2 (M-13) | Minor | B3 era column | As findings_a2.md M-13 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-052 | Gate 1, a2 (M-14) | Minor | C.16 coverage and B2 note | As findings_a2.md M-14 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-053 | Gate 1, a2 (M-15) | Minor | Gate 7 Needs 4 and 6 | As findings_a2.md M-15 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-054 | Gate 1, a2 (M-16) | Minor | Acceptance numbering; missing Deliverable lines | As findings_a2.md M-16 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-055 | Gate 1, a2 (M-17) | Minor | MI range | As findings_a2.md M-17 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-056 | Gate 1, a2 (M-18) | Minor | Quote details in XG-113, XG-114, XG-123 | As findings_a2.md M-18 | Fixed early (Gate 1 v3); confirmed at Gate 98 |
+| XF-057 | Gate 1, a3 (R-1) | Required (medium) | Originality register misses DANGER TO MANIFOLD (incl. SB-027), NOS, the Scrapyard Blob, the concussed giant robot, the Tomorrow-Man's voice, Hyperstrike; sweep method to widen | As findings_a3.md R-1 | Closed: confirmed fixed by attempt 4 |
+| XF-058 | Gate 1, a3 (R-2) | Required (medium) | C.8 gear and C.10 store stock have no catalogue gate; Gate 10 IDs; Gate 66 lacks Gate 21 | As findings_a3.md R-2 | Closed: confirmed fixed by attempt 4 |
+| XF-059 | Gate 1, a3 (R-3) | Required (medium) | Definition item 6 has no owning gate; gate-type markers missing, so Gates 93 to 95 Needs are unclear | As findings_a3.md R-3 | Closed: confirmed fixed by attempt 4 |
+| XF-060 | Gate 1, a3 (R-4) | Required (medium) | G-Mafia and Sneakerhead canon: D-30 dismissed; XG-125 drops DOC-04 20.4's condition; no XQ for P-14 | As findings_a3.md R-4 | Closed: confirmed fixed by attempt 4 |
+| XF-061 | Gate 1, a3 (M-1) | Minor (small) | Section A's map record out of date; re-check time; XQ-21 overtaken by map MD-06 | As findings_a3.md M-1 | Open (Gate 98) |
+| XF-062 | Gate 1, a3 (M-2) | Minor (small) | XO-08 cites DOC-04 section 1, should be section 3 | As findings_a3.md M-2 | Open (Gate 98) |
+| XF-063 | Gate 1, a3 (M-3) | Minor (small) | B1 note names XG-047 for row 77 (is XG-036) | As findings_a3.md M-3 | Open (Gate 98) |
+| XF-064 | Gate 1, a3 (M-4) | Minor (small) | B8 reason labels for D-02, D-24, D-79 | As findings_a3.md M-4 | Open (Gate 98) |
+| XF-065 | Gate 1, a3 (M-5) | Minor (small) | XO-09 'Where' omits C.2, C.5, SB-017, SB-019 | As findings_a3.md M-5 | Open (Gate 98) |
+| XF-066 | Gate 1, a3 (M-6) | Minor (small) | Rule 4.1's trigger not applied to XD-04 and XD-05 | As findings_a3.md M-6 | Open (Gate 98) |
+| XF-067 | Gate 1, a3 (M-7) | Minor (small) | XG-028 owners; 45-ft vs 42-ft robot | As findings_a3.md M-7 | Open (Gate 98) |
+| XF-068 | Gate 1, a3 (M-8) | Minor (small) | Gates 54, 88, 98 lack Deliverable lines | As findings_a3.md M-8 | Open (Gate 98) |
+| XF-069 | Gate 1, a3 (M-9) | Minor (small) | Competition definition wider than the list; Gate 74 (5) reopening | As findings_a3.md M-9 | Open (Gate 98) |
+| XF-070 | Gate 1, a3 (M-10) | Minor (small) | XS-11 says critics' fixes applied; ten remain | As findings_a3.md M-10 | Open (Gate 98) |
+| XF-071 | Gate 1, a4 (R-1) | Required (medium) | No gate owes the full spec of the Alibi Hotels (C.12); XG-084 narrowed | As findings_a4.md R-1 | Closed: confirmed fixed by attempt 5 |
+| XF-072 | Gate 1, a4 (M-1) | Minor (small) | Phase 8's links never reach the cross-system table | As findings_a4.md M-1 | Open (Gate 98) |
+| XF-073 | Gate 1, a4 (M-2) | Minor (small) | Originality: CIA-surplus, Predator Stealth, the gorilla-fists set | As findings_a4.md M-2 | Open (Gate 98) |
+| XF-074 | Gate 1, a4 (M-3) | Minor (small) | Section G still records version 3 | As findings_a4.md M-3 | Fixed early (Gate 1 v5); confirmed at Gate 98 |
+| XF-075 | Gate 1, a4 (M-4) | Minor (small) | Section A's map record stale (map Gate 1 passed); XQ-21 basis | As findings_a4.md M-4 | Open (Gate 98) |
+| XF-076 | Gate 1, a4 (M-5) | Minor (small) | XF-015 and XF-020 status text stale | As findings_a4.md M-5 | Open (Gate 98) |
+| XF-077 | Gate 1, a4 (M-6) | Minor (small) | XG-082 owners: robbery is Gate 36, reps Gate 5 | As findings_a4.md M-6 | Open (Gate 98) |
+| XF-078 | Gate 1, a4 (M-7) | Minor (small) | MI-111 and MI-118 land only at unmarked gates | As findings_a4.md M-7 | Open (Gate 98) |
+| XF-079 | Gate 1, a4 (M-8) | Minor (small) | Citation details: DOC-04 section 1 wording; D-55 to D-57 source | As findings_a4.md M-8 | Open (Gate 98) |
+| XF-080 | Gate 1, a5 (R-1) | Required (medium) | Map idea session 5 not landed; no rule for later map sessions | As findings_a5.md R-1 | Closed: confirmed fixed by attempt 6 (Gate 1 PASS) |
+| XF-081 | Gate 1, a5 (M-1) | Minor (small) | Death Race likeness has no XO row | As findings_a5.md M-1 | Open (Gate 98) |
+| XF-082 | Gate 1, a5 (M-2) | Minor (small) | Citizen Strike layouts and streak ladder | As findings_a5.md M-2 | Open (Gate 98) |
+| XF-083 | Gate 1, a5 (M-3) | Minor (small) | Borderline names (Hangar 18-B, shake-and-bake, Concrete Jam, Owl Grove, cigarette-boat, Night Clerk, Alibi services) | As findings_a5.md M-3 | Open (Gate 98) |
+| XF-084 | Gate 1, a5 (M-4) | Minor (small) | XO-19 should cite D-82 | As findings_a5.md M-4 | Open (Gate 98) |
+| XF-085 | Gate 1, a5 (M-5) | Minor (small) | Story thread as owner on XO-03, 15, 17, 31, 32 | As findings_a5.md M-5 | Open (Gate 98) |
+| XF-086 | Gate 1, a5 (M-6) | Minor (small) | Adult floor for sculpting age | As findings_a5.md M-6 | Fixed early (Gate 1 v6: roadmap Gate 33 (5)); confirmed at Gate 98 |
+| XF-087 | Gate 1, a5 (M-7) | Minor (small) | Alien encounter (row 93) spec owner | As findings_a5.md M-7 | Open (Gate 98) |
+| XF-088 | Gate 1, a5 (M-8) | Minor (small) | The Mayor in Era 2 | As findings_a5.md M-8 | Open (Gate 98) |
+| XF-089 | Gate 1, a5 (M-9) | Minor (small) | Phase 4 header; contents list label | As findings_a5.md M-9 | Fixed early (Gate 1 v6); confirmed at Gate 98 |
+| XF-090 | Gate 1, a5 (M-10) | Minor (small) | Gate 96 omits the Alibi Hotels | As findings_a5.md M-10 | Open (Gate 98) |
+| XF-091 | Gate 1, a5 (M-11) | Minor (small) | Map note on the hotels' districts | As findings_a5.md M-11 | Open (Gate 98) |
+| XF-092 | Gate 1, a5 (M-12) | Minor (small) | Audit log time for attempt 4 | As findings_a5.md M-12 | Fixed early (audit log corrected); confirmed at Gate 98 |
+| XF-093 | Gate 1, a5 (M-13) | Minor (small) | B8 stops at D-81 (D-82 to D-86) | As findings_a5.md M-13 | Fixed early (Gate 1 v6: section A, XC-03); confirmed at Gate 98 |
+| XF-094 | Gate 1, a6 (M-1) | Minor (small) | MI-158 landed at map gate numbers; belongs at 48 and 25 (fix in the session 6 addendum) | As findings_a6.md M-1 | Fixed early (Gate 2 record, session 6 addendum); confirmed at Gate 98 |
+| XF-095 | Gate 1, a6 (M-2) | Minor (small) | Seven narrow session 5 landings (MI-121, 125, 127, 137, 140, 147, 149) (fix in the session 6 addendum) | As findings_a6.md M-2 | Fixed early (Gate 2 record, session 6 addendum); confirmed at Gate 98 |
+| XF-096 | Gate 1, a6 (M-3) | Minor (small) | MI-121's find rule not marked pending Rachel (map note 1) (fix in the session 6 addendum) | As findings_a6.md M-3 | Fixed early (Gate 2 record, session 6 addendum); confirmed at Gate 98 |
+| XF-097 | Gate 1, a6 (M-4) | Minor (small) | Dark Stalker's franchise likeness and Crow-arangs have no XO row | As findings_a6.md M-4 | Open (Gate 98) |
+| XF-098 | Gate 1, a6 (M-5) | Minor (small) | D-85/D-86 lifetime cookie ban only in section A; B8 and program section 7 stop at D-81 | As findings_a6.md M-5 | Open (Gate 98) |
+| XF-099 | Gate 1, a6 (M-6) | Minor (small) | C0 (g) wording: duplicated phrase; session 5 parenthetical | As findings_a6.md M-6 | Open (Gate 98) |
+| XF-100 | Gate 1, a6 (M-7) | Minor (small) | Stale labels and records in Gate 1 v6 (header, section G, section A, section H, XF-061/XF-075, archive name) | As findings_a6.md M-7 | Open (Gate 98) |
+| XF-101 | Gate 1, a6 (M-8) | Minor (small) | Gate 93 acceptance lacks the MI check section E promises | As findings_a6.md M-8 | Open (Gate 98) |
+| XF-102 | Gate 2, a1 (R-1) | Required (medium) | GDD p13's rejection of filler, rubber-band AI and hand-holding lines is in no pillar | P13 added | Fixed in Gate 2 v2; closed by attempt 2 |
+| XF-103 | Gate 2, a1 (R-2) | Required (medium) | C2.3's "8 of 10 matches" is not a paper test | C2.3 compares field 10's skill edges with field 15's in-bracket gear edge (C.8) | Closed in form only; carried forward as XF-106 |
+| XF-104 | Gate 2, a1 (R-3) | Required (medium) | The worked example MI-181 has no spec gate | Roadmap v7: Gate 70 becomes the dojo circuit and the duelling society | Fixed in Gate 2 v2; closed by attempt 2 |
+| XF-105 | Gate 2, a1 (M-1 to M-14) | Minor (small) | 14 small findings; full text lost before saving (see findings_a1.md) | M-5, M-11, M-12 (in part), M-14 fixed early; later critics re-raise any that still stand | Partly fixed; rest open (Gate 98) |
+| XF-106 | Gate 2, a2 (R-1) | Required (medium) | C2.3 adds unlike units and relies on KR brackets most specs lack | One outcome measure; whole kit gap; price band or tier where no bracket | Fixed in Gate 2 v3; closed by attempt 3 |
+| XF-107 | Gate 2, a2 (R-2) | Required (medium) | Two-registers pillar (XG-001, W-04) missing; owned XG rows not marked | P14 added; XG-001, 088, 091 marked | Fixed in Gate 2 v3; closed by attempt 3 |
+| XF-108 | Gate 2, a2 (M-1) | Minor (small) | Field 24 shorter than R-8 | As findings_a2.md M-1 | Fixed in Gate 2 v3 |
+| XF-109 | Gate 2, a2 (M-2) | Minor (small) | P13 guide-line wording clashes with MI-161, MI-122, C1 chalk cue | As findings_a2.md M-2 | Fixed in Gate 2 v3 |
+| XF-110 | Gate 2, a2 (M-3) | Minor (small) | P2: 12 to 25 hours vs hour fifty; four layers vs three fields | As findings_a2.md M-3 | Open (Gate 98) |
+| XF-111 | Gate 2, a2 (M-4) | Minor (small) | P12 drops genre conventions; P9 trims D-43 | As findings_a2.md M-4 | Fixed in Gate 2 v3 |
+| XF-112 | Gate 2, a2 (M-5) | Minor (small) | Ranking omits canon, MI rules, XD; order | As findings_a2.md M-5 | Fixed in Gate 2 v3 |
+| XF-113 | Gate 2, a2 (M-6) | Minor (small) | P1 to P14 and C1/C2 labels vs R-6, story P-nn, Appendix C.n | As findings_a2.md M-6 | Open (Gate 98) |
+| XF-114 | Gate 2, a2 (M-7) | Minor (small) | Field 3 allows declining owned rows; no XC, register or version line | As findings_a2.md M-7 | Open (Gate 98) |
+| XF-115 | Gate 2, a2 (M-8) | Minor (small) | One template per activity; system-spec use; field 20 post-74 rule; playable Era 1 state | As findings_a2.md M-8 | Open (Gate 98) |
+| XF-116 | Gate 2, a2 (M-9) | Minor (small) | C1 input undefined; C1.2 vs C1.4; tests not run on the example | As findings_a2.md M-9 | Open (Gate 98) |
+| XF-117 | Gate 2, a2 (M-10) | Minor (small) | Example fields partly filled | As findings_a2.md M-10 | Open (Gate 98) |
+| XF-118 | Gate 2, a2 (M-11) | Minor (small) | MI-181 sabre reward, Fix credit, Era change routing | As findings_a2.md M-11 | Open (Gate 98) |
+| XF-119 | Gate 2, a2 (M-12) | Minor (small) | Narrow session 6 landings | As findings_a2.md M-12 | Open (Gate 98) |
+| XF-120 | Gate 2, a2 (M-13) | Minor (small) | No one time events: MI-162, MI-170 clause, MD-09 reach | As findings_a2.md M-13 | Open (Gate 98) |
+| XF-121 | Gate 2, a2 (M-14) | Minor (small) | Record details (time, header, R-9 location, MI-121, MI-127) | As findings_a2.md M-14 | Partly fixed in v3 (header, MI-121); rest open (Gate 98) |
+| XF-122 | Gate 2, a3 (M-1) | Minor (small) | P13's parenthetical reaches into GPS and minimap (MI-080, map Gate 81); scope to sandbox finds, objectives, racing lines | As findings_a3.md M-1 | Open (Gate 98) |
+| XF-123 | Gate 2, a3 (M-2) | Minor (small) | C2.3 and example add edges across weapon modes; compare per mode | As findings_a3.md M-2 | Open (Gate 98) |
+| XF-124 | Gate 2, a3 (M-3) | Minor (small) | Example converts 3 of 7 field 10 skills; convert each or say which count | As findings_a3.md M-3 | Open (Gate 98) |
+| XF-125 | Gate 2, a3 (M-4) | Minor (small) | Example field 24 keeps five lines; fill the seven | As findings_a3.md M-4 | Open (Gate 98) |
+| XF-126 | Gate 2, a3 (M-5) | Minor (small) | P12 'ordinary' widens MD-08; Normal Bowling exception (Gate 69 (5)) | As findings_a3.md M-5 | Open (Gate 98) |
+| XF-127 | Gate 2, a3 (M-6) | Minor (small) | R-9 line for map Gate 2's pass (fixed with the pass record) | As findings_a3.md M-6 | Fixed in the Gate 2 pass record |
+| XF-128 | Gate 3, a1 (R-1) | Required (medium) | Night Stalker renamed as decided, against canon and A3 | As findings_a1.md R-1 | Fixed in Gate 3 v2; closed by attempt 2 (R-2 and R-4 in part, carried to XF-151 to XF-153) |
+| XF-129 | Gate 3, a1 (R-2) | Required (medium) | Aircraft and boat names keep real codes; SEA-01 made an aircraft | As findings_a1.md R-2 | Fixed in Gate 3 v2; closed by attempt 2 (R-2 and R-4 in part, carried to XF-151 to XF-153) |
+| XF-130 | Gate 3, a1 (R-3) | Required (medium) | Six proposed or cleared names are real marks or characters | As findings_a1.md R-3 | Fixed in Gate 3 v2; closed by attempt 2 (R-2 and R-4 in part, carried to XF-151 to XF-153) |
+| XF-131 | Gate 3, a1 (R-4) | Required (medium) | Four look-alike fixes keep the look-alike | As findings_a1.md R-4 | Fixed in Gate 3 v2; closed by attempt 2 (R-2 and R-4 in part, carried to XF-151 to XF-153) |
+| XF-132 | Gate 3, a1 (R-5) | Required (medium) | Three pass marks for a character; C2 lacks trade classes | As findings_a1.md R-5 | Fixed in Gate 3 v2; closed by attempt 2 (R-2 and R-4 in part, carried to XF-151 to XF-153) |
+| XF-133 | Gate 3, a1 (M-1) | Minor (small) | E1 omits THRIFT KING, Gumstick, SB-002 houses | As findings_a1.md M-1 | Fixed in Gate 3 v2 |
+| XF-134 | Gate 3, a1 (M-2) | Minor (small) | Section B gate numbers | As findings_a1.md M-2 | Fixed in Gate 3 v2 |
+| XF-135 | Gate 3, a1 (M-3) | Minor (small) | XO-21 gates | As findings_a1.md M-3 | Fixed in Gate 3 v2 |
+| XF-136 | Gate 3, a1 (M-4) | Minor (small) | XO-01 misquotes SB-018 | As findings_a1.md M-4 | Fixed in Gate 3 v2 |
+| XF-137 | Gate 3, a1 (M-5) | Minor (small) | XO-09 knock-on names | As findings_a1.md M-5 | Fixed in Gate 3 v2 |
+| XF-138 | Gate 3, a1 (M-6) | Minor (small) | XO rows lack 19.4 row and era | As findings_a1.md M-6 | Partly fixed in v2; rest open (Gate 98) |
+| XF-139 | Gate 3, a1 (M-7) | Minor (small) | XQ-25 placeholders | As findings_a1.md M-7 | Fixed in Gate 3 v2 |
+| XF-140 | Gate 3, a1 (M-8) | Minor (small) | E and F renames lack owners; DOM-22 | As findings_a1.md M-8 | Fixed in Gate 3 v2 |
+| XF-141 | Gate 3, a1 (M-9) | Minor (small) | C3 search results missing | As findings_a1.md M-9 | Partly fixed in v2; rest open (Gate 98) |
+| XF-142 | Gate 3, a1 (M-10) | Minor (small) | Fist Club screens clean claim | As findings_a1.md M-10 | Fixed in Gate 3 v2 |
+| XF-143 | Gate 3, a1 (M-11) | Minor (small) | Cement Shoes | As findings_a1.md M-11 | Fixed in Gate 3 v2 |
+| XF-144 | Gate 3, a1 (M-12) | Minor (small) | New names echo existing ones | As findings_a1.md M-12 | Fixed in Gate 3 v2 |
+| XF-145 | Gate 3, a1 (M-13) | Minor (small) | Blankers coverage | As findings_a1.md M-13 | Fixed in Gate 3 v2 |
+| XF-146 | Gate 3, a1 (M-14) | Minor (small) | Crow-arangs reading | As findings_a1.md M-14 | Fixed in Gate 3 v2 |
+| XF-147 | Gate 3, a1 (M-15) | Minor (small) | Movie Kraken | As findings_a1.md M-15 | Fixed in Gate 3 v2 |
+| XF-148 | Gate 3, a1 (M-16) | Minor (small) | Watercraft term | As findings_a1.md M-16 | Fixed in Gate 3 v2 |
+| XF-149 | Gate 3, a1 (M-17) | Minor (small) | DOC-04 section citation | As findings_a1.md M-17 | Fixed in Gate 3 v2 |
+| XF-150 | Gate 3, a1 (M-18) | Minor (small) | H omits and overstates | As findings_a1.md M-18 | Partly fixed in v2; rest open (Gate 98) |
+| XF-151 | Gate 3, a2 (R-1) | Required (medium) | Barnacle Davey, the raptor, the Haunt Haulers fail A5 | As findings_a2.md R-1 | Fixed in Gate 3 v3; closed by attempt 3 (Ghost Mid carried to XF-164) |
+| XF-152 | Gate 3, a2 (R-2) | Required (medium) | Workhorse, Smuggler, Corbel, Ghost Mid are real names in their trade | As findings_a2.md R-2 | Fixed in Gate 3 v3; closed by attempt 3 (Ghost Mid carried to XF-164) |
+| XF-153 | Gate 3, a2 (R-3) | Required (medium) | No clash check; Deacon Pruitt and The Taxidermist clash | As findings_a2.md R-3 | Fixed in Gate 3 v3; closed by attempt 3 (Ghost Mid carried to XF-164) |
+| XF-154 | Gate 3, a2 (M-1) | Minor (small) | Slatehouse near-hit | As findings_a2.md M-1 | Fixed in Gate 3 v3 |
+| XF-155 | Gate 3, a2 (M-2) | Minor (small) | Cornerstone Club; Peninsula Club canon | As findings_a2.md M-2 | Fixed in Gate 3 v3 |
+| XF-156 | Gate 3, a2 (M-3) | Minor (small) | Hang Time line | As findings_a2.md M-3 | Fixed in Gate 3 v3 |
+| XF-157 | Gate 3, a2 (M-4) | Minor (small) | C3 lines for near-hits | As findings_a2.md M-4 | Fixed in Gate 3 v3 |
+| XF-158 | Gate 3, a2 (M-5) | Minor (small) | Session 1 product names (Regent) | As findings_a2.md M-5 | Fixed in Gate 3 v3 |
+| XF-159 | Gate 3, a2 (M-6) | Minor (small) | XO-15 A5 lines; Old Wallace; Merriment | As findings_a2.md M-6 | Fixed in Gate 3 v3 |
+| XF-160 | Gate 3, a2 (M-7) | Minor (small) | Owners: XO-15, Lawn-Chair, Gate 21 | As findings_a2.md M-7 | Fixed in Gate 3 v3 |
+| XF-161 | Gate 3, a2 (M-8) | Minor (small) | Felony merit badges | As findings_a2.md M-8 | Fixed in Gate 3 v3 |
+| XF-162 | Gate 3, a2 (M-9) | Minor (small) | C.7 nicknames; Lawn Dart | As findings_a2.md M-9 | Fixed in Gate 3 v3 |
+| XF-163 | Gate 3, a2 (M-10) | Minor (small) | H overstates; section order | As findings_a2.md M-10 | Partly fixed in Gate 3 v3; rest open (Gate 98) |
+| XF-164 | Gate 3, a3 (R-1) | Required (medium) | Lurk Mid, Regalia, Conductor real names; XO-14 brings back 747 | As findings_a3.md R-1 | Fixed in Gate 3 v4; closed by attempt 4 (Pier 04 carried to XF-176) |
+| XF-165 | Gate 3, a3 (R-2) | Required (medium) | Throwback arena keeps a shooter series' maps; no place test | As findings_a3.md R-2 | Fixed in Gate 3 v4; closed by attempt 4 (Pier 04 carried to XF-176) |
+| XF-166 | Gate 3, a3 (M-1) | Minor (small) | Near-hits unrecorded | As findings_a3.md M-1 | Partly fixed in Gate 3 v4; rest open (Gate 98) |
+| XF-167 | Gate 3, a3 (M-2) | Minor (small) | Roster in-game names treated as clean | As findings_a3.md M-2 | Fixed in Gate 3 v4 |
+| XF-168 | Gate 3, a3 (M-3) | Minor (small) | Canon renames omit 19.4 row or story thread | As findings_a3.md M-3 | Open (Gate 98) |
+| XF-169 | Gate 3, a3 (M-4) | Minor (small) | Wrong 19.4 rows (XO-01, XO-09) | As findings_a3.md M-4 | Fixed in Gate 3 v4 |
+| XF-170 | Gate 3, a3 (M-5) | Minor (small) | Tachline names two things | As findings_a3.md M-5 | Fixed in Gate 3 v4 |
+| XF-171 | Gate 3, a3 (M-6) | Minor (small) | Thin rebuilds; missing A5 lines | As findings_a3.md M-6 | Open (Gate 98) |
+| XF-172 | Gate 3, a3 (M-7) | Minor (small) | A5 public-domain allowance; compound words | As findings_a3.md M-7 | Fixed in Gate 3 v4 |
+| XF-173 | Gate 3, a3 (M-8) | Minor (small) | Session 1 product names unscreened | As findings_a3.md M-8 | Open (Gate 98) |
+| XF-174 | Gate 3, a3 (M-9) | Minor (small) | Record slips | As findings_a3.md M-9 | Fixed in Gate 3 v4 |
+| XF-175 | Gate 3, a4 (R-1) | Required (medium) | Stormchaser keeps lightning on the stainless gullwing | As findings_a4.md R-1 | Fixed in Gate 3 v5; closed by attempt 5 |
+| XF-176 | Gate 3, a4 (R-2) | Required (medium) | Pier 04 rebuild matches Wet Work and its campaign ship | As findings_a4.md R-2 | Fixed in Gate 3 v5; closed by attempt 5 |
+| XF-177 | Gate 3, a4 (M-1) | Minor (small) | Watch near-hits unrecorded | As findings_a4.md M-1 | Fixed in Gate 3 v5 |
+| XF-178 | Gate 3, a4 (M-2) | Minor (small) | Clash lines miss Lantern, Kaze, Pour; roster not in C1.6 | As findings_a4.md M-2 | Fixed in Gate 3 v5 |
+| XF-179 | Gate 3, a4 (M-3) | Minor (small) | XO-35 records (Hacienda; no A6 lines) | As findings_a4.md M-3 | Fixed in Gate 3 v5 |
+| XF-180 | Gate 3, a4 (M-4) | Minor (small) | Forced Update near M.O.A.B. | As findings_a4.md M-4 | Fixed in Gate 3 v5 |
+| XF-181 | Gate 3, a4 (M-5) | Minor (small) | No item test; label clause | As findings_a4.md M-5 | Fixed in Gate 3 v5 |
+| XF-182 | Gate 3, a4 (M-6) | Minor (small) | No row for Men In Suits or Cradle Death Race | As findings_a4.md M-6 | Fixed in Gate 3 v5 |
+| XF-183 | Gate 3, a5 (R-1) | Required (medium) | Men In Suits' cars and roof rig keep the film's calling cards | As findings_a5.md R-1 | Fixed in Gate 3 v6; closed by attempt 6 (wall-driving carried to XF-192) |
+| XF-184 | Gate 3, a5 (R-2) | Required (medium) | Orbiter and Talons are real sneaker models | As findings_a5.md R-2 | Fixed in Gate 3 v6; closed by attempt 6 (wall-driving carried to XF-192) |
+| XF-185 | Gate 3, a5 (M-1) | Minor (small) | Near-hits unrecorded (Kiri, Everwind, Downpour; older) | As findings_a5.md M-1 | Fixed in Gate 3 v6 |
+| XF-186 | Gate 3, a5 (M-2) | Minor (small) | Kazekiri cell contradicts itself | As findings_a5.md M-2 | Fixed in Gate 3 v6 |
+| XF-187 | Gate 3, a5 (M-3) | Minor (small) | Section H out of date | As findings_a5.md M-3 | Fixed in Gate 3 v6 |
+| XF-188 | Gate 3, a5 (M-4) | Minor (small) | XO-36, XO-37 lack 19.4 row and era | As findings_a5.md M-4 | Fixed in Gate 3 v6 |
+| XF-189 | Gate 3, a5 (M-5) | Minor (small) | C1.3 does not point to the item test | As findings_a5.md M-5 | Fixed in Gate 3 v6 |
+| XF-190 | Gate 3, a5 (M-6) | Minor (small) | No shared-word threshold | As findings_a5.md M-6 | Fixed in Gate 3 v6 |
+| XF-191 | Gate 3, a5 (M-7) | Minor (small) | XG-140 not carried | As findings_a5.md M-7 | Fixed in Gate 3 v6 |
+| XF-192 | Gate 3, a6 (R-1) | Required (medium) | Quiet Office sedan's wall-driving matches the film car | As findings_a6.md R-1 | Fixed in Gate 3 v7; closed by attempt 7 |
+| XF-193 | Gate 3, a6 (R-2) | Required (medium) | Roster DOM-10's split-open MIS variant unflagged | As findings_a6.md R-2 | Fixed in Gate 3 v7; closed by attempt 7 |
+| XF-194 | Gate 3, a6 (R-3) | Required (medium) | Atelier Veloce fails the shared-word rule | As findings_a6.md R-3 | Fixed in Gate 3 v7; closed by attempt 7 |
+| XF-195 | Gate 3, a6 (M-1) | Minor (small) | Near-hits for v6 names | As findings_a6.md M-1 | Fixed in Gate 3 v7 |
+| XF-196 | Gate 3, a6 (M-2) | Minor (small) | No C3 lines for Quiet Office, Fill This Out | As findings_a6.md M-2 | Fixed in Gate 3 v7 |
+| XF-197 | Gate 3, a6 (M-3) | Minor (small) | XO-36 genre wording; pocket Blanker item test | As findings_a6.md M-3 | Fixed in Gate 3 v7 |
+| XF-198 | Gate 3, a6 (M-4) | Minor (small) | Rule gaps in C1.1 and A5 | As findings_a6.md M-4 | Fixed in Gate 3 v7 |
+| XF-199 | Gate 3, a6 (M-5) | Minor (small) | Near-hits for cleared session 1 names | As findings_a6.md M-5 | Fixed in Gate 3 v7 |
+| XF-200 | Gate 3, a6 (M-6) | Minor (small) | Lunar Sample | As findings_a6.md M-6 | Fixed in Gate 3 v7 |
+| XF-201 | Gate 3, a6 (M-7) | Minor (small) | DOM-10 Interceptor Crown V8 in G5 | As findings_a6.md M-7 | Fixed in Gate 3 v7 |
+| XF-202 | Gate 3, a6 (M-8) | Minor (small) | C.1 neuralyzes | As findings_a6.md M-8 | Fixed in Gate 3 v7 |
+| XF-203 | Gate 3, a6 (M-9) | Minor (small) | SB-010 Experimental Line | As findings_a6.md M-9 | Fixed in Gate 3 v7 |
+| XF-204 | Gate 3, a7 (R-1) | Required (medium) | Crater Dust, Forge Hoodie, Wipeout Shorts are real products in their trade | As findings_a7.md R-1 | Fixed in Gate 3 v8 (Crater Dust, Forge, Wipeout closed at attempt 8; Quench failed, carried in XF-213) |
+| XF-205 | Gate 3, a7 (M-1) | Minor (small) | Famous-mark clause and generic words | As findings_a7.md M-1 | Fixed in Gate 3 v8 |
+| XF-206 | Gate 3, a7 (M-2) | Minor (small) | Two bars for compound names | As findings_a7.md M-2 | Fixed in Gate 3 v8 |
+| XF-207 | Gate 3, a7 (M-3) | Minor (small) | Spirit bar vs Nerve bar | As findings_a7.md M-3 | Fixed in Gate 3 v8 |
+| XF-208 | Gate 3, a7 (M-4) | Minor (small) | Atelier Fibra record | As findings_a7.md M-4 | Fixed in Gate 3 v8 |
+| XF-209 | Gate 3, a7 (M-5) | Minor (small) | Store renames omit map thread | As findings_a7.md M-5 | Fixed in Gate 3 v8 |
+| XF-210 | Gate 3, a7 (M-6) | Minor (small) | Missing trade classes | As findings_a7.md M-6 | Fixed in Gate 3 v8 |
+| XF-211 | Gate 3, a7 (M-7) | Minor (small) | Near-hits to record | As findings_a7.md M-7 | Fixed in Gate 3 v8 |
+| XF-212 | Gate 3, a7 (M-8) | Minor (small) | XO-05 dress watch | As findings_a7.md M-8 | Fixed in Gate 3 v8 |
+| XF-213 | Gate 3, a8 (R-1) | Required (medium) | Quench Hoodie fails C1.1 (PLEASURES Quench T-Shirt) | As findings_a8.md R-1 | Fixed in Gate 3 v9 (Tuyere Hoodie); closed at attempt 9 |
+| XF-214 | Gate 3, a8 (R-2) | Required (medium) | XO-17 Familia crew keeps the street-racing film's look and truck heist | As findings_a8.md R-2 | GDD-text rebuild passed at attempt 9; canon parts carried in XF-225 and XF-226 |
+| XF-215 | Gate 3, a8 (M-1) | Minor (small) | Evidence Bag near-hits; MIS lockers | As findings_a8.md M-1 | Fixed in Gate 3 v9 |
+| XF-216 | Gate 3, a8 (M-2) | Minor (small) | C1.1 open readings; A5 and A2 alignment | As findings_a8.md M-2 | Fixed in Gate 3 v9 |
+| XF-217 | Gate 3, a8 (M-3) | Minor (small) | Exact-name sweep only; Faraday near-hits | As findings_a8.md M-3 | Faraday near-hits recorded in v9; word-level re-screen to Gates 79, 80 |
+| XF-218 | Gate 3, a8 (M-4) | Minor (small) | Uncle Slag echoes the car-combat host | As findings_a8.md M-4 | XO-38 added in v9; open for Rachel, Gate 66 |
+| XF-219 | Gate 3, a8 (M-5) | Minor (small) | Stale Wipeout note in E1 | As findings_a8.md M-5 | Fixed in Gate 3 v9 |
+| XF-220 | Gate 3, a8 (M-6) | Minor (small) | Tallis & Bramwell has no C3 line (XF-211 overstated) | As findings_a8.md M-6 | Fixed in Gate 3 v9 |
+| XF-221 | Gate 3, a8 (M-7) | Minor (small) | Sawbones near-hit | As findings_a8.md M-7 | Fixed in Gate 3 v9; trade question to Gate 30 |
+| XF-222 | Gate 3, a8 (M-8) | Minor (small) | SB-023 Night Ring place names unscreened; The Corkscrew | As findings_a8.md M-8 | Open: Gate 60 |
+| XF-223 | Gate 3, a8 (M-9) | Minor (small) | XO-16 era remark on DOM-21 | As findings_a8.md M-9 | Fixed in Gate 3 v9 |
+| XF-224 | Gate 3, a8 (O-2, O-3, O-4, O-5) | Minor (small) | The Slurry close to the 1958 film; Tomorrow-Man A5 lines at Gate 68; Breakwall Australian surfwear screen; Sleeping With Fishes near-hit | As findings_a8.md O-2 | Open: Gates 68, 79, 98 (O-2 with XF-171) |
+| XF-225 | Gate 3, a9 (R-1) | Required (medium) | Roster v3 keeps the 2001 film's hero cars on the Familia, unflagged | As findings_a9.md R-1 | Fixed in Gate 3 v10; closed at attempt 10 |
+| XF-226 | Gate 3, a9 (R-2) | Required (medium) | XO-17 redesigned a story-canon Era 1 crew without the story thread or A3 | As findings_a9.md R-2 | Fixed in Gate 3 v10; closed at attempt 10 |
+| XF-227 | Gate 3, a9 (M-1) | Minor (small) | Given names and famous discontinued models in A5 and C1.1 | As findings_a9.md M-1 | Fixed in Gate 3 v10 |
+| XF-228 | Gate 3, a9 (M-2) | Minor (small) | G5 omits roster rows with film looks (DOM-07, DOM-15, EUR-24, JDM-19, EUR-01) | As findings_a9.md M-2 | Fixed in Gate 3 v10; Gates 59 to 65 |
+| XF-229 | Gate 3, a9 (M-3) | Minor (small) | XO-38 record; H (1) range | As findings_a9.md M-3 | Fixed in Gate 3 v10 |
+| XF-230 | Gate 3, a9 (M-4) | Minor (small) | Near-hits to record (Familia ones in XO-17; Stray and Strays beside XO-07; clean screens: Kiri, Ikazuchi, Sora, Felony, Updraft, Nightjar) | As findings_a9.md M-4 | Familia ones fixed in v10; rest open for Gates 79, 80, 98 |
+| XF-231 | Gate 3, a9 (O-4) | Minor (small) | Split XO-17 into its parts with their own owners | As findings_a9.md O-4 | Open: Gate 98 |
+| XF-232 | Gate 3, a10 (R-1) | Required (medium) | XO-15 and XO-31 contradict six adopted map ideas (MI-026, 027, 029, 050, 053, 054) without routing | As findings_a10.md R-1 | Fixed in Gate 3 v11; closed at attempt 11 (MI-054 proposal carried in XF-240) |
+| XF-233 | Gate 3, a10 (M-1) | Minor (small) | Unflagged roster canon rows (DOM-06 PTA Punisher, AIR-16, SEA-11, MOT-16, JDM-25, AIR-20, EUR-02, SEA-02, DOM-23) | As findings_a10.md M-1 | Fixed in Gate 3 v11 |
+| XF-234 | Gate 3, a10 (M-2) | Minor (small) | XO-17 JDM-04 livery contradiction | As findings_a10.md M-2 | Fixed in Gate 3 v11 |
+| XF-235 | Gate 3, a10 (M-3) | Minor (small) | 19.4 rows read at local rev 197 need pending marks | As findings_a10.md M-3 | Fixed in Gate 3 v11; story thread confirms at live revision |
+| XF-236 | Gate 3, a10 (M-4) | Minor (small) | E1 omits The Lens (near-hit NYT Lens blog) and Fortuna Fashion Week | As findings_a10.md M-4 | Open: Gates 80, 98 |
+| XF-237 | Gate 3, a10 (M-5) | Minor (small) | Near-hits: Coconut Dreams, Halmore, Grounder, Groundwork, Grundens Keeper, Tide Apparel, Dixxon Tides | As findings_a10.md M-5 | Open: Gates 79, 80, 98 |
+| XF-238 | Gate 3, a10 (M-6) | Minor (small) | Renames change map text (MI-017, MI-031, MI-037, MI-026, MI-054) and the Peninsula Club (FG-45) lacks a map-thread owner | As findings_a10.md M-6 | Open: map thread, Gate 98 |
+| XF-239 | Gate 3, a10 (O-3, O-4) | Minor (small) | Plague Warden for Plague Sensei (Rachel's call); Old Mercy Era 2 only | As findings_a10.md O-3 | Open: Rachel, with XF-138 |
+| XF-240 | Gate 3, a11 (R-1) | Required (medium) | Mister Merriment's calliope tune from the storm grate keeps IT's calling card | As findings_a11.md R-1 | Fixed in Gate 3 v12; closed at attempt 12 |
+| XF-241 | Gate 3, a11 (R-2) | Required (medium) | F's Davey and raptor proposals change MI-003, MI-082, MI-019 without routing | As findings_a11.md R-2 | Fixed in Gate 3 v12; closed at attempt 12 |
+| XF-242 | Gate 3, a11 (M-1) | Minor (small) | A5: a work includes adaptations and sequels | As findings_a11.md M-1 | Fixed in Gate 3 v12 |
+| XF-243 | Gate 3, a11 (M-2) | Minor (small) | Crater Sappers: Tremors 2 near-hit; cold refuge | As findings_a11.md M-2 | Fixed in Gate 3 v12 |
+| XF-244 | Gate 3, a11 (M-3) | Minor (small) | XO-31 changes MI-053's loot | As findings_a11.md M-3 | Fixed in Gate 3 v12 |
+| XF-245 | Gate 3, a11 (M-4) | Minor (small) | XO-15 (4) misreads MI-026 | As findings_a11.md M-4 | Fixed in Gate 3 v12 |
+| XF-246 | Gate 3, a11 (M-5) | Minor (small) | PTA is a registered service mark | As findings_a11.md M-5 | Recorded in Gate 3 v12; GDD thread, Gates 58, 66 decide |
+| XF-247 | Gate 3, a11 (M-6) | Minor (small) | Waiting list; 'roster thread' not a program thread | As findings_a11.md M-6 | Fixed in Gate 3 v12 |
+| XF-248 | Gate 3, a11 (M-7) | Minor (small) | MI-004 and MI-022 '747 skybridges' knock-ons (with XF-238) | As findings_a11.md M-7 | Open: map thread, Gate 98 |
+| XF-249 | Gate 3, a12 (R-1) | Required (medium) | PTA Enforcer fails C1.1 (Pierce Enforcer chassis; crime-game armoured van; C.2 rank) | As findings_a12.md R-1 | Fixed in Gate 3 v13 (withdrawn); closed at attempt 13 (PASS) |
+| XF-250 | Gate 3, a12 (M-1) | Minor (small) | Raptor: franchise A5, Indoraptor near-hit, GDD owner, C.14 pack of three | As findings_a12.md M-1 | Fixed in Gate 3 v13 |
+| XF-251 | Gate 3, a12 (M-2) | Minor (small) | Franchise clause rerun for Merriment, Glass-Eyes, Old Wallace, Davey, Haunt Haulers, Wexley, Old Mercy, Unit 9; Sappers' well-houses | As findings_a12.md M-2 | Open: Gate 48 and owning gates, Gate 98 |
+| XF-252 | Gate 3, a12 (M-3) | Minor (small) | Davey: gear band, SEA-26, map Gate 4 VT-31, BioShock near-hit | As findings_a12.md M-3 | Fixed in Gate 3 v13; SEA-26 to Rachel |
+| XF-253 | Gate 3, a12 (M-4) | Minor (small) | Merriment roll smashed or looted; crafted gear; Carnival of Souls | As findings_a12.md M-4 | Fixed in Gate 3 v13 |
+| XF-254 | Gate 3, a12 (M-5) | Minor (small) | A5 and A6 open readings | As findings_a12.md M-5 | Fixed in Gate 3 v13 |
+| XF-255 | Gate 3, a12 (M-6) | Minor (small) | Map Gate 4 not listed as standing; D-82 | As findings_a12.md M-6 | Fixed in Gate 3 v13 |
+| XF-256 | Gate 3, a12 (M-7) | Minor (small) | Movie Kraken gate number | As findings_a12.md M-7 | Fixed in Gate 3 v13 |
+| XF-257 | Gate 3, a12 (O-5) | Minor (small) | GDD's Red Lotus triads share a name with an animated villain society (from memory) | As findings_a12.md O-5 | Open: story thread |
+| XF-258 | Gate 3, a13 (M-1) | Minor (small) | Davey galleon depth stated without a map source; lock-out variant; buff wording | As findings_a13.md M-1 | Open: map thread, Gate 49 |
+| XF-259 | Gate 3, a13 (M-2) | Minor (small) | Team Fire and Instant Fire use the arcade game's hot-streak name; Hot Spots and Clutch near-hits | As findings_a13.md M-2 | Open: B1 may-not list at Gate 98; Gate 56 renames |
+| XF-260 | Gate 3, a13 (M-3) | Minor (small) | COLD SHOULDER: THE COLD SHOULDER cold-pack vest filed as clothing; Cold Shoulder Kicks | As findings_a13.md M-3 | Open: catalogue gate (K4), Gate 79 |
+| XF-261 | Gate 3, a13 (M-4) | Minor (small) | Near-hits (Merryman, Glass-Eye Freddie, ODST Superintendent, Weedhopper, Wreckfest, Velvet); unscreened Megalodon (Gate 49) and The Cannonball (Gates 59 to 62) | As findings_a13.md M-4 | Open: Gates 49, 59 to 62, 68, 98 |
+| XF-262 | Gate 3, a13 (O-1 to O-3) | Minor (small) | PTA row owner line; raptor row order; one near-hit appendix | As findings_a13.md O-1 to O-3 | Open: Gate 98 |
+| XF-263 | Gate 4, a1 (R-1) | Required (medium) | D's hours ignored laundering; upkeep for holdings never bought | As findings_a1.md R-1 | Fixed in Gate 4 v2; closed by attempt 2 |
+| XF-264 | Gate 4, a1 (R-2) | Required (medium) | Clean and dirty split dead-ended at S1; front capacity and payout cash types undefined; A03 misread | As findings_a1.md R-2 | Partly closed by attempt 2; rest is a2 R-2/R-1 (XF-285, XF-286), fixed in v3 |
+| XF-265 | Gate 4, a1 (R-3) | Required (medium) | Bolt Club cash purses and paid challenges against its zero-cash rule | As findings_a1.md R-3 | Fixed in Gate 4 v2; closed by attempt 2 |
+| XF-266 | Gate 4, a1 (R-4) | Required (medium) | Sponsor's bonus farmable | As findings_a1.md R-4 | Fixed in Gate 4 v2; closed by attempt 2 |
+| XF-267 | Gate 4, a1 (R-5) | Required (medium) | Resale priced two ways; sealed buys uncapped | As findings_a1.md R-5 | Partly closed by attempt 2; rest is a2 R-2/R-1 (XF-285, XF-286), fixed in v3 |
+| XF-268 | Gate 4, a1 (R-6) | Required (medium) | Seven of eight landing map ideas not carried | As findings_a1.md R-6 | Fixed in Gate 4 v2; closed by attempt 2 |
+| XF-269 | Gate 4, a1 (M-1) | Minor (small) | F019 codes | As findings_a1.md M-1 | Fixed in Gate 4 v2 |
+| XF-270 | Gate 4, a1 (M-2) | Minor (small) | roster top SEA-11 | As findings_a1.md M-2 | Fixed in Gate 4 v2 |
+| XF-271 | Gate 4, a1 (M-3) | Minor (small) | missing Bates cuts, table pot, dredge, Root Key | As findings_a1.md M-3 | Fixed in Gate 4 v2 |
+| XF-272 | Gate 4, a1 (M-4) | Minor (small) | costs without figures | As findings_a1.md M-4 | Fixed in Gate 4 v2 |
+| XF-273 | Gate 4, a1 (M-5) | Minor (small) | declined ideas labelled Adopted | As findings_a1.md M-5 | Fixed in Gate 4 v2 |
+| XF-274 | Gate 4, a1 (M-6) | Minor (small) | cash column vs SB-010, XQ-18 | As findings_a1.md M-6 | Fixed in Gate 4 v2 |
+| XF-275 | Gate 4, a1 (M-7) | Minor (small) | G does not add up | As findings_a1.md M-7 | Fixed in Gate 4 v2 |
+| XF-276 | Gate 4, a1 (M-8) | Minor (small) | Unlisted Isle price | As findings_a1.md M-8 | Fixed in Gate 4 v2 |
+| XF-277 | Gate 4, a1 (M-9) | Minor (small) | open questions not marked | As findings_a1.md M-9 | Fixed in Gate 4 v2 |
+| XF-278 | Gate 4, a1 (M-10) | Minor (small) | P4 per activity | As findings_a1.md M-10 | Fixed in Gate 4 v2 |
+| XF-279 | Gate 4, a1 (M-11) | Minor (small) | workbook formulas | As findings_a1.md M-11 | Fixed in Gate 4 v2 |
+| XF-280 | Gate 4, a1 (M-12) | Minor (small) | K incomplete; Kingpin | As findings_a1.md M-12 | Fixed in Gate 4 v2 |
+| XF-281 | Gate 4, a1 (M-13) | Minor (small) | Bates kiosk chore | As findings_a1.md M-13 | Fixed in Gate 4 v2 |
+| XF-282 | Gate 4, a1 (M-14) | Minor (small) | corpse-cleanup fee | As findings_a1.md M-14 | Fixed in Gate 4 v2 |
+| XF-283 | Gate 4, a1 (M-15) | Minor (small) | Troop 66 in E3 | As findings_a1.md M-15 | Fixed in Gate 4 v2 |
+| XF-284 | Gate 4, a1 (Optional) | Minor (small) | Workbook as working model; P4 per activity; Citizen Strike S1; save-half net worth; bonus payouts in rates; island contents | As findings_a1.md Optional | Mostly taken in v2; bonus payouts to Gates 10, 46 |
+| XF-285 | Gate 4, a2 (R-1) | Required (medium) | The Gavel and resale farm money; no-cash prizes sellable; two car prices; SB-040 full set; heist provenance; self-bets | As findings_a2.md R-1 | Closed by attempt 3, except what became a3 R-2 and R-3 (XF-307, XF-308) |
+| XF-286 | Gate 4, a2 (R-2) | Required (medium) | Dirty cash becomes clean outside the fronts (dealers, The Gavel, cage bets, hull claims, deeds by force, F088) | As findings_a2.md R-2 | Mostly closed by attempt 3; the rest became a3 R-1 (XF-306) |
+| XF-287 | Gate 4, a2 (M-1) | Minor (small) | Alibi laundry from hour one vs E-rank start | As findings_a2.md M-1 | Fixed in Gate 4 v3 |
+| XF-288 | Gate 4, a2 (M-2) | Minor (small) | MI-105 fly-out vs I10 | As findings_a2.md M-2 | Fixed in Gate 4 v3 |
+| XF-289 | Gate 4, a2 (M-3) | Minor (small) | L's Fix lines (MI-116, MI-113, MI-131) | As findings_a2.md M-3 | Fixed in Gate 4 v3 |
+| XF-290 | Gate 4, a2 (M-4) | Minor (small) | Clean-only prices missing from B's list | As findings_a2.md M-4 | Fixed in Gate 4 v3 |
+| XF-291 | Gate 4, a2 (M-5) | Minor (small) | Shot-caller repeats C.2 rank 7 | As findings_a2.md M-5 | Fixed in Gate 4 v3 |
+| XF-292 | Gate 4, a2 (M-6) | Minor (small) | Gate pointers | As findings_a2.md M-6 | Fixed in Gate 4 v3 |
+| XF-293 | Gate 4, a2 (M-7) | Minor (small) | F065 cites I13; I2 title clash | As findings_a2.md M-7 | Fixed in Gate 4 v3 |
+| XF-294 | Gate 4, a2 (M-8) | Minor (small) | Clean Money Road wording | As findings_a2.md M-8 | Fixed in Gate 4 v3 |
+| XF-295 | Gate 4, a2 (M-9) | Minor (small) | Raid loot, tribute cash type | As findings_a2.md M-9 | Fixed in Gate 4 v3 |
+| XF-296 | Gate 4, a2 (M-10) | Minor (small) | A05 conservative | As findings_a2.md M-10 | Fixed in Gate 4 v3 |
+| XF-297 | Gate 4, a2 (M-11) | Minor (small) | J10 vs MI-175 | As findings_a2.md M-11 | Fixed in Gate 4 v3 |
+| XF-298 | Gate 4, a2 (M-12) | Minor (small) | E3 Presence week is SB-047's mechanic | As findings_a2.md M-12 | Fixed in Gate 4 v3 |
+| XF-299 | Gate 4, a2 (M-13) | Minor (small) | NPC champion revenge | As findings_a2.md M-13 | Fixed in Gate 4 v3 |
+| XF-300 | Gate 4, a2 (M-14) | Minor (small) | Pending renames not marked | As findings_a2.md M-14 | Fixed in Gate 4 v3 |
+| XF-301 | Gate 4, a2 (M-15) | Minor (small) | GDD s8 figures missing | As findings_a2.md M-15 | Fixed in Gate 4 v3 |
+| XF-302 | Gate 4, a2 (M-16) | Minor (small) | H omits blood-tax, collectables | As findings_a2.md M-16 | Fixed in Gate 4 v3 |
+| XF-303 | Gate 4, a2 (M-17) | Minor (small) | DOC-04 19.4 rows not cited | As findings_a2.md M-17 | Open: Gate 4's later version or Gate 92 cites DOC-04 19.4 rows 17, 47, 51, 53, 116 and the rest |
+| XF-304 | Gate 4, a2 (M-18) | Minor (small) | Islands' fronts undefined | As findings_a2.md M-18 | Fixed in Gate 4 v3 |
+| XF-305 | Gate 4, a2 (Optional) | Minor (small) | Show-off column; sculpt clears nothing; cheapest route first; street label front; map MD-09, MD-12, MD-13 | As findings_a2.md Optional | O-3, O-4 taken in v3; O-1, O-2, O-5 to Gates 33, 87, 92 |
+| XF-306 | Gate 4, a3 (R-1) | Required (medium) | Spend given back in clean payouts (buy-ins, taxidermy, label runs, Lost Lode works) turns dirty cash clean | As findings_a3.md R-1 | Fixed in Gate 4 v4; closed by attempt 4 (PASS) |
+| XF-307 | Gate 4, a3 (R-2) | Required (medium) | Store-new 70% cap vs the resale floor and A16; supersessions unmarked | As findings_a3.md R-2 | Fixed in Gate 4 v4; closed by attempt 4 (PASS) |
+| XF-308 | Gate 4, a3 (R-3) | Required (medium) | I1, I14 vs MI-091 and MI-116, no conflict entry | As findings_a3.md R-3 | Fixed in Gate 4 v4 (XC-05, XC-06); closed by attempt 4 (PASS) |
+| XF-309 | Gate 4, a3 (M-1) | Minor (small) | Non-car craft resale and chop rule | As findings_a3.md M-1 | Fixed in Gate 4 v4 |
+| XF-310 | Gate 4, a3 (M-2) | Minor (small) | Blood-tax is the Welcher penalty | As findings_a3.md M-2 | Fixed in Gate 4 v4 |
+| XF-311 | Gate 4, a3 (M-3) | Minor (small) | J10 recurrence; owner column | As findings_a3.md M-3 | Fixed in Gate 4 v4 |
+| XF-312 | Gate 4, a3 (M-4) | Minor (small) | OQ-115 islands not recorded | As findings_a3.md M-4 | Fixed in Gate 4 v4 |
+| XF-313 | Gate 4, a3 (M-5) | Minor (small) | Samoa Shredder vs ED-045 | As findings_a3.md M-5 | Fixed in Gate 4 v4 |
+| XF-314 | Gate 4, a3 (M-6) | Minor (small) | Workbook island fronts; rounding | As findings_a3.md M-6 | Fixed in Gate 4 v4 |
+| XF-315 | Gate 4, a3 (M-7) | Minor (small) | F060, F075 payout marks | As findings_a3.md M-7 | Fixed in Gate 4 v4 |
+| XF-316 | Gate 4, a3 (M-8) | Minor (small) | Street-night champion car unsellable | As findings_a3.md M-8 | Fixed in Gate 4 v4 |
+| XF-317 | Gate 4, a3 (M-9) | Minor (small) | Mixed-cash rule | As findings_a3.md M-9 | Fixed in Gate 4 v4 |
+| XF-318 | Gate 4, a3 (M-10) | Minor (small) | SB-009 meds in J8 | As findings_a3.md M-10 | Fixed in Gate 4 v4 |
+| XF-319 | Gate 4, a3 (M-11) | Minor (small) | Store-new watches and chains clean | As findings_a3.md M-11 | Fixed in Gate 4 v4 |
+| XF-320 | Gate 4, a3 (M-12) | Minor (small) | Label capacity rise | As findings_a3.md M-12 | Fixed in Gate 4 v4 |
+| XF-321 | Gate 4, a3 (M-13) | Minor (small) | Lot count printed as $5 | As findings_a3.md M-13 | Fixed in Gate 4 v4 |
+| XF-322 | Gate 4, a3 (Optional) | Minor (small) | Forced plots and fronts; appraisals; starting kit | As findings_a3.md Optional | Taken in v4 |
+| XF-323 | Gate 4, a4 (M-1) | Minor (small) | SB-004 provenance 20x and SB-042 Gavel wash unmarked; SB-041 10x, SB-038 tenth unlisted (Gates 25, 83) | As findings_a4.md M-1 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-324 | Gate 4, a4 (M-2) | Minor (small) | No secondhand price floor; MI-141 loans dirty (Gates 82, 83) | As findings_a4.md M-2 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-325 | Gate 4, a4 (M-3) | Minor (small) | Gavel cups and champion cars inside A06 to A10 rates | As findings_a4.md M-3 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-326 | Gate 4, a4 (M-4) | Minor (small) | Gavel lots above whale budget; reserves; crew-won cups | As findings_a4.md M-4 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-327 | Gate 4, a4 (M-5) | Minor (small) | MI-091 5% certification fee (clean); Assay Office label | As findings_a4.md M-5 | Fee and label set in Gate 5 v2 (T10); Gate 4's text corrected after 100% |
+| XF-328 | Gate 4, a4 (M-6) | Minor (small) | F063, F058 pay dirty; finals tier (Gate 58) | As findings_a4.md M-6 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-329 | Gate 4, a4 (M-7) | Minor (small) | Two-player edges: sanctioned car stakes clean; transfers arrive dirty (Gate 9) | As findings_a4.md M-7 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-330 | Gate 4, a4 (M-8) | Minor (small) | Default: any unlisted payout pays dirty | As findings_a4.md M-8 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-331 | Gate 4, a4 (M-9) | Minor (small) | J8 omissions (SB-020, SB-038, SB-044, SB-027, C.14) | As findings_a4.md M-9 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-332 | Gate 4, a4 (M-10) | Minor (small) | Cradle Carnage buy-in band (Gate 66) | As findings_a4.md M-10 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-333 | Gate 4, a4 (M-11) | Minor (small) | Unrated activities; A17's big buy is the works | As findings_a4.md M-11 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-334 | Gate 4, a4 (M-12) | Minor (small) | Cross-references (F066, F067, K heading, order, F009 vs F109) | As findings_a4.md M-12 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-335 | Gate 4, a4 (M-13) | Minor (small) | Sealed pulls vs one exception; card buyer (Gate 83) | As findings_a4.md M-13 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-336 | Gate 4, a4 (M-14) | Minor (small) | F135 merged band | As findings_a4.md M-14 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-337 | Gate 4, a4 (M-15) | Minor (small) | Record-fish mount price (Gates 47, 51, 53) | As findings_a4.md M-15 | Open: fix after 100% or at the named gate; Gate 92 re-checks |
+| XF-338 | Gate 5, a1 (R-1) | Required (medium) | MI-199 not carried | As findings_a1.md R-1 | Fixed in Gate 5 v2; closed by attempt 2 |
+| XF-339 | Gate 5, a1 (R-2) | Required (medium) | Presence boosts vs Gate 4 E3, SB-043, SB-048 | As findings_a1.md R-2 | Fixed in Gate 5 v2; closed by attempt 2 |
+| XF-340 | Gate 5, a1 (R-3) | Required (medium) | Robbed store memory resets, vs C.13 | As findings_a1.md R-3 | Fixed in Gate 5 v2; closed by attempt 2 |
+| XF-341 | Gate 5, a1 (R-4) | Required (medium) | Notoriety not one count | As findings_a1.md R-4 | Fixed in Gate 5 v2; closed by attempt 2 |
+| XF-342 | Gate 5, a1 (R-5) | Required (medium) | One-act rule broken by C and E | As findings_a1.md R-5 | Fixed in Gate 5 v2; not closed by attempt 2 (XF-365); fixed in v3 |
+| XF-343 | Gate 5, a1 (R-6) | Required (medium) | C.3 Empire rank missing | As findings_a1.md R-6 | Fixed in Gate 5 v2; closed by attempt 2 |
+| XF-344 | Gate 5, a1 (M-1) | Minor (small) | See findings_a1.md M-1 | As findings_a1.md M-1 | Fixed in Gate 5 v2 |
+| XF-345 | Gate 5, a1 (M-2) | Minor (small) | See findings_a1.md M-2 | As findings_a1.md M-2 | Fixed in Gate 5 v2 |
+| XF-346 | Gate 5, a1 (M-3) | Minor (small) | See findings_a1.md M-3 | As findings_a1.md M-3 | Fixed in Gate 5 v2 |
+| XF-347 | Gate 5, a1 (M-4) | Minor (small) | See findings_a1.md M-4 | As findings_a1.md M-4 | Fixed in Gate 5 v2 |
+| XF-348 | Gate 5, a1 (M-5) | Minor (small) | See findings_a1.md M-5 | As findings_a1.md M-5 | Fixed in Gate 5 v2 |
+| XF-349 | Gate 5, a1 (M-6) | Minor (small) | See findings_a1.md M-6 | As findings_a1.md M-6 | Fixed in Gate 5 v2 |
+| XF-350 | Gate 5, a1 (M-7) | Minor (small) | See findings_a1.md M-7 | As findings_a1.md M-7 | Fixed in Gate 5 v2 |
+| XF-351 | Gate 5, a1 (M-8) | Minor (small) | See findings_a1.md M-8 | As findings_a1.md M-8 | Fixed in Gate 5 v2 |
+| XF-352 | Gate 5, a1 (M-9) | Minor (small) | See findings_a1.md M-9 | As findings_a1.md M-9 | Fixed in Gate 5 v2 |
+| XF-353 | Gate 5, a1 (M-10) | Minor (small) | See findings_a1.md M-10 | As findings_a1.md M-10 | Fixed in Gate 5 v2 |
+| XF-354 | Gate 5, a1 (M-11) | Minor (small) | See findings_a1.md M-11 | As findings_a1.md M-11 | Fixed in Gate 5 v2 |
+| XF-355 | Gate 5, a1 (M-12) | Minor (small) | See findings_a1.md M-12 | As findings_a1.md M-12 | Fixed in Gate 5 v2 |
+| XF-356 | Gate 5, a1 (M-13) | Minor (small) | See findings_a1.md M-13 | As findings_a1.md M-13 | Fixed in Gate 5 v2 |
+| XF-357 | Gate 5, a1 (M-14) | Minor (small) | See findings_a1.md M-14 | As findings_a1.md M-14 | Fixed in Gate 5 v2 |
+| XF-358 | Gate 5, a1 (M-15) | Minor (small) | See findings_a1.md M-15 | As findings_a1.md M-15 | Fixed in Gate 5 v2 |
+| XF-359 | Gate 5, a1 (M-16) | Minor (small) | See findings_a1.md M-16 | As findings_a1.md M-16 | Fixed in Gate 5 v2 |
+| XF-360 | Gate 5, a1 (M-17) | Minor (small) | See findings_a1.md M-17 | As findings_a1.md M-17 | Open: remaining DOC-04 19.4 rows (with XF-303) |
+| XF-361 | Gate 5, a1 (M-18) | Minor (small) | See findings_a1.md M-18 | As findings_a1.md M-18 | Fixed in Gate 5 v2 |
+| XF-362 | Gate 5, a1 (M-19) | Minor (small) | See findings_a1.md M-19 | As findings_a1.md M-19 | Fixed in Gate 5 v2 |
+| XF-363 | Gate 5, a1 (M-20) | Minor (small) | See findings_a1.md M-20 | As findings_a1.md M-20 | Fixed in Gate 5 v2 |
+| XF-364 | Gate 5, a1 (Optional) | Minor (small) | O-1 to O-6 | As findings_a1.md | Taken in v2 |
+| XF-365 | Gate 5, a2 (R-1) | Required (medium) | One-act rule: store routes and trade feats on contracts; Pull-A-Part sale | As findings_a2.md R-1 | Fixed in Gate 5 v3; closed by attempt 3 |
+| XF-366 | Gate 5, a2 (R-2) | Required (medium) | T16 clean-deed count breaks Gate 4's path | As findings_a2.md R-2 | Fixed in Gate 5 v3; closed by attempt 3 |
+| XF-367 | Gate 5, a2 (M-1) | Minor (small) | See findings_a2.md M-1 | As findings_a2.md M-1 | Fixed in Gate 5 v3 |
+| XF-368 | Gate 5, a2 (M-2) | Minor (small) | See findings_a2.md M-2 | As findings_a2.md M-2 | Fixed in Gate 5 v3 |
+| XF-369 | Gate 5, a2 (M-3) | Minor (small) | See findings_a2.md M-3 | As findings_a2.md M-3 | Fixed in Gate 5 v3 |
+| XF-370 | Gate 5, a2 (M-4) | Minor (small) | See findings_a2.md M-4 | As findings_a2.md M-4 | Fixed in Gate 5 v3 |
+| XF-371 | Gate 5, a2 (M-5) | Minor (small) | See findings_a2.md M-5 | As findings_a2.md M-5 | Fixed in Gate 5 v3 |
+| XF-372 | Gate 5, a2 (M-6) | Minor (small) | See findings_a2.md M-6 | As findings_a2.md M-6 | Fixed in Gate 5 v3 |
+| XF-373 | Gate 5, a2 (M-7) | Minor (small) | See findings_a2.md M-7 | As findings_a2.md M-7 | Fixed in Gate 5 v3 |
+| XF-374 | Gate 5, a2 (M-8) | Minor (small) | See findings_a2.md M-8 | As findings_a2.md M-8 | Fixed in Gate 5 v3 |
+| XF-375 | Gate 5, a2 (M-9) | Minor (small) | See findings_a2.md M-9 | As findings_a2.md M-9 | Fixed in Gate 5 v3 |
+| XF-376 | Gate 5, a2 (M-10) | Minor (small) | See findings_a2.md M-10 | As findings_a2.md M-10 | Fixed in Gate 5 v3 |
+| XF-377 | Gate 5, a2 (M-11) | Minor (small) | See findings_a2.md M-11 | As findings_a2.md M-11 | Fixed in Gate 5 v3 |
+| XF-378 | Gate 5, a2 (M-12) | Minor (small) | See findings_a2.md M-12 | As findings_a2.md M-12 | Fixed in Gate 5 v3 |
+| XF-379 | Gate 5, a2 (M-13) | Minor (small) | See findings_a2.md M-13 | As findings_a2.md M-13 | Fixed in Gate 5 v3 |
+| XF-380 | Gate 5, a2 (M-14) | Minor (small) | See findings_a2.md M-14 | As findings_a2.md M-14 | Fixed in Gate 5 v3 |
+| XF-381 | Gate 5, a2 (M-15) | Minor (small) | See findings_a2.md M-15 | As findings_a2.md M-15 | Fixed in Gate 5 v3 |
+| XF-382 | Gate 5, a2 (Optional) | Minor (small) | O-1 to O-5 | As findings_a2.md | Taken in v3 |
+| XF-383 | Gate 5, a3 (R-1) | Required (medium) | SB-030 maker loyalty unplaced | As findings_a3.md R-1 | Fixed in Gate 5 v4 (T17); closed by attempt 4 (PASS) |
+| XF-384 | Gate 5, a3 (M-1) | Minor (small) | See findings_a3.md M-1 | As findings_a3.md M-1 | Fixed in Gate 5 v4 |
+| XF-385 | Gate 5, a3 (M-2) | Minor (small) | See findings_a3.md M-2 | As findings_a3.md M-2 | Fixed in Gate 5 v4 |
+| XF-386 | Gate 5, a3 (M-3) | Minor (small) | See findings_a3.md M-3 | As findings_a3.md M-3 | Fixed in Gate 5 v4 |
+| XF-387 | Gate 5, a3 (M-4) | Minor (small) | See findings_a3.md M-4 | As findings_a3.md M-4 | Fixed in Gate 5 v4 |
+| XF-388 | Gate 5, a3 (M-5) | Minor (small) | See findings_a3.md M-5 | As findings_a3.md M-5 | Fixed in Gate 5 v4 |
+| XF-389 | Gate 5, a3 (M-6) | Minor (small) | See findings_a3.md M-6 | As findings_a3.md M-6 | Fixed in Gate 5 v4 |
+| XF-390 | Gate 5, a3 (M-7) | Minor (small) | See findings_a3.md M-7 | As findings_a3.md M-7 | Fixed in Gate 5 v4 |
+| XF-391 | Gate 5, a3 (M-8) | Minor (small) | See findings_a3.md M-8 | As findings_a3.md M-8 | Fixed in Gate 5 v4 |
+| XF-392 | Gate 5, a3 (M-9) | Minor (small) | See findings_a3.md M-9 | As findings_a3.md M-9 | Fixed in Gate 5 v4 |
+| XF-393 | Gate 5, a3 (M-10) | Minor (small) | See findings_a3.md M-10 | As findings_a3.md M-10 | Fixed in Gate 5 v4 |
+| XF-394 | Gate 5, a3 (Optional) | Minor (small) | O-1 to O-3 | As findings_a3.md | O-2 taken; O-1, O-3 to Gates 84, 87 |
+| XF-395 | Gate 5, a4 (M-1) | Minor (small) | Gate 3's replaced store names and Polaroid (swapped after the pass) | As findings_a4.md M-1 | Fixed after the pass |
+| XF-396 | Gate 5, a4 (M-2) | Minor (small) | T17 one-act corner cases (sponsor duel on a maker's build; leader row; test-driver row) | As findings_a4.md M-2 | Open: fix after 100% or at the named gate |
+| XF-397 | Gate 5, a4 (M-3) | Minor (small) | T17 bounds (discount 15%, free-parts allotment, three prototypes, prerequisite, 'mostly') (Gate 65) | As findings_a4.md M-3 | Open: fix after 100% or at the named gate |
+| XF-398 | Gate 5, a4 (M-4) | Minor (small) | T17 robbery terms, E row, F and G | As findings_a4.md M-4 | Open: fix after 100% or at the named gate |
+| XF-399 | Gate 5, a4 (M-5) | Minor (small) | T16 thresholds trap cheap-plot buyers (Gate 89) | As findings_a4.md M-5 | Open: fix after 100% or at the named gate |
+| XF-400 | Gate 5, a4 (M-6) | Minor (small) | G's T5 row (Family vs Regular hours) | As findings_a4.md M-6 | Open: fix after 100% or at the named gate |
+| XF-401 | Gate 5, a4 (M-7) | Minor (small) | E missing T1, T2, T12 links | As findings_a4.md M-7 | Open: fix after 100% or at the named gate |
+| XF-402 | Gate 5, a4 (M-8) | Minor (small) | SB-020 gang Rep cost; Servo Saints vs Bolt Club | As findings_a4.md M-8 | Open: fix after 100% or at the named gate |
+| XF-403 | Gate 5, a4 (M-9) | Minor (small) | H omits SB-030; K's ED range | As findings_a4.md M-9 | Open: fix after 100% or at the named gate |
+| XF-404 | Gate 5, a4 (Optional) | Minor (small) | O-1 to O-4 | As findings_a4.md | O-1 taken; others to Gates 65, 74 |
+| XF-405 | Gate 6, a1 (M-1) | Minor (small) | H's mid row KR is 60, not 50 | As findings_a1.md M-1 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-406 | Gate 6, a1 (M-2) | Minor (small) | 1.7% called never; state residual and best-of-5 | As findings_a1.md M-2 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-407 | Gate 6, a1 (M-3) | Minor (small) | Skill scale vs fixed AI skill; Frame-Perfect bosses | As findings_a1.md M-3 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-408 | Gate 6, a1 (M-4) | Minor (small) | Wear subtracted twice | As findings_a1.md M-4 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-409 | Gate 6, a1 (M-5) | Minor (small) | Darts has three ratings | As findings_a1.md M-5 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-410 | Gate 6, a1 (M-6) | Minor (small) | 40% spread floor excludes shoe slot and dance outfit | As findings_a1.md M-6 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-411 | Gate 6, a1 (M-7) | Minor (small) | Labels and cross-references | As findings_a1.md M-7 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-412 | Gate 6, a1 (M-8) | Minor (small) | XG-119 gear gate unstated | As findings_a1.md M-8 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-413 | Gate 6, a1 (M-9) | Minor (small) | No self-check record | As findings_a1.md M-9 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-414 | Gate 6, a1 (M-10) | Minor (small) | No DOC-04 19.4 rows or eras | As findings_a1.md M-10 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-415 | Gate 6, a1 (M-11) | Minor (small) | Income unchanged claim not shown (wear costs) | As findings_a1.md M-11 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-416 | Gate 6, a1 (M-12) | Minor (small) | Tuition and conditioning session undefined | As findings_a1.md M-12 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-417 | Gate 6, a1 (M-13) | Minor (small) | Nerve gear and factory-set bonus outside PI | As findings_a1.md M-13 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-418 | Gate 6, a1 (M-14) | Minor (small) | ED-011 and MI-075 Fix for Troop 66 | As findings_a1.md M-14 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-419 | Gate 6, a1 (M-15) | Minor (small) | Haul rig ladder; consumables tier | As findings_a1.md M-15 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-420 | Gate 6, a1 (M-16) | Minor (small) | MI-075 skins given stats vs Gate 25 (5) | As findings_a1.md M-16 | Open: fix in version 2 where cheap, else after 100% or at the named gate |
+| XF-421 | Gate 6, a1 (Optional) | Minor (small) | O-1 to O-12 | As findings_a1.md | Open |
+| XF-422 | Gate 6, a2 (M-1) | Minor (small) | Citizen Strike chrome slot; chrome torso and arms | As findings_a2.md M-1 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-423 | Gate 6, a2 (M-2) | Minor (small) | On-foot Smelter Pit chrome bouts (Gate 67) | As findings_a2.md M-2 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-424 | Gate 6, a2 (M-3) | Minor (small) | 25% bands past Gate 4 rows | As findings_a2.md M-3 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-425 | Gate 6, a2 (M-4) | Minor (small) | Sticker hp to points | As findings_a2.md M-4 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-426 | Gate 6, a2 (M-5) | Minor (small) | Racing base-cap mechanism; C.11 class check; PI-999 readout | As findings_a2.md M-5 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-427 | Gate 6, a2 (M-6) | Minor (small) | Flat car-part ladder reason | As findings_a2.md M-6 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-428 | Gate 6, a2 (M-7) | Minor (small) | Granny draft's three tricks | As findings_a2.md M-7 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-429 | Gate 6, a2 (M-8) | Minor (small) | Shoe-Shine Throne on competition shoes | As findings_a2.md M-8 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-430 | Gate 6, a2 (M-9) | Minor (small) | Veto fallback allows farming | As findings_a2.md M-9 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-431 | Gate 6, a2 (M-10) | Minor (small) | Wording: C.4, E, boss base, 99-OVR | As findings_a2.md M-10 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-432 | Gate 6, a2 (M-11) | Minor (small) | Missing one-point definitions; rig base; D.2 KR; ammo racks | As findings_a2.md M-11 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-433 | Gate 6, a2 (M-12) | Minor (small) | Unspent Citizen Strike charges | As findings_a2.md M-12 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-434 | Gate 6, a2 (M-13) | Minor (small) | SB-036 maker stat roles on competition models | As findings_a2.md M-13 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-435 | Gate 6, a2 (M-14) | Minor (small) | MI-085 tiers to bands | As findings_a2.md M-14 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-436 | Gate 6, a2 (M-15) | Minor (small) | Stale ED-114, ED-115; Era sentence | As findings_a2.md M-15 | Open: fix in version 3 where cheap, else at the named gate |
+| XF-437 | Gate 6, a2 (Optional) | Minor (small) | O-1 to O-5 | As findings_a2.md | Open |
+| XF-438 | Gate 6, a3 (M-1) | Minor (small) | Trick-item pricing rule across families | As findings_a3.md M-1 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-439 | Gate 6, a3 (M-2) | Minor (small) | A10 missing from Gate 92 wear check | As findings_a3.md M-2 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-440 | Gate 6, a3 (M-3) | Minor (small) | D.3 Throne clause on competition shoes | As findings_a3.md M-3 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-441 | Gate 6, a3 (M-4) | Minor (small) | Chrome slot names; arm-pair price; safari chrome price | As findings_a3.md M-4 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-442 | Gate 6, a3 (M-5) | Minor (small) | Clipping at single-price rows; F050 | As findings_a3.md M-5 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-443 | Gate 6, a3 (M-6) | Minor (small) | Clutch outside d | As findings_a3.md M-6 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-444 | Gate 6, a3 (M-7) | Minor (small) | F's 98 in 100 for bots and Death Race | As findings_a3.md M-7 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-445 | Gate 6, a3 (M-8) | Minor (small) | H Granny trick; mid kit price | As findings_a3.md M-8 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-446 | Gate 6, a3 (M-9) | Minor (small) | 'the mean' vs weighted mean in D.1, D.3, D.9 | As findings_a3.md M-9 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-447 | Gate 6, a3 (M-10) | Minor (small) | F006 narrowed without record | As findings_a3.md M-10 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-448 | Gate 6, a3 (M-11) | Minor (small) | Nerve penalty only in street duels | As findings_a3.md M-11 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-449 | Gate 6, a3 (M-12) | Minor (small) | Open Tier 99-rated display (Gate 58) | As findings_a3.md M-12 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-450 | Gate 6, a3 (M-13) | Minor (small) | Cradle Carnage specials under trick rule | As findings_a3.md M-13 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-451 | Gate 6, a3 (M-14) | Minor (small) | S-rank gear place in G | As findings_a3.md M-14 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-452 | Gate 6, a3 (M-15) | Minor (small) | Tier IV KR: hunter or mech | As findings_a3.md M-15 | Open: fix in version 4 where cheap, else at the named gate |
+| XF-453 | Gate 6, a3 (Optional) | Minor (small) | O-1 to O-3 | As findings_a3.md | Open |
+| XF-454 | Gate 6, a4 (R-1) | Major | Racing result bounded only in launch formats | As findings_a4.md R-1 | Fixed in v5: fade from the line in every format, nursing in the skill sum, Kings and Stalker carry one trick, F per format |
+| XF-455 | Gate 6, a4 (R-2) | Major | Troop 66 "kit or skin" blocks the van pink slip | As findings_a4.md R-2 | Fixed in v5: skins only; van won by pink slip under ED-011 |
+| XF-456 | Gate 6, a4 (M-1) | Minor (small) | Build weights missing | As findings_a4.md M-1 | Fixed in v5 (D.1) |
+| XF-457 | Gate 6, a4 (M-2) | Minor (small) | D.2 "half weight" | As findings_a4.md M-2 | Fixed in v5 (D.2) |
+| XF-458 | Gate 6, a4 (M-3) | Minor (small) | Off-street chassis not on street scale | As findings_a4.md M-3 | Fixed in v5 in part; Gates 63 and 66 measure them |
+| XF-459 | Gate 6, a4 (M-4) | Minor (small) | Car-part ladder label | As findings_a4.md M-4 | Fixed in v5 (G) |
+| XF-460 | Gate 6, a4 (M-5) | Minor (small) | B, ED-129, G wording vs racing | As findings_a4.md M-5 | Fixed in v5 |
+| XF-461 | Gate 6, a4 (M-6) | Minor (small) | E charge figure | As findings_a4.md M-6 | Fixed in v5 (E) |
+| XF-462 | Gate 6, a4 (M-7) | Minor (small) | Night Stalker outside rule 4 and trick rule | As findings_a4.md M-7 | Fixed in v5 (D.1, ED-131) |
+| XF-463 | Gate 6, a4 (M-8) | Minor (small) | Nerve seat and Durability effect in racing | As findings_a4.md M-8 | Open: Gate 63 (C.9 roll cages) |
+| XF-464 | Gate 6, a4 (M-9) | Minor (small) | Drag figure; JDM-14 reading; hypercars label | As findings_a4.md M-9 | Fixed in v5; JDM-14 for Gate 61 |
+| XF-465 | Gate 6, a4 (M-10) | Minor (small) | Section I Gate 63 and 64 rows | As findings_a4.md M-10 | Fixed in v5 (I) |
+| XF-466 | Gate 6, a4 (M-11) | Minor (small) | Veto fallback for racing | As findings_a4.md M-11 | Fixed in v5 (F) |
+| XF-467 | Gate 6, a4 (Optional) | Minor (small) | O-1 per-race pink-slip target or rematch (Gate 62); O-2 Speed class under C2.3; O-3 Sawbones hidden grade | As findings_a4.md Optional | Open |
+| XF-468 | Gate 6, a5 (R-1) | Major | Street trick not counted in the 170-Speed refusal: gap 4 | As findings_a5.md R-1 | Fixed in v6: street Speed (Speed plus 170 for a trick, both sides) |
+| XF-469 | Gate 6, a5 (M-1) | Minor (small) | B trick sentence vs C.6 | As findings_a5.md M-1 | Fixed in v6 |
+| XF-470 | Gate 6, a5 (M-2) | Minor (small) | Death Race in-bracket gap about 3 | As findings_a5.md M-2 | Fixed in v6: classes, own-Build fade, each half checked |
+| XF-471 | Gate 6, a5 (M-3) | Minor (small) | "DANGER TO MANIFOLD" vs ED-058 | As findings_a5.md M-3 | Fixed in v6 |
+| XF-472 | Gate 6, a5 (M-4) | Minor (small) | C.1 buy-in column vs F020, F039, sanctioned racing | As findings_a5.md M-4 | Open: a game's own Gate 4 row governs (Gates 62, 66, 71, 92) |
+| XF-473 | Gate 6, a5 (M-5) | Minor (small) | Team aggregation in d | As findings_a5.md M-5 | Open: Gate 55 (members' mean) |
+| XF-474 | Gate 6, a5 (M-6) | Minor (small) | $2.95M vs $2.7M | As findings_a5.md M-6 | Fixed in v6 |
+| XF-475 | Gate 6, a5 (M-7) | Minor (small) | 99-OVR at base 9 | As findings_a5.md M-7 | Open: with XF-449, Gate 58 |
+| XF-476 | Gate 6, a5 (M-8) | Minor (small) | F090 per style vs graded tuition slot | As findings_a5.md M-8 | Open: Gate 70 |
+| XF-477 | Gate 6, a5 (Optional) | Minor (small) | O-1 to O-3 | As findings_a5.md Optional | O-1 used as the R-1 fix (not a ledger item); O-2, O-3 taken in v6 |
+| XF-478 | Gate 6, a6 (R-1) | Major | Flat 170 for any trick: street gap 4 − w | As findings_a6.md R-1 | Fixed in v7: 85 Speed per point of stated worth, both sides |
+| XF-479 | Gate 6, a6 (R-2) | Major | Death Race trick on one half nets +1: gap 3 | As findings_a6.md R-2 | Fixed in v7: trick counts on both halves |
+| XF-480 | Gate 6, a6 (M-1) | Minor (small) | SB-020 chemistry hand-off from Gate 5 | As findings_a6.md M-1 | Fixed in v7 (skill layer; Gate 57) |
+| XF-481 | Gate 6, a6 (M-2) | Minor (small) | Rule 4 ceiling 1,680; the Beak | As findings_a6.md M-2 | Fixed in v7; Beak check for Gate 63 |
+| XF-482 | Gate 6, a6 (M-3) | Minor (small) | Granny 3.1% is a floor | As findings_a6.md M-3 | Fixed in v7 |
+| XF-483 | Gate 6, a6 (M-4) | Minor (small) | ED-124 "frame" | As findings_a6.md M-4 | Fixed in v7 |
+| XF-484 | Gate 6, a6 (M-5) | Minor (small) | Host price bands touch at $11.25M | As findings_a6.md M-5 | Fixed in v7 |
+| XF-485 | Gate 6, a6 (M-6) | Minor (small) | Boat and air circuits unnamed | As findings_a6.md M-6 | Fixed in v7 |
+| XF-486 | Gate 6, a6 (M-7) | Minor (small) | O-1 listed twice | As findings_a6.md M-7 | Fixed in v7 |
+| XF-487 | Gate 6, a6 (Optional) | Minor (small) | O-1 to O-5 | As findings_a6.md Optional | O-1, O-4 taken in v7; O-2, O-3 (Gate 61), O-5 (catalogue gates) open |
+| XF-488 | Gate 6, a7 (M-1) | Minor (small) | Trick wording: "equal to" vs flat 20 KR; ED-123 stale; old header notes | As findings_a7.md M-1 | Open: next Gate 6 touch or Gate 12 |
+| XF-489 | Gate 6, a7 (M-2) | Minor (small) | Rule 4 fallback vs Kings at Build 100; Build-80 floor | As findings_a7.md M-2 | Open: Gates 61 and 63 |
+| XF-490 | Gate 6, a7 (M-3) | Minor (small) | C.1 buy-in column vs F020 and F039 (with XF-472) | As findings_a7.md M-3 | Open: a game's own Gate 4 row governs (Gates 62, 66, 71, 92) |
+| XF-491 | Gate 6, a7 (M-4) | Minor (small) | Chemistry: no I row for Gate 57; Gate 5 H says stats | As findings_a7.md M-4 | Open: Gates 57 and 12 |
+| XF-492 | Gate 6, a7 (Optional) | Minor (small) | O-1 leans (with XF-487); O-2 cookie van not on roster (Gates 61, 63); O-3 bribes and ad hosts in field 15 (Gates 58, 71); O-4 spike strips (Gate 61); O-5 the Beak fallback (Gate 63) | As findings_a7.md Optional | Open |
+| XF-493 | Gate 7, a1 (R-1) | Major | MI-178 The Occupants not carried | As findings_a1.md R-1 | Fixed in v2 (C7) |
+| XF-494 | Gate 7, a1 (R-2) | Major | Level curve vs Gate 6 E sessions; no units for safari, duelling, D.10 | As findings_a1.md R-2 | Fixed in v2 (B1) |
+| XF-495 | Gate 7, a1 (R-3) | Major | Injury term on ratings Gate 6 lacks; reach unstated | As findings_a1.md R-3 | Fixed in v2 (B3) |
+| XF-496 | Gate 7, a1 (R-4) | Major | Followers miss C.1 costs and F047; inner model two ways; lapse rule | As findings_a1.md R-4 | Fixed in v2 (C5; story thread answer) |
+| XF-497 | Gate 7, a1 (R-5) | Major | XQ-26 premise contradicted by DOC-04 s16 | As findings_a1.md R-5 | Fixed in v2 (A); XQ-26 reopened |
+| XF-498 | Gate 7, a1 (M-1) | Minor (small) | As findings_a1.md | As findings_a1.md M-1 | Fixed in v2 |
+| XF-499 | Gate 7, a1 (M-2) | Minor (small) | As findings_a1.md | As findings_a1.md M-2 | Fixed in v2 |
+| XF-500 | Gate 7, a1 (M-3) | Minor (small) | As findings_a1.md | As findings_a1.md M-3 | Fixed in v2 |
+| XF-501 | Gate 7, a1 (M-4) | Minor (small) | As findings_a1.md | As findings_a1.md M-4 | Fixed in v2 |
+| XF-502 | Gate 7, a1 (M-5) | Minor (small) | As findings_a1.md | As findings_a1.md M-5 | Fixed in v2 |
+| XF-503 | Gate 7, a1 (M-6) | Minor (small) | As findings_a1.md | As findings_a1.md M-6 | Fixed in v2 |
+| XF-504 | Gate 7, a1 (M-7) | Minor (small) | As findings_a1.md | As findings_a1.md M-7 | Fixed in v2 |
+| XF-505 | Gate 7, a1 (M-8) | Minor (small) | As findings_a1.md | As findings_a1.md M-8 | Fixed in v2 |
+| XF-506 | Gate 7, a1 (M-9) | Minor (small) | As findings_a1.md | As findings_a1.md M-9 | Fixed in v2 |
+| XF-507 | Gate 7, a1 (M-10) | Minor (small) | As findings_a1.md | As findings_a1.md M-10 | Fixed in v2 |
+| XF-508 | Gate 7, a1 (M-11) | Minor (small) | As findings_a1.md | As findings_a1.md M-11 | Fixed in v2 |
+| XF-509 | Gate 7, a1 (M-12) | Minor (small) | As findings_a1.md | As findings_a1.md M-12 | Fixed in v2 |
+| XF-510 | Gate 7, a1 (M-13) | Minor (small) | As findings_a1.md | As findings_a1.md M-13 | Fixed in v2 |
+| XF-511 | Gate 7, a1 (M-14) | Minor (small) | As findings_a1.md | As findings_a1.md M-14 | Fixed in v2 |
+| XF-512 | Gate 7, a1 (M-15) | Minor (small) | As findings_a1.md | As findings_a1.md M-15 | Fixed in v2 |
+| XF-513 | Gate 7, a1 (M-16) | Minor (small) | As findings_a1.md | As findings_a1.md M-16 | Fixed in v2 |
+| XF-514 | Gate 7, a1 (M-17) | Minor (small) | As findings_a1.md | As findings_a1.md M-17 | Fixed in v2 |
+| XF-515 | Gate 7, a1 (M-18) | Minor (small) | As findings_a1.md | As findings_a1.md M-18 | Fixed in v2 |
+| XF-516 | Gate 7, a1 (Optional) | Minor (small) | O-1 to O-4 | As findings_a1.md Optional | O-1, O-2, O-4 taken; O-3 moot (story answered) |
+| XF-517 | Gate 4 E2 (note from Gate 7 a1 R-5) | Minor (small) | E2 repeats XQ-26's old premise ("story-owned content never meets a sculpted survivor") | Gate 7 A and ED-026 amended carry the corrected assumption | Open: next Gate 4 touch or Gate 92 |
+| XF-518 | Gate 7, a2 (M-1) | Minor (small) | Replaced names Chippy, Chippy Mute, blue-screens (XO-23, ED-053) | As findings_a2.md M-1 | Fixed after the pass (names only, ED-053 mandates them) |
+| XF-519 | Gate 7, a2 (M-2) | Minor (small) | D2 vs roster v3: SVC-03 double row, oddities, Gate 75, "all 40" | As findings_a2.md M-2 | Open: Gate 10 and Gate 62/75 |
+| XF-520 | Gate 7, a2 (M-3) | Minor (small) | One trunk number per class; no ship holds 6 t | As findings_a2.md M-3 | Open: Gate 10 scales by size |
+| XF-521 | Gate 7, a2 (M-4) | Minor (small) | 19.4 row 128 is Era 1; row 55; D-19 to D-27 range | As findings_a2.md M-4 | Open: next Gate 7 touch or Gate 94 |
+| XF-522 | Gate 7, a2 (M-5) | Minor (small) | Stale ED-135, 136, 138, 139, 140 | As findings_a2.md M-5 | Fixed after the pass (decisions log) |
+| XF-523 | Gate 7, a2 (M-6) | Minor (small) | Death-cost gaps: holstered, fee, postgame, revive injury | As findings_a2.md M-6 | Open: Gate 9 and Gate 45 |
+| XF-524 | Gate 7, a2 (M-7) | Minor (small) | Invader deaths follow C.2 and C.4 | As findings_a2.md M-7 | Open: Gate 9 |
+| XF-525 | Gate 7, a2 (M-8) | Minor (small) | Kuthulu in the mech (Gate 68) | As findings_a2.md M-8 | Open: Gate 68 |
+| XF-526 | Gate 7, a2 (M-9) | Minor (small) | Dance Style, skate Grind and Style unmapped; "all" | As findings_a2.md M-9 | Open: Gate 72, 73 |
+| XF-527 | Gate 7, a2 (M-10) | Minor (small) | Welder lock scope and leaving; recluse downed in a raid | As findings_a2.md M-10 | Open: Gate 11 and Gate 37 |
+| XF-528 | Gate 7, a2 (M-11) | Minor (small) | SB-015 con roles; Gate 39 in F | As findings_a2.md M-11 | Open: Gate 39 |
+| XF-529 | Gate 7, a2 (M-12) | Minor (small) | Cash colours of new prices; firmware price family | As findings_a2.md M-12 | Open: Gate 92 |
+| XF-530 | Gate 7, a2 (Optional) | Minor (small) | O-1 start total 30; O-2 Firmware Update set piece; O-3 floor plan as an item | As findings_a2.md | Open |
+| XF-531 | Gate 8, a1 (M-1) | Minor (small) | Postgame trigger PG-08 DONE undefined (DOC-04 10.1) | As findings_a1.md M-1 | Fixed in Gate 8 v2 (section H) |
+| XF-532 | Gate 8, a1 (M-2) | Minor (small) | Day 1 vs 'when the postgame closes' | As findings_a1.md M-2 | Fixed in Gate 8 v2 (section H) |
+| XF-533 | Gate 8, a1 (M-3) | Minor (small) | PG-03 count 33; row 132 missing | As findings_a1.md M-3 | Fixed in Gate 8 v2 (section H) |
+| XF-534 | Gate 8, a1 (M-4) | Minor (small) | 19.1 fourth bullet omitted | As findings_a1.md M-4 | Fixed in Gate 8 v2 (section H) |
+| XF-535 | Gate 8, a1 (M-5) | Minor (small) | Shot-creature rule credited to story; XQ-40 scope | As findings_a1.md M-5 | Fixed in Gate 8 v2 (section H) |
+| XF-536 | Gate 8, a1 (M-6) | Minor (small) | A4.3 decided Era 1 death costs | As findings_a1.md M-6 | Fixed in Gate 8 v2 (section H) |
+| XF-537 | Gate 8, a1 (M-7) | Minor (small) | Gate 7 E XC-03 note; costs from Day 1 | As findings_a1.md M-7 | Fixed in Gate 8 v2 (section H) |
+| XF-538 | Gate 8, a1 (M-8) | Minor (small) | Head-only vs C.14; GDD-thread note | As findings_a1.md M-8 | Fixed in Gate 8 v2 (section H) |
+| XF-539 | Gate 8, a1 (M-9) | Minor (small) | MD-01 and C.8 'no competition needed' | As findings_a1.md M-9 | Fixed in Gate 8 v2 (section H) |
+| XF-540 | Gate 8, a1 (M-10) | Minor (small) | XG-002 era part; XG-128 at Gate 89 | As findings_a1.md M-10 | Fixed in Gate 8 v2 (section H) |
+| XF-541 | Gate 8, a1 (M-11) | Minor (small) | XG-042 meat locker; XG-036 gun hold | As findings_a1.md M-11 | Fixed in Gate 8 v2 (section H) |
+| XF-542 | Gate 8, a1 (M-12) | Minor (small) | XG-141; C4/C5 postgame | As findings_a1.md M-12 | Fixed in Gate 8 v2 (section H) |
+| XF-543 | Gate 8, a1 (M-13) | Minor (small) | Labels: D1 vs Found; chip routes; certs need craft and clean cash | As findings_a1.md M-13 | Fixed in Gate 8 v2 (section H) |
+| XF-544 | Gate 8, a1 (M-14) | Minor (small) | T10 wording not in ledger | As findings_a1.md M-14 | Fixed in Gate 8 v2 (section H) |
+| XF-545 | Gate 8, a1 (M-15) | Minor (small) | Source list gaps | As findings_a1.md M-15 | Fixed in Gate 8 v2 (section H) |
+| XF-546 | Gate 8, a1 (B4) | Minor (small) | Gate 5 T10 says "The R-800 skull certified"; in-game text never says R-800 (DOC-04 19.5) | Read "the Krane's head certified" | Open: Gate 5's next revision |
+| XF-547 | Gate 8, a1 (R-3) | Minor (small) | The Krane's head is HQ-bound: an exception to T10's loss line ("A raider can carry out a head mount") | Gate 5 T10 names the exception; Gate 9's raids and Gate 53's mounts carry it (Gate 8 B4) | Open: Gates 4 (I14), 5, 9, 53; XC-08 |
+| XF-548 | Gate 8, a1 (M-7) | Minor (small) | Gate 7 E's first-trophy row still says XC-03 stands; Gate 7 A, B4 and ED-135 do not say death costs start on Day 1 (ED-149) | Update at Gate 7's next revision | Open: Gate 7 |
+| XF-549 | Story thread, 8 Dec (MI-153 check) | Minor (small) | Canon's only wheelman is Ryo, "the best wheelman in the city"; "the Reserve" is a story place (the vault under New Downtown) | MI-153's 74-year-old wheelman is never called the city's best or Ryo's teacher; the chess fixer's spot is the Overgrown Reserve's gate or the Central Reserve building's, never "the Reserve" | Open: Gates 7 and 46 |
+| XF-550 | Gate 8, a2 (M-2) | Minor (small) | Money before Day 1: MI-181 bets and MI-139's cobbler fees (SB-038, Gate 4 F133; SB-038's Era line keeps cobblers as world in Era 1) | Say the Era 1 acts use the story's free-roam cash, Day 1 still starts at $1M dirty (ED-070); the Era 1 cobbler is world, restoring for a cash fee; log SB-038's narrowed Era line for Gate 81 | Open: Gates 8 (next touch), 70, 81 |
+| XF-551 | Gate 8, a2 (M-4) | Minor (small) | Ideas with Era 1 parts outside A6 and XC-07: MI-074 (goods sold in Era 1); SB-017, SB-027, SB-033, SB-034, SB-035, SB-037 | Each landing gate applies A6's class rule and records the ruling; SB-017's Era 1 pickup is overtaken by D-67 and row 126 | Open: Gates 11, 55, 63, 77 to 81 |
+| XF-552 | Gate 8, a2 (M-5) | Minor (small) | B3's Day 1 list omits register D1 doors (sneaker trade, houses' stores, trunk inventory, grounded weapon catalogue, add-ons); Chrome & Co. at Stranger vs ripperdocs Found | Make B3 the full list; Chrome & Co. Found with the ripperdocs | Open: Gate 8 (next touch), 23, 30 |
+| XF-553 | Gate 8, a2 (M-10) | Minor (small) | Gate 7 E's carry list lacks A6's carries (grounded finds as items, MI-199 signatures, MI-181 standing) | Add at Gate 7's next revision | Open: Gate 7 |
+| XF-554 | Gate 8, a2 (Optional) | Minor (small) | O-1 story answers "to be recorded" in 19.5; O-2 Era 1 exceptions only in open free roam, not in sequences or DOC-04 s7 countdowns; O-3 MI-079 rules the Stacks errand; O-4 C.14 "first day of Era 2" reading for Rachel; O-5 XC-01 can close (19.5 agrees ED-001); O-6 MI-175 cars still wanted?; O-7 Gate 33 link | As findings_a2.md | Open |
+
+## Escalations (XE)
+
+| ID | Gate | Failed attempts | Team | Diagnosis and fix | Status |
+| --- | --- | --- | --- | --- | --- |
+| XE-01 | 6 | a1, a2, a3 (reviews/gate-06/findings_a1.md to a3.md) | Four fresh agents, Opus 5.5 max: pattern researcher, outside researcher (web sources), criteria challenger, idea man. Briefs and reports in reviews/gate-06/research/ (reports saved by the author: the agents could not write files) | **Diagnosis:** the gate laid SB-020's unit-free scale over games whose sources carry their own numbers and translated by hand; racing, a physics roster, was never derived from the roster, so each fix opened the next seam. Criteria are right and stay. **Fix:** rebuild racing only, from roster v3 on one measured unit (Speed caps, Build floors, fade as the penalty, kings at T5), defer the physics to Gates 63 and 64 under five binding rules (ED-122, ED-131), ship the 108-row table; keep every other section | Applied in Gate 6 v4. Attempt 4 (first review after the rebuild): REVISE, 2 required (XF-454, 455), fixed in v5; attempt 5: REVISE, 1 required (XF-468), fixed in v6; attempt 6: REVISE, 2 required (XF-478, 479), fixed in v7; attempt 7: **PASS**. Closed: Gate 6 passed four reviews after the rebuild |

@@ -831,3 +831,9 @@ How this gate delivers it:
 | R-10 declined ideas | MI-119 and MI-120 removed (D6, F1, H, J); the throne stands on C.2 and map Gate 67 |
 | Minors fixed in passing | M-1 labels and M-2 XG-065's citation (B2); M-3 XG-073's claim withdrawn; M-4 A2's tracks; M-5 XF-564; M-6 to M-8; M-9 the sit-down's world and no-show (F6); M-10 an owner away (E1); M-11 capture opens a Return Address (E4); M-12 the recluse on the veto list; M-13 to M-16; M-17 G4 cites ED-027 to ED-029 only; M-18; M-19 the challenge's Presence boost (G3); M-20 E2's defences; M-21 clean buy-ins (G2); M-22 |
 | Optional | O-2 (E1's bully cut leaves half in the victim's safe) and O-4 (G4's board) taken; O-1, O-3 (already D3), O-5 (A7) noted |
+
+---
+
+## M. Review record
+
+Passed at attempt 6 (reviews/gate-09/findings_a6.md, fresh critic, 9 Dec 04:13Z to 04:58Z): 0 required, 14 minor (XF-600) and 4 optional (XF-601) to the ledger, for this gate's next touch and the gates named there.

@@ -146,6 +146,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-09 | 8 of 100 | The program moved to the taskboard (T-007, claude-f, branch `era2-program`). Phase 0: rushed racing work archived and audited (ED-200, counts zero); takeover check written. No agent launched; the next XD-12 window opens 20:00Z on 9 December |
 | 2026-12-09 | 8 of 100 | michael lifted XD-12's counts (XD-12a). Gate 9's research team (XE-03) reported; Gate 10 attempt 2: REVISE (4 required); Gate 11 attempt 1: REVISE (7 required). Next: the Gate 9 diagnosis and version 4; Gate 10 version 3; Gate 11 version 2 |
 | 2026-12-09 | **9 of 100** | **Gate 10 PASSED** at attempt 3 (0 required, 11 minor to the ledger, XF-584 to XF-594; optionals XF-595). The item database (version 3: IDs, the schema, the workbook with its samples, the catalogue gates' rules) stands. Gate 9 attempt 5: REVISE (1 required: a visitor's store take reaching the host; XF-583). Next: Gate 9 version 6, then Gate 11 version 2 |
+| 2026-12-09 | **10 of 100** | **Gate 9 PASSED** at attempt 6 (0 required, 14 minor to the ledger, XF-600; optionals XF-601). Multiplayer, invasions and persistence (version 6: one door and two meters, the Grudge, visit loot, the stores rule) stands, after three failures, escalation XE-03 and a rebuild. Gate 11 attempt 2: REVISE (2 required: leads that give away their truth; a robbed store's next site guessable; XF-602). Next: Gate 11 version 3 |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

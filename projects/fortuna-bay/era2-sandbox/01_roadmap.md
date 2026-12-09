@@ -9,8 +9,8 @@
 > - **Gate 9 PASSED at attempt 6 (9 Dec 04:58Z); checker count 10.** Gate 11 attempt 2: REVISE, 2 required (XF-602).
 > - **Gate 11 v3 written (9 Dec):** a2 R-1 (false leads inside the source's hearing; fixers never say none) and R-2 (no free tell below 4; stores move district then site; henchmen tied to leads) fixed, with the minors; brief_a3 ready.
 > - **Next, in this order (9 Dec, about 05:35Z):** Gate 11 attempt 3 was REVISE (findings_a3, 1 required: false leads must be drawn from the subject's own possible places). Gate 11 attempt 4 was REVISE, and caught that the research team was not run after attempt 3; XE-04 has now run (reviews/gate-11/research/, diagnosis.md). Gate 11 version 5 (rebuilt from the diagnosis: the live set, A3 and A11) PASSED at attempt 5 (9 Dec 07:24Z, findings_a5, 0 required, 11 minor as XF-608 to XF-618). Next: Gate 12 (Phase 1 integration) and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
-> - **Gate 12 (9 Dec):** version 1 written; attempt 1 REVISE (2 required: followers in a player raid; no register row for XD-10). Version 2 written (ED-230, ED-231; XG-147; XL-162, XL-163; notes N32 to N40); attempt 2 in review with `reviews/gate-12/brief_a2.md`.
-> - **Next free IDs:** ED-232, XF-625, XQ-48, XC-10, XE-05, SB-049, XL-164, GP-17, XG-148.
+> - **Gate 12 PASSED at attempt 2 (9 Dec 09:26Z); checker count 12.** Attempt 1 REVISE (followers in a player raid; no row for XD-10), fixed in version 2 (ED-230, ED-231, XG-147). Minors XF-625, optionals XF-626. **Next:** idea session 2 (arms, legends, prototypes) from Gate 12 G's gap list, then Gate 13.
+> - **Next free IDs:** ED-232, XF-627, XQ-48, XC-10, XE-05, SB-049, XL-164, GP-17, XG-148.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >

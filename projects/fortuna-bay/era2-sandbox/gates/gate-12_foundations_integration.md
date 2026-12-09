@@ -555,3 +555,4 @@ Attempt 1 was REVISE: 2 required, 13 minor, 2 optional (ledger XF-621 to XF-624)
 | O-1 | GP-15 cites XQ-11, ED-011 and R-8 | G |
 | O-2 | D29 and D30 | D |
 
+**Passed at attempt 2** (`../reviews/gate-12/findings_a2.md`, fresh critic, 9 Dec 08:55Z to 09:26Z, 139 tool calls): 0 required, 7 minor (XF-625) and 7 optional (XF-626) to the ledger, for the Phase 2 integration gate (28) and the gates named there. Attempt 1 was REVISE (findings_a1).

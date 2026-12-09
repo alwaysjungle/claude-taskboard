@@ -1,4 +1,4 @@
-# Gate 12: Foundations integration check (version 1)
+# Gate 12: Foundations integration check (version 2)
 
 This is the deliverable of roadmap Gate 12 (`../01_roadmap.md`, "12. Foundations integration check"). It needs Gates 1 to 11, which have all passed (the checker, `tools/check_gates.py`, prints "Passed gates on record: 11 [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]" and OK on 9 December 2026 at 07:29Z). Every gate from 13 on needs this one.
 
@@ -9,15 +9,16 @@ This is the deliverable of roadmap Gate 12 (`../01_roadmap.md`, "12. Foundations
 **What it holds:**
 - **A.** How the cross-check was done.
 - **B.** Acceptance (1): every seam between the foundation gates, the contradictions this gate found, and how each now stands.
-- **C.** Acceptance (2): the revised register, all 146 XG rows with their owning gates and every Phase 1 part marked.
+- **C.** Acceptance (2): the revised register, all 147 XG rows (Gate 1's 146 and XG-147, Rachel's XD-10, added here) with their owning gates and every Phase 1 part marked.
 - **D.** Acceptance (3): the shared numbers of the economy, stats and progression models, side by side.
-- **E.** Acceptance (4): the ideas that land in Phase 1, and the cross-system table (`cross_system_table.md`, 161 links).
+- **E.** Acceptance (4): the ideas that land in Phase 1, and the cross-system table (`cross_system_table.md`, 163 links).
 - **F.** The notes this gate added to passed gates (ED-222), with their archives.
 - **G.** The gap list for idea session 2 (arms, legends, prototypes).
 - **H.** C0 (a) to (l).
 - **I.** Decisions, ledger rows and questions.
 - **J.** Links.
 - **K.** Record (the author's self-check).
+- **L.** Fixes in version 2 (attempt 1's findings, `../reviews/gate-12/findings_a1.md`).
 
 **Read for this gate (9 December 2026):** Gates 1 to 11 at the commit this gate was written on, each with its record and links sections; `../00_program.md`; `../01_roadmap.md`; `../02_findings_ledger.md` (every row of the type "Change to a passed gate", "Binding hand-off" and every row naming Gate 12); `../04_decisions_log.md` (every ED row that names a second Phase 1 gate: ED-026, 031, 050, 092, 105, 111, 113, 133, 136, 138, 140, 155, 165, 166, 170, 176, 182, 188, 189, 198, 209 to 211, 215, 216); `../working/sandbox_idea_ledger.md`; `../working/conflict_register.md`; `../CROSS_THREAD_QUESTIONS.md`; `../working/gate-04-model/` (`prices.py`, `data.py`); the sources the gates cite where a seam turned on them (Appendix C.1, C.2 and C.3, at `../../sources/gdd/appendix_c_rough_concepts_v2_12.md`; Appendix D's SB-048 at `../../sources/gdd/appendix_d_era2_sandbox_content_v1.md`; the map idea ledger at `../../sources/map/map_idea_ledger.md`).
 
@@ -85,17 +86,39 @@ This is the deliverable of roadmap Gate 12 (`../01_roadmap.md`, "12. Foundations
 | Gate 8 A6, F | Gate 11 | The class rule, idea by idea, for map session 6 | Gate 11 E2 |
 | Gate 8 B4, F | Gate 9 | Raids deface the head, never take it | Gate 9 E2 and W1 |
 | Gate 10 G | Gate 11 | WPN.LEG's `rumour_chain` and rumour-grade rows | Gate 11 A10, C and J |
+| Gate 11 J (D4, ED-218) | Gate 12, for Gate 9 | Record the Lead Book beside Gate 9 A2 | Gate 9 A2's Grudge Book row (Gate 12 note, N37) |
+| XF-598 (Gate 11 a1 M-11) | Gate 12 | Check Gate 11 C's systems against DOC-04 19.4 | B2a below |
 | Gate 6 I; Gate 11 J | Gate 12 | Check Gate 6 against Gates 4, 5 and 7; read field 19 in every Phase 1 spec | D (the numbers) and E2. No Phase 1 gate is a spec under R-4 with its own field 19, and Gate 11 A10's fixed subjects are unchanged by this gate |
 
 Every hand-off between two Phase 1 gates has its answer in a passed gate.
 
+### B2a. Gate 11 C against DOC-04 19.4 (XF-598, Gate 11 a1 M-11)
+
+Gate 11 C names its systems by register row, and Gate 1 B gives each register row its 19.4 row (DOC-04 at rev 212, as Gate 1 read it). Read through Gate 1 B:
+
+| Gate 11 C's system | Register rows | DOC-04 19.4 rows |
+| --- | --- | --- |
+| Roaming weapon skins | XG-055 | 113 |
+| World bosses (C.14) | XG-013, 015, 020, 030, 031, 032, 043 to 047; XG-086, 100, 106 | 36, 42, 48, 61, 62, 63, 101 to 105; XG-086 comes from Appendix C (Gate 1 B2) and XG-100 and XG-106 from Rachel's asks (B4), with no 19.4 row |
+| Ghost Yachts | XG-012 | 35 |
+| Hauntings and the Ghost Crushers | XG-002, XG-054 | 10, 112 |
+| Hangar 18-B's saucer | XG-010 | 30 |
+| The Floor 13 vault | XG-006 | 18 |
+| Radio as a rumour source | XG-087 | 124 |
+| Relocated stores, Strays, legendary weapons, the Alibi's hidden floor, street performers' moves, exploration finds, fishing runs | XG-085, 083, 093, 084, 104, 108, 113, 105, 111 | None: these rows come from Appendix C (Gate 1 B2), the GDD's lines (B3) or Rachel's asks (B4), not from 19.4 |
+| MI-066's masters; the Retired | Gate 8 B5; Gate 7 (MI-153) | None: map ideas |
+
+So every row of Gate 11 C now has its 19.4 row named, or is shown to have none. Whether any "no markers" system is missing from Gate 11 C was Gate 11's acceptance 1, met at its attempt 5. XF-598's O-1, one line for each candidate place, true and false, at every rung, is each owning gate's work under template field 19 (Gate 2). Each phase's integration gate checks it.
+
 ### B3. Contradictions this gate found, and how each is resolved
 
-1. **Hours of play by play style (Gate 2 against Gate 5).** Gate 2's field 11 asks for "the hours to each tier for three play styles: casual, steady and grinder", and its worked example gave different hours of play to each (casual 8 and 30, steady 5 and 20, grinder 4 and 15). Gate 5 G, written later, rules that a casual player (about 5 hours a week) and a grinder (about 20) "need the same hours of play, spread over a different number of real weeks". The exception is a limit: a real-time limit costs the grinder more hours. A spec gate following Gate 2's example would break Gate 5's pacing and P13 (nothing gets easier for a player who plays more in a week). **Resolved (ED-228):** field 11 now reads by Gate 5 G, with steady at about 10 hours a week. The example table keeps its steady figures for all three styles and adds the real weeks. Its anti-farming refusal runs in game time, so it costs every style the same. Gate 12 notes in Gate 2 B and D (N19, N20).
+1. **Hours of play by play style (Gate 2 against Gate 5).** Gate 2's field 11 asks for "the hours to each tier for three play styles: casual, steady and grinder", and its worked example gave different hours of play to each (casual 8 and 30, steady 5 and 20, grinder 4 and 15). Gate 5 G, written later, rules that a casual player (about 5 hours a week) and a grinder (about 20) "need the same hours of play, spread over a different number of real weeks". The exception is a limit: a real-time limit costs the grinder more hours. A spec gate following Gate 2's example would break Gate 5 G's pacing rule (the same hours of play to a tier for every style). **Resolved (ED-228):** field 11 now reads by Gate 5 G, with steady at about 10 hours a week. The example table keeps its steady figures for all three styles and adds the real weeks. Its anti-farming refusal runs in game time, so it costs every style the same. Gate 12 notes in Gate 2 B and D (N19, N20).
 2. **Premium Tier's unit (Gate 4 against Gate 7).** Gate 4 F047 prices Premium Tier at "$25k per in-game week". Gate 7 C5 charges "$25k per follower per in-game week" and left Gate 92 to confirm. That gives two prices for one thing, and Gate 7 F's own row hands the question on. **Resolved (ED-223):** per follower. Bandwidth (F048) is per slot, and every other Bates cost scales with the empire (C.1, C.3). A flat fee would be a sink that buys nothing worth choosing (Gate 4 H's purpose test). F047 is outside Gate 4 D's simulation (`../working/gate-04-model/data.py` never reads it), so no hour in D changes. Gate 4's text, workbook and `prices.py`, and Gate 7 C5 and F, now read the same (N21 to N23).
 3. **"T1" to "T5" mean two things (Gate 5 against Gates 6, 7 and 9).** Gate 5 numbers its tracks T1 to T17; Gate 6 C.1 names its brackets T1 Street to T5 Championship. Both are used in the same tables. Gate 6 I's row for Gate 5 reads "T12's ladders take C.1's five brackets ... T5's Friend of the House stock and T1's hidden floor", where T5 and T1 are tracks. Gate 7 B1's "7: T2 or higher" means brackets. The meaning is clear from context in every Phase 1 line, so no rule contradicts, but a builder can misread. **Resolved (ED-224):** no relabelling of passed gates. Where a line could be read either way, later gates write "bracket T3" or "track T5" ("Gate 5 T5" also serves). Gate 12 notes the rule in Gate 6 C.1 (N24).
-4. **"Legend" means two things (Gates 7 and 9 against Gates 10 and 11).** Gate 7 C1's "retired legends" are MI-153's seven people, the Retired. Gate 10's rarity "Once-per-world (legends, Gate 22)" and Gate 11's legends are weapons. Gate 9 A2's "legends (Gate 7 C)" and E4's "a named crew member or legend" mean the people. Gate 11's attempt 5 critic misread the A2 line as weapons (findings_a5 M-9, XF-616). **Resolved (ED-225):** "legend" alone means a legendary weapon (Gate 22). The people are "the Retired" (Gate 7 C1). Gate 12 notes in Gate 9 A2 and E4 (N25, N26).
-5. **The progression meter against T2's pacing (Gate 9 against Gate 5).** No number disagrees yet, because no gate has set T2's Rep per rank. But Gate 5 G's T2 row named no real-time limit while Gate 9's meter is one. **Resolved:** N18 names the meter there, and ED-229 binds the gate that sets T2's Rep per rank to keep Shot Caller reachable inside Gate 5 G's pacing. Gate 92 checks it (XF-580).
+4. **"Legend" means two things (Gates 7 and 9 against Gates 10 and 11).** Gate 7 C1's "retired legends" are MI-153's seven people, the Retired. Gate 10's rarity "Once-per-world (legends, Gate 22)" and Gate 11's legends are weapons. Gate 9 A2's "legends (Gate 7 C)" and E4's "a named crew member or legend" mean the people. Gate 11's attempt 5 critic misread the A2 line as weapons (findings_a5 M-9, XF-616). **Resolved (ED-225, amended in version 2):** from Gate 12 on, "legend" alone in new text means a legendary weapon (Gate 22), and the people are "the Retired" (Gate 7 C1). Older lines are read by ED-225: Gate 7 C6, Gate 9 A2, W1 and E4, and ED-146 mean the people. Gate 12 notes in Gate 9 A2 and E4 (N25, N26), Gate 7 C6 (N32) and Gate 9 W1 (N35).
+5. **The progression meter against T2's pacing (Gate 9 against Gate 5).** No number disagrees yet, because no gate has set T2's Rep per rank. But Gate 5 G's T2 row named no real-time limit while Gate 9's meter is one. **Resolved:** N18 names the meter there, and ED-229 binds the gates that set T2's Rep per rank (Gate 5 T2's owners, Gates 36 to 46) to keep Shot Caller reachable inside Gate 5 G's pacing. Gate 92 checks it (XF-580).
+
+6. **Followers lost in a raid (Gate 7 against Gate 9; found by attempt 1, R-1).** Gate 7 C6's "A raid lost" row sends followers "As henchmen", who die, and a dead follower's chip is lost. Gate 9 W1 and E4 say a follower downed by a player reboots through Brain-Link at no cost and is never captured, citing a Gate 7 C5 rule that C5 does not hold. Gate 9 also narrows Gate 7 in two smaller ways: henchmen are downed, not killed, once the raided world's outbound meter is full (A3), and a visit charges no death fee (A3), while Gate 7 B4's fee line still read $10k at a clinic. **Resolved (ED-230):** in a raid by another player, a downed follower reboots at no cost, is never captured and is no W1 loss. In an NPC raid (C.3), Gate 7 C6 stands: followers die as henchmen do and the chip is lost. Gate 9's "Gate 7 C5" reads as ED-230. Gate 12 notes at Gate 7 C6 (N32) and B4's fee line (N34), and at Gate 9 W1 (N35) and E4 (N36).
 
 No other contradiction was found. Section D lists the shared numbers, which all agree.
 
@@ -115,7 +138,8 @@ No other contradiction was found. Section D lists the shared numbers, which all 
 | Condition and wear | Gate 6 E | 7 B4 (−10 condition on death); 10 B3 | Yes |
 | The Ledger (T10) and the Lead Book | Gate 5 T10; Gate 11 A8 | 8 B4; 9 A2; 11 D | Yes: two different books, never confused in the text |
 | Found (no markers) | Gate 2 P7; Gate 8 A3 (E2-3); Gate 11 A7 | 5 A rule 4; 7 C1 | Yes |
-| The Retired; a legend | Gate 7 C1; Gate 22 (via Gates 10 and 11) | 9 A2, E4 | Two things under one word; ED-225 (B3, 4) |
+| The Retired; a legend | Gate 7 C1; Gate 22 (via Gates 10 and 11) | 7 C6; 9 A2, W1, E4 | Two things under one word; ED-225 (B3, 4) |
+| Play style | Gate 4 C (the Hustler, the Mogul, the Competitor: mixes of activities by stage); Gate 5 G and Gate 2 field 11 (casual, steady, grinder: hours a week, ED-228) | 4 D; 9 A3 (meters at Gate 4 C's lowest style); 2 D | Two things under one phrase. Gate 4's styles are what a player does; ED-228's are how long a week they play. A later gate writes "activity mix" for Gate 4 C's sense and "hours a week" for ED-228's |
 | Mode (solo, co-op, competitive, invadable; Rule; World) | Gate 9 B1 | 2 field 21; every register row (C) | Yes |
 | The Krane's head | Gate 8 B4 | 4, 5, 7, 9 | Yes after N8 to N15 (B1) |
 
@@ -132,11 +156,13 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 
 ## C. Acceptance (2): the revised register
 
-**Every one of the 146 XG rows has an owning gate, and every owning gate is a roadmap entry whose deliverable covers the row.** The table below gives every row, read against the 100 roadmap entries. It records where each Phase 1 part is done and Gate 9 B2's mode. Gate 8 C gives each row's Era 1 and Era 2 state and is not repeated here. From Gate 13 on, a gate that owns a row marks its part done in this table (ED-226; Gate 1 B carries a Gate 12 note pointing here). Each phase's integration gate revises it.
+**Every one of the 147 XG rows has an owning gate, and every owning gate is a roadmap entry whose deliverable covers the row.** The table below gives every row, read against the 100 roadmap entries. It records where each Phase 1 part is done and Gate 9 B2's mode. Gate 8 C gives each row's Era 1 and Era 2 state and is not repeated here. From Gate 13 on, a gate that owns a row marks its part done in this table (ED-226; Gate 1 B carries a Gate 12 note pointing here). Each phase's integration gate revises it.
 
 **Changes since Gate 1.**
 - Gate 8 C added Gate 7 as an owner of XG-004 (the Pavilion booths, Gate 7 C5) and Gate 53 of XG-044 (the tiger's mount).
 - Gates 2 and 8 marked their parts done in Gate 1 B. The other Phase 1 parts (Gates 3, 4, 5, 6, 7, 9 and 11) are marked here for the first time.
+- **XG-147 is added (ED-231): Rachel's XD-10, the shadow web store** (ED-132, 8 December, after Gate 1 passed). Program section 1 item 1 counts every Rachel direction in the register. Gate 89 owns the store's whole spec; Gates 10 and 11 have written their parts; Gates 23, 35, 45 and 92 keep the parts the roadmap gives them.
+- **XD-11** (ED-133, Brain-Link by surgery and firmware) needs no row of its own: it is named in XG-004, and Gate 7 C5 is its Phase 1 part (ED-138, ED-139). XG-109's Brain-Links are the same line in raids. Rachel's other directions since Gate 1 are process directions (XD-02, 03, 06, 08, 09, 12, 12a) or a reading inside an existing row (XD-07's dance style, Gate 72).
 - No row lost its owner.
 - No owning gate was renumbered by the roadmap's later versions (version 7's change to Gate 70 added the duelling society to it and moved no row).
 
@@ -147,7 +173,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-001 | The two registers | 2 (pillars, tone) | Gate 2 P14 | Rule |
 | XG-002 | Haunted Victorian mansions | 8; 45 (hauntings as escalation) | Gate 8 C1 | World |
 | XG-003 | The DARPA Portal Ring | 8 (era state only; the ring is story Gate 94 and the map's) | Gate 8 C1 | World |
-| XG-004 | The Bates Pavilion and its Brain-Link line | 71; 8; 7 (Gate 8 C1 adds it) | Gate 8 C1; Gate 7 C5 (the Pavilion booths) | World; solo (a service) |
+| XG-004 | The Bates Pavilion and its Brain-Link line (with XD-11's surgery chip and firmware, ED-133) | 71; 8; 7 (Gate 8 C1 adds it) | Gate 8 C1; Gate 7 C5 (the Pavilion booths; XD-11's chip and firmware, ED-138, ED-139) | World; solo (a service) |
 | XG-005 | Supertower penthouses | 87; 89 | — | Solo, raidable |
 | XG-006 | The Floor 13 robotics vault | 44 (heist target); 8 | Gate 8 C1 | Solo, co-op, invadable |
 | XG-007 | Laser perimeters on the Cliffs | 36, 44 (security); 8 | Gate 8 C1 | Solo, co-op, invadable |
@@ -278,18 +304,19 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-132 | D-23: stunts | 44; 59 to 62 | — | Solo, competitive |
 | XG-133 | D-28: characters with depth | 56; 61; 70; 72; 73; 74; 78 to 80 (founders); every gate that names a character | — | Rule |
 | XG-134 | D-29: the G-Mafia, Sneakerheads, Antifun | 76; 9; 42 | Gate 9 D1 | Solo, co-op, invadable; competitive; joinable gangs |
-| XG-135 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | 21; 66; 76 | — | Rule |
-| XG-136 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | Every gate that writes copy; 74; 96 | — | Rule |
-| XG-137 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | — | Rule |
-| XG-138 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | 56; 74; every gate that writes copy | — | Rule |
-| XG-139 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | Every gate that writes copy; 74 | — | Rule |
-| XG-140 | D-31, D-32, D-33 with D-38 and D-43, D-34 with D-36 and D-41, D-35 with D-37 and D-39, D-40 | 3; every gate that names a character, brand or faction | Gate 3 A2 | Rule |
+| XG-135 | D-31: no first-grader gimmicks (the ice cream gang example) | 21; 66; 76 | — | Rule |
+| XG-136 | D-32: seedy and edgy; every group roastable | Every gate that writes copy; 74; 96 | — | Rule |
+| XG-137 | D-33 with D-38 and D-43: big crime-film missions, no domestic chores | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | — | Rule |
+| XG-138 | D-34 with D-36, D-41 and D-42: no wonky millennial humour; believable dialogue | 56; 74; every gate that writes copy | — | Rule |
+| XG-139 | D-35 with D-37 and D-39: detailed matrices; adult language, no sanitising | Every gate that writes copy; 74 | — | Rule |
+| XG-140 | D-40: satirical scrutiny applied consistently | 3; every gate that names a character, brand or faction | Gate 3 A2 | Rule |
 | XG-141 | D-48: design on paper | Program section 1; 95 to 100 | — | Rule |
 | XG-142 | D-64: the Dark Stalker's look | 45; 96 | — | Rule |
 | XG-143 | D-73, D-74: the roster | 40; 59 to 66; 89 | — | Solo; goods |
 | XG-144 | D-75, D-78: adopted story ideas | 94 (checked in full); C0 (b) | — | Rule |
 | XG-145 | D-76: Ryo and Lev's race | 61; 62; 94 | — | Rule: solo, competitive |
 | XG-146 | D-30: smarter writing for the G-Mafia and the Sneakerheads | 42; 58; 66; 74; 76; 80; 81 | — | Rule |
+| XG-147 | The shadow web store (Rachel's XD-10, ED-132): listings, flash auctions, seller reputation and scams, contraband, deliveries to a base by drone, sewer pipe or bribed courier | 89 (the whole spec, ED-231); 10; 11; 23; 35; 45; 92 | Gate 10 (the schema's sold-where, markup and delivery fields); Gate 11 C, D4 (the phone and laptop; rumour-grade listings) | World; solo (a service); deliveries can be stung or intercepted (Gate 45). Era 2 from Day 1, with a base of any size (Gate 8 B3) |
 
 ---
 
@@ -326,8 +353,11 @@ Each row is a number one model sets and another Phase 1 gate quotes or builds on
 | D25 | Hours of play by play style | Gate 5 G | Gate 2 field 11 and its example | **Disagreed; settled by Gate 5 G's rule (ED-228)** |
 | D26 | The progression meter, 150 Rep a real week from other players | Gate 9 A3 | Gate 5 G (T2) | No figure to disagree with yet (T2's Rep per rank is unset); ED-229 binds it |
 | D27 | The Krane's head restore fee, $10k | Gate 8 B4 | Gate 9 W1 | Agree |
+| D28 | A sponsor challenge at Citizen Strike: rung SC2 ($1M against a player) | Gate 4 E3 | Gate 6 D.9 (the Velvet Major is the whole championship; its final is bracket T5) | No figure disagrees. Gate 4 E3 lists Citizen Strike at SC2, and SC3 lists only other games. Gate 71, Citizen Strike's spec, states which rung a challenge at the Velvet Major's final takes (J) |
+| D29 | Gate 10's item rows: price and grade | Gate 4 F; Gate 6 G | Gate 10's workbook sample rows | Agree (sampled by attempt 1's critic, O-2) |
+| D30 | Gate 9 A3's meters, from Gate 4's stage rates | Gate 4 C | Gate 9 A3 (about 2 and 4 hours of the lowest style at each stage) | Agree |
 
-The workbook `gate-04_economy_model.xlsx` matches Gate 4's text after ED-223 (its Prices sheet, row F047). Gate 4 D's simulation does not read F047, so its hours are unchanged.
+The workbook `gate-04_economy_model.xlsx` matches Gate 4's text after ED-223 (its Prices sheet, row F047). Gate 4 D's simulation does not read F047, so its hours are unchanged. In version 2, Gate 4's four text notes (N13, N14, N16, N17) were moved into `../working/gate-04-model/build.py`, and Gate 4's text and workbook were rebuilt from it (N40). The rebuilt text is byte for byte the file as noted, and the workbook differs from version 1's only in those notes' three cells. So Gate 4's line "Both are written from one data file" holds again.
 
 ---
 
@@ -348,7 +378,7 @@ The workbook `gate-04_economy_model.xlsx` matches Gate 4's text after ED-223 (it
 
 No declined session 1 idea is named for a Phase 1 gate (SB-002 at 23, SB-005 at 22, SB-012 at 47, SB-032 at 62, SB-047 at 86). Phase 1 gates also use many other session 1 ideas as inputs: Gate 4 F prices every session 1 idea that names a cost, and Gate 5 registers SB-011, 016, 017, 026, 030, 033, 034, 043, 045 and 048 as tracks. Their full carrying is their own gates' work.
 
-**Map ideas landed in Phase 1** (Gate 1 E, Gate 2's session 6 addendum, and Gate 11 E):
+**Map ideas landed in Phase 1** (Gate 1 E with its session 5 addendum, Gate 2's session 6 addendum, and Gate 11 E):
 
 | Idea | Lands in | Carried where |
 | --- | --- | --- |
@@ -357,7 +387,11 @@ No declined session 1 idea is named for a Phase 1 gate (SB-002 at 23, SB-005 at 
 | MI-199 The Summit Registers | 5 (and 53) | Gate 5 T10, H, with every critic's fix |
 | MI-102 The Hiring Hall | 7 (and 89) | Gate 7 C1 |
 | MI-178 The Occupants | 7 | Gate 7 C7 |
-| MI-105, MI-111, MI-112, MI-113, MI-116, MI-174 | 4 | Gate 4 L (its eight rows), B, F, I |
+| MI-105, MI-111, MI-112, MI-113, MI-116, MI-174 | 4 | Gate 4 L (its nine rows), B, F, I |
+| MI-131 The Unlisted Isle | 87, 89; 4 (island-tier price) | Gate 4 L8 |
+| MI-153 The Retired | 7 (and 89, 46) | Gate 7 C1 |
+| MI-121 The Hiding Grammar | 11 (and 4, 23, 28) | Gate 11 (the find route; E1), Gate 4 |
+| MI-122, MI-125, MI-126, MI-127, MI-147, MI-157 (map session 5) | 11 | Gate 11 C and E1, with the session 5 corrections; MI-127's stock Era 2 only |
 | MI-118 The Drops | 9 | Gate 9 D4 (each gang's drop, two approaches, with its critics' fixes; ED-168) |
 | MI-181 The Seconds | 2 (the worked example; 70) | Gate 2 D, with its critics' fixes |
 | Map session 6 (MI-161 to MI-199), the class rule | 11 (with 8 A6) | Gate 11 E2, idea by idea |
@@ -366,9 +400,9 @@ No declined session 1 idea is named for a Phase 1 gate (SB-002 at 23, SB-005 at 
 
 ### E2. The cross-system table
 
-`cross_system_table.md` (new, beside the gates) holds 161 links (XL-001 to XL-161, ED-227): every row of the links tables of Gates 4 (J8 and its "gates that take prices"), 5 (E, the rows that name another system's gate), 6 (I), 7 (F), 8 (F), 9 (J), 10 (G) and 11 (J), Gate 2's template fields that name a gate, Gate 3's naming rule, and Gate 1's register rule.
-- **53 links have a Phase 1 gate on the other side.** In every one the other side is written in that gate (named section by section). Where the earlier gate had no line of its own, Gate 12 added one (F). No Phase 1 link is left one-sided.
-- **109 links have a later gate on the other side.** Each names the gate that owes it. Five links have both.
+`cross_system_table.md` (new, beside the gates) holds 163 links (XL-001 to XL-163, ED-227; XL-162 and XL-163 added in version 2): every row of the links tables of Gates 4 (J8 and its "gates that take prices"), 5 (E, the rows that name another system's gate), 6 (I), 7 (F), 8 (F), 9 (J), 10 (G) and 11 (J), Gate 2's template fields that name a gate, Gate 3's naming rule, and Gate 1's register rule.
+- **55 links have a Phase 1 gate on the other side** (two of them inside one gate). In every one the other side is written in that gate (named section by section). Where the earlier gate had no line of its own, Gate 12 added one (F). No Phase 1 link is left one-sided. One is written in part: XL-019, the billboard man, whose rest Gate 11's next touch owes (XF-614), and the row says so.
+- **111 links have a gate on the other side that owes its part:** a later gate, or Gate 11's next touch (XL-019). Each names the gate that owes it. Seven links have both.
 - **4 links name this gate.** They are met here: Gate 6 I's "Phase 1's integration checks this gate against Gates 4, 5 and 7" (D), Gate 11 J's field 19 read (B2), Gate 2's field 22 and Gate 1's register rule (C).
 
 No gate outside Phase 1 has passed, so no other phase's side can be checked yet. Each later integration gate (28, 34, 46, 54, 76, 88) adds its phase's links and marks the Phase 1 rows its phase writes.
@@ -377,7 +411,7 @@ No gate outside Phase 1 has passed, so no other phase's side can be checked yet.
 
 ## F. The notes this gate added to passed gates (ED-222)
 
-Each note is one sentence at the earlier rule. It says what a later passed gate or a decision already changed, and cites it. No note changes a design that a passed gate has not already changed, except the three settled here (ED-223, ED-228, and ED-224's labelling rule, which adds a reading and changes no rule). So no passed gate's criteria break, and none is reopened (R-7). Each file was archived before the change: `../working/<gate>_pre_g12_archive.md` and `../working/04_decisions_log_pre_g12.bak`, plus the Gate 4 workbook (`gate-04_economy_model_pre_g12_archive.xlsx`) and `../working/gate-04-model/prices_pre_g12.py.bak`.
+Each note is one sentence at the earlier rule. It says what a later passed gate or a decision already changed, and cites it. No note changes a design that a passed gate has not already changed, except the settlements here: ED-223, ED-228, ED-230 (in version 2; it keeps Gate 9's player-raid rule and Gate 7's NPC-raid rule, so each passed gate's own case stands), and ED-224's labelling rule, which adds a reading and changes no rule. ED-226 (N27) is a process change: it moves where later gates mark their register parts and changes no design. So no passed gate's criteria break, and none is reopened (R-7). Each file was archived before the change: `../working/<gate>_pre_g12_archive.md` and `../working/04_decisions_log_pre_g12.bak`, plus the Gate 4 workbook (`gate-04_economy_model_pre_g12_archive.xlsx`) and `../working/gate-04-model/prices_pre_g12.py.bak`. Version 2's notes were archived the same way first: `../working/<file>_pre_g12v2_archive.md`, `gate-04_economy_model_pre_g12v2_archive.xlsx`, `../working/gate-04-model/build_pre_g12v2.py.bak` and `04_decisions_log_pre_g12v2.bak`.
 
 | Note | Gate and place | What it says | Source |
 | --- | --- | --- | --- |
@@ -404,6 +438,16 @@ Each note is one sentence at the earlier rule. It says what a later passed gate 
 | N28 | Gate 5 H, "Not separate tracks" | SB-020's chemistry is skill (Gate 6 B); the own-player level is Gate 7 B1's curve | XF-491 |
 | N29, N30 | Gate 6's version 7, 6 and 3 notes | "At least its stated worth"; the version 6 and 3 trick costs marked superseded | XF-488 |
 | N31 | Decisions log ED-123 and ED-128 | The same reading, and ED-123 points to ED-128 | XF-488 |
+| N32 | Gate 7 C6, the "A raid lost" row | Henchmen: downed, not killed, in another player's raid once the outbound meter is full. Crew: the legends are the Retired. Followers: as henchmen in an NPC raid; in another player's raid they reboot at no cost and are never lost or captured | ED-230 (a1 R-1); Gate 9 A3, W1, E4; ED-225 |
+| N34 | Gate 7 B4, the fee line | No death fee for a visit | Gate 9 A3 (a1 R-1) |
+| N35 | Gate 9 W1 | The legends are the Retired; the free reboot is ED-230's rule, written at Gate 7 C6 | ED-225, ED-230 (a1 R-1, M-5) |
+| N36 | Gate 9 E4 | Followers' reboot: ED-230, written at Gate 7 C6 | ED-230 (a1 R-1) |
+| N37 | Gate 9 A2, the Grudge Book row | The Lead Book travels with the character; each lead belongs to the world it was heard in | Gate 11 J (ED-218; a1 M-2) |
+| N38 | Gate 6 C.6, "The one line behind every game" | Read "at least its stated worth" | XF-488 (a1 M-3) |
+| N39 | Gate 5 H, the Gate 53 line | Tags N11's rename | XF-546 (a1 M-12) |
+| N40 | Gate 4: `build.py`, and the text and workbook rebuilt from it | N13, N14, N16 and N17 moved into the build script, so a rebuild keeps them; the workbook's three matching cells now carry them | a1 M-4 |
+
+N33 is not used (N32 holds the three cells of one row).
 
 ---
 
@@ -418,7 +462,7 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 | GP-03 | **What a legend does once you hold it**: its trick or curse, how it costs (P6), what happens to it on a visit to another world and whether it counts as held there (findings_a5 M-9) | Once per world (Gate 10 rarity); only NPCs take one; sale, loss and relocation are Gate 22's under Gate 9 A2 and A3 (ED-215, ED-221); each link of its chain among at least 4 candidate sites (Gate 11 J) | 22 |
 | GP-04 | **Prototypes from theft to Mk. III**: how a stolen Mk. 0 becomes a field-tested Mk. III by acts, not time | Gate 5 A rule 2 (no progress from time or risk-free repetition); Gate 8 A5 (Era 1 sees only grounded items); heat is Gate 45's | 20, 45 |
 | GP-05 | **Sci-fi faction weapons without joining**: the factions stay contracts only, so how does a player get a plasma rifle, and what limits it? | Gate 9 D1 (not joinable); Gate 8 (Era 2 only); C.6 (everything that makes you stronger costs money) | 21 |
-| GP-06 | **The arms trade's routes**: counter, black market from the first plot, the shadow web store, fences, deliveries to steal, frisks once the police return on Day 1 | Gate 8 B3; XD-10 (ED-132); Gate 4 B (which sellers want clean cash) and I1 (resale ladders) | 23, 45 |
+| GP-06 | **The arms trade's routes**: counter, black market from the first plot, the shadow web store, fences, deliveries to steal, frisks once the police return on Day 1 | Gate 8 B3; XD-10 (ED-132; XG-147, its whole spec Gate 89's, ED-231); Gate 4 B (which sellers want clean cash) and I1 (resale ladders) | 23, 45, 89 |
 | GP-07 | **Skins that move**: which skins roam, who carries them, which are contested | Gate 11 A10, B17 (MI-046's line; Chop Radio); a skin carries no stats (Gate 6 G; Gate 25 (5)) | 25 |
 | GP-08 | **Handloading that earns its place**: the strategy or payoff of the bench | C0 (l); Gate 6 E (consumables are replaced, never repaired); Gate 7 D (carrying) | 26 |
 | GP-09 | **Arming the crew**: henchmen tiers, aim and break points, weapons as a sink for the crew | Gate 7 C2 (tiers; Gate 27 writes the combat numbers); Gate 4 F006 and F049 | 27 |
@@ -427,7 +471,7 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 | GP-12 | **Troop 66's arms**: menace without ever being offered to the player | R-8; D-59 to D-61; XQ-11; roadmap Gates 13 (6) and 17 | 13, 17 |
 | GP-13 | **Melee as a grammar**: SB-008's reach classes against the dojos' rule that moves are skill, never rated | Gate 6 D.6; SB-008 | 13, 27 |
 | GP-14 | **"Every known weapon in existence"**: families at risk of being missed (the families no session 1 idea covers) | ED-006 (every family and notable type, with several original patterns); Gate 28's sample of ten | 13 to 22, 28 |
-| GP-15 | **Weapons in competitions**: safari rifles, the Death Race's mounts, Citizen Strike's oddballs | Gate 6 D.2, D.7, D.9 (slots and grades; the oddball exception) | 17, 18, 66, 71 |
+| GP-15 | **Weapons in competitions**: safari rifles, the Death Race's mounts, Citizen Strike's oddballs | Gate 6 D.2, D.7, D.9 (slots and grades; the oddball exception); Troop 66 tops bracket T5 in every game it plays (Gate 6 A), so competition weapons reach it: XQ-11, ED-011 and R-8 bind | 17, 18, 66, 71 |
 | GP-16 | **Second-hand arms and provenance**: what a used or famous weapon is worth | Gate 4 I1 (store-new at most 70%; parts removed 40%); I8 (colour) | 23, 25 |
 
 ---
@@ -441,7 +485,7 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 - **(e) Originality.** This gate adds no name. Labels it adds are program IDs (XL-nnn, GP-nn), not names in the game.
 - **(f) Limits.** R-8 holds. The only R-8 matter touched is Troop 66's arms, listed as a gap with its rule (GP-12).
 - **(g) Ideas.** No idea lands in Gate 12. E1 confirms Phase 1's landings and records that no declined idea is named for Phase 1.
-- **(h) Proposals.** ED-113's band stays a proposal for Rachel (B1). ED-222 to ED-229 are this program's calls under her no-blockers rule, open to her veto. The story and map questions still open stay marked: XQ-23, XQ-39's follow-up, XQ-43 to XQ-47, XF-571, XF-603's courtesy note and MI-157's identity (`../CROSS_THREAD_QUESTIONS.md`).
+- **(h) Proposals.** ED-113's band stays a proposal for Rachel (B1). ED-222 to ED-231 are this program's calls under her no-blockers rule, open to her veto. The story and map questions still open stay marked: XQ-23, XQ-39's follow-up, XQ-43 to XQ-47, XF-571, XF-603's courtesy note and MI-157's identity (`../CROSS_THREAD_QUESTIONS.md`).
 - **(i) Stands.** Gates 1 to 11 still stand: every note in F records a change their own critics or decisions already made, or one settled here without changing a design (B3). Sources: the gates read at this commit. The story's documents are the 9 December exports (`../PATHS_IN_THIS_REPO.md`), marked so. The map ledger ends at session 6. Appendix C and D are v2.12 and v1, as cited in Gate 1.
 - **(j) Feel and presentation.** No activity or competition is specified here.
 - **(k) Troop 66.** No game or system with Troop 66 is specified. GP-12 carries XQ-11's rule into session 2.
@@ -451,9 +495,9 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 
 ## I. Decisions, ledger rows and questions
 
-**Decisions** (`../04_decisions_log.md`, section 5): ED-222 (notes in passed gates at integration), ED-223 (Premium Tier per follower), ED-224 (bracket and track labels), ED-225 ("legend" and "the Retired"), ED-226 (the live register is Gate 12 C), ED-227 (the cross-system table and XL IDs), ED-228 (play styles and hours of play), ED-229 (T2's Rep per rank inside Gate 5 G's pacing and Gate 9's meter).
+**Decisions** (`../04_decisions_log.md`, section 5): ED-222 (notes in passed gates at integration), ED-223 (Premium Tier per follower), ED-224 (bracket and track labels), ED-225 ("legend" and "the Retired"), ED-226 (the live register is Gate 12 C), ED-227 (the cross-system table and XL IDs), ED-228 (play styles and hours of play), ED-229 (T2's Rep per rank inside Gate 5 G's pacing and Gate 9's meter; amended in version 2 to name Gates 36 to 46), ED-230 (followers and henchmen in a raid, version 2), ED-231 (XG-147, the shadow web store's row and owner, version 2). ED-225 is amended in version 2 (the forward rule).
 
-**Findings ledger.** XF-620 is opened: Mister Spare is not on Gate 3 E1's list, and Gate 31 checks it. The Phase 1 parts of XF-546, XF-563, XF-564, XF-566, XF-567, XF-577, XF-596 and XF-597 are closed by F's notes. XF-547 stays open for Gate 9's next touch, Gate 53 and XC-08; XF-555 stays open for Gates 45, 53, 87 and 89. XF-488 is closed, and XF-491's Gate 12 part (Gate 57's stays open). XF-578 stays open for Gate 89 and XF-580 for Gate 92.
+**Findings ledger.** XF-620 is opened: Mister Spare is not on Gate 3 E1's list, and Gate 31 checks it. The Phase 1 parts of XF-546, XF-563, XF-564, XF-566, XF-567, XF-577, XF-596 and XF-597 are closed by F's notes. XF-547 stays open for Gate 53 and XC-08 (its Gate 9 part is closed: Gate 9 E1 keeps the head off the raid list); XF-555 stays open for Gates 45, 53, 87 and 89. XF-488 is closed, and XF-491's Gate 12 part (Gate 57's stays open). XF-578 stays open for Gate 89 and XF-580 for Gate 92. Version 2: attempt 1's findings are XF-621 to XF-624; XF-598's Gate 12 part is done (B2a); XF-599 is widened to A10's rows and every integration gate (XF-619 O-6).
 
 **Questions.** None new. The open cross-thread questions are as listed under (h). None of them holds a Phase 1 rule that this gate checks.
 
@@ -466,7 +510,9 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 | 1 to 11 | The notes in F; the register in C | Their own sections, as cited |
 | 13 to 28 | GP-01 to GP-16; the cross-system table's rows owed by Phase 2 | Idea session 2 and Phase 2's gates; Gate 28 adds Phase 2's links |
 | 28, 34, 46, 54, 76, 88 | Each adds its phase's links to `cross_system_table.md` and revises C | Integration |
-| 89 | ED-229 binds the gate that sets T2's Rep per rank (with Gate 9's meter); the island's rung (XF-578) | Empire systems |
+| 36 to 46 | ED-229 binds T2's Rep per rank (Gate 5 T2's owners) inside Gate 5 G's pacing, with Gate 9's meter on top | The crime specs |
+| 71 | Which rung a sponsor challenge at the Velvet Major's final takes (D28) | Citizen Strike |
+| 89 | XG-147: the shadow web store's whole spec (ED-231); the island's rung (XF-578) | Empire systems |
 | 92 | ED-223's price is checked with the rest; XF-580's pacing check | The economy model, version 2 |
 | 97 | Needs `cross_system_table.md` closed | The design bible |
 
@@ -474,11 +520,38 @@ Roadmap Phase 2: "Idea session 2 (arms, legends, prototypes) runs before this ph
 
 ## K. Record (author's self-check against the acceptance)
 
-1. **No contradiction between the foundation gates.** B1 reads every logged seam (24), B2 every hand-off between Phase 1 gates (15), B4 the shared terms (15) and B5 the names. Five contradictions or misreadings were found (B3). Two were real disagreements: the play-style hours and Premium Tier's unit. Two were words used two ways: T1 to T5, and "legend". One was a limit a pacing table did not name: the meter. All five are settled by logged decisions. Every earlier text that a later gate changed now says so at the rule (F, 31 notes). Met.
-2. **Every XG row still has an owning gate.** All 146 rows, read against the roadmap's 100 entries (C). The Phase 1 parts are marked, and the two owners Gate 8 added are carried. Met.
-3. **The economy, stats and progression models agree on every shared number.** D's 27 rows agree, after ED-223 (F047) and ED-228 (play-style hours). Gate 6 E's T5 wear check is a declared hand-off to Gate 92 with no disagreeing figure. Gate 4's workbook matches. Met.
-4. **Idea session 1's adopted ideas that land in Phase 1 are carried; every cross-system link of the phase is in the cross-system table.** E1: SB-014, SB-018 and SB-039 in Gate 3, SB-020 in Gate 6; the map ideas landed in Gates 2, 4, 5, 7, 9 and 11. E2: 161 links. Each Phase 1 pair is written on both sides, and each later side names the gate that owes it. Met.
+1. **No contradiction between the foundation gates.** B1 reads every logged seam (24), B2 every hand-off between Phase 1 gates (17, with B2a's 19.4 map), B4 the shared terms (15) and B5 the names. Six contradictions or misreadings were found (B3). Three were real disagreements: the play-style hours, Premium Tier's unit and followers lost in a raid (found by attempt 1). Two were words used two ways: T1 to T5, and "legend". One was a limit a pacing table did not name: the meter. All six are settled by logged decisions. Every earlier text that a later gate changed now says so at the rule (F, notes N1 to N40). Met.
+2. **Every XG row still has an owning gate.** All 147 rows (XG-147 added for XD-10), read against the roadmap's 100 entries (C). The Phase 1 parts are marked, and the two owners Gate 8 added are carried. Met.
+3. **The economy, stats and progression models agree on every shared number.** D's 30 rows agree, after ED-223 (F047) and ED-228 (play-style hours). Gate 6 E's T5 wear check is a declared hand-off to Gate 92 with no disagreeing figure. Gate 4's workbook matches. Met.
+4. **Idea session 1's adopted ideas that land in Phase 1 are carried; every cross-system link of the phase is in the cross-system table.** E1: SB-014, SB-018 and SB-039 in Gate 3, SB-020 in Gate 6; the map ideas landed in Gates 2, 4, 5, 7, 9 and 11. E2: 163 links. Each Phase 1 pair is written on both sides (XL-019 in part, its rest owed by Gate 11's next touch), and each later side names the gate that owes it. Met.
 
 **The roadmap's deliverable.** The cross-check (A, B, D), the revised register (C) and the gap list for session 2 (G) are all here, with the cross-system table beside the gates.
 
 **Sources and their versions (R-9).** No source changed since Gate 11: the story exports of 9 December, the map ledger to MI-200, and Appendix C v2.12 and D v1.
+
+---
+
+## L. Fixes in version 2 (attempt 1, `../reviews/gate-12/findings_a1.md`)
+
+Attempt 1 was REVISE: 2 required, 13 minor, 2 optional (ledger XF-621 to XF-624). Version 1 is archived at `../working/gate-12_foundations_integration_pre_g12v2_archive.md`, and the table at `../working/cross_system_table_pre_g12v2_archive.md`.
+
+| Finding | Fix | Where |
+| --- | --- | --- |
+| R-1 Followers lost in a player raid: Gate 7 C6 against Gate 9 W1 and E4; two smaller narrowings not noted | ED-230 chooses: in another player's raid a downed follower reboots free, is never captured and is no W1 loss; in an NPC raid Gate 7 C6 stands. Henchmen are downed at a full meter; no visit death fee. Gate 9's "Gate 7 C5" reads as ED-230 | B3 (6); F N32, N34 to N36; XL-054 |
+| R-2 No register row for XD-10 | XG-147 added, with Gate 89 owning the whole spec (flash auctions and delivery routes included) and the roadmap note added at Gate 89 (ED-231); its era (Gate 8 B3) and mode; XD-11 named in XG-004 with Gate 7 C5 as its Phase 1 part | C (changes, XG-004, XG-147); roadmap Gate 89; G (GP-06); J |
+| M-1 Two links missing | XL-162 (Gate 5 E T8 U, Gates 49 and 50) and XL-163 (Gate 2 field 12, Gate 6) | Table; E2 |
+| M-2 XL-110 and XL-019 | Gate 9 A2 note for the Lead Book (N37); XL-019 marked written in part, the rest owed by Gate 11's next touch (XF-614) | F; table; B2 |
+| M-3 XF-488 not at C.6's rule line | Note at Gate 6 C.6 (N38) | F |
+| M-4 Gate 4's notes outside build.py | Moved into `build.py`; text and workbook rebuilt (N40) | D; F |
+| M-5 ED-225 narrower than B3 (4) | ED-225 amended with the forward rule; notes at Gate 7 C6 and Gate 9 W1 (N32, N35) | B3 (4); B4 |
+| M-6 E1's map ideas | MI-121, 122, 125, 126, 127, 131, 147, 153 and 157 added; "nine rows" | E1 |
+| M-7 XF-598 and XF-619 O-6 | B2a maps Gate 11 C to 19.4; O-1's lines left to field 19 at each owning gate; XF-599 widened | B2a; ledger |
+| M-8 ED-229's owner | Gates 36 to 46, as Gate 5 T2 lists | B3 (5); J; ED-229 amended |
+| M-9 XG-135 to XG-140 labels | Each row's own direction restored | C |
+| M-10 Citizen Strike's rung | D28; handed to Gate 71 by name | D; J |
+| M-11 XF-547 | Its Gate 9 part closed | I; ledger |
+| M-12 ED-226 and N11 | ED-226 named as a process change in F; N11 tagged (N39) | F |
+| M-13 P13 gloss; "play style" | B3 (1) cites Gate 5 G's rule; "play style" added to B4 with a reading | B3; B4 |
+| O-1 | GP-15 cites XQ-11, ED-011 and R-8 | G |
+| O-2 | D29 and D30 | D |
+

@@ -152,6 +152,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-09 | **11 of 100** | **Gate 11 PASSED** at attempt 5 (0 required, 11 minor to the ledger, XF-608 to XF-618; optionals XF-619). The information rule (version 5, rebuilt from XE-04: the live set, declared channels, the A11 outputs table; legends NPC-only) stands. XF-606 and XE-04 closed. Next: Gate 12, Phase 1 integration |
 | 2026-12-09 | 11 of 100 | Gate 12 version 1 written: the Phase 1 integration (gates/gate-12_foundations_integration.md): Gates 1 to 11 cross-checked (24 seams, 5 contradictions settled), the revised register (146 XG rows, each with an owning gate), 27 shared numbers checked, the cross-system table (gates/cross_system_table.md, XL-001 to XL-161), 31 notes in passed gates (archived first), the gap list GP-01 to GP-16 for idea session 2; ED-222 to ED-229; XF-620. Attempt 1 in review |
 | 2026-12-09 | 11 of 100 | Gate 12 attempt 1: REVISE (2 required: followers lost in a player raid, Gate 7 against Gate 9, unsettled; no register row for XD-10's shadow web store; 13 minor; XF-621 to XF-624). Version 2 next |
+| 2026-12-09 | 11 of 100 | Gate 12 version 2 written: R-1 settled (ED-230: followers downed in another player's raid reboot free; NPC raids keep Gate 7 C6), R-2 fixed (XG-147 for XD-10, Gate 89 owns the store's spec, ED-231), minors fixed (XL-162, XL-163, Gate 4 notes into build.py, B2a's 19.4 map); notes N32 to N40 archived first. Attempt 2 in review |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

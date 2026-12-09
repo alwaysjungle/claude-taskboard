@@ -353,7 +353,7 @@ A **casual** player (about 5 hours a week) and a **grinder** (about 20) need the
 - **Gate 11:** the phone's pages, including the Ledger.
 - **Gate 84:** may lengthen the fresh cut's one in-game day (one hour of play) as a tuning number (P9).
 - **Gate 87:** the size of *Fortuna Living*'s spread.
-- **Gate 53:** an appraisal basis for T10's 5% fee on exploits with no taxidermy price or purse (a register, a pink slip, colours, a vault plate, the Krane's head).
+- **Gate 53:** an appraisal basis for T10's 5% fee on exploits with no taxidermy price or purse (a register, a pink slip, colours, a vault plate, the Krane's head; Gate 12 note, XF-546: not "the R-800 skull").
 - **Each spec gate:** its track's full ranks.
 - **Gate 92:** G's hours.
 

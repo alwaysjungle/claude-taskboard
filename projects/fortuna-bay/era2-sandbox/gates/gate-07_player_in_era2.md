@@ -145,7 +145,7 @@ An injury is a named condition with an open-world effect, an **injury term** tha
 - **Everything carried and not worn drops where he died:** cash, the backpack's and duffels' contents, loot. It stays for **ten real minutes** for anyone to take (gangs, invaders, passers-by), long enough for a run back from a nearby clinic or base; after that it is gone. "No Funny Money" makes this the sting (Gate 4: cash is physical). **Gate 12 note (ED-222):** on a visit, Gate 9 A3 narrows this: a visitor's visit loot is never left for anyone to take (NPC takes return to their source, the host's own goods to the host; only the host's job bag drops where the visitor fell), and a visitor who dies for the last time carries no cash (XF-577, XF-597). From Day 1 on the Krane's head is never carried, so no drop, trophy-part or arrest rule here reaches it (Gate 8 B4; XF-555).
 - **Worn gear stays with him** and loses 10 condition (Gate 6 E).
 - **He wakes with one injury** from what killed him (B3).
-- **A fee:** $10k at a clinic (any cash), nothing at his own base, the hotel's rate at the Alibi.
+- **A fee:** $10k at a clinic (any cash), nothing at his own base, the hotel's rate at the Alibi. **Gate 12 note (ED-222):** no death fee is charged for a visit (Gate 9 A3, death as a visitor).
 - **The vehicle** he was in stays where it is, with its trunk (D2), until towed, stolen or burned.
 - **No story state changes,** as DOC-04 section 4 says.
 
@@ -288,7 +288,7 @@ Rachel's XD-11, verbatim: "also you can make anyone a brain link user by having 
 | **Unpaid** | Walk after 2 days; one in five sells the floor plan (C.6) | By loyalty step (C3) | Never walk; unpaid bandwidth throttles them and darkens firmware |
 | **Injury** | Off the roster until treated (B3) | Injury term in person games (B3) | As henchmen |
 | **Arrest** (Gate 45) | Released on a fee Gate 45 sets | As henchmen | As henchmen |
-| **A raid lost** (C.3) | Henchmen downed in the raid die | **Downed named crew and legends are left injured, never killed by one raid** (C.3: "Nobody is wiped out in a single night"); Gate 9 may add capture | As henchmen |
+| **A raid lost** (C.3) | Henchmen downed in the raid die. **Gate 12 note (ED-230):** in a raid by another player, once the raided world's outbound meter is full they are downed, not killed (Gate 9 A3) | **Downed named crew and legends are left injured, never killed by one raid** (C.3: "Nobody is wiped out in a single night"); Gate 9 may add capture. **Gate 12 note (ED-225):** the legends here are the Retired (MI-153) | As henchmen in an NPC raid (C.3): they die and the chip is lost. **Gate 12 note (ED-230):** in a raid by another player, a downed follower reboots at no cost and is never lost or captured (Gate 9 A3 W1, E4) |
 | **Bates** | — | — | Reboots, EMP, ad freezes, the recall, a Jailbreak hunt, the kill-switch (C5) |
 
 **Wages and upgrades match C.6 and Gate 4:** wages per in-game day from the safe (F049: $1k, $3k, $10k); training $50k to $2M per member per tier (F006); unpaid walk out and some sell the floor plan (C.6). New prices this gate adds, for Gate 92: the hiring week, a legend's fee, the crew retainer, the surgery chip, firmware packs, Tilly Mute, the Occupants' fees, clinic prices.

@@ -1,3 +1,11 @@
+> **TAKEOVER NOTE (9 December 2026, about 02:45Z, claude-f on the taskboard, task T-007). This note is kept current at the end of every session; the handoff note below is the last one written before the move.**
+>
+> - **Progress: 8 of 100** (the checker's count: `python3 projects/fortuna-bay/era2-sandbox/tools/check_gates.py` prints `Passed gates on record: 8 [1..8]` and `OK`). Work branch `era2-program`; never merged to `main`.
+> - **Phase 0 done this session:** rushed work archived unchanged on branch `archive/era2-rushed` and audited in `working/rushed_work_audit.md` (ED-200: counts zero; 18 contradictions listed for the authors of Gates 59 to 65 and 74; 15 keepers for a later idea session); `working/takeover_check.md` written.
+> - **Launch window (XD-12):** the window that opened at 20:00Z on 8 December was spent before the handoff. The next opens at **20:00Z (2 PM Central) on 9 December**. No agent was launched in Phase 0.
+> - **Next, in this order (unchanged from the handoff note):** append the T-007 findings format to `reviews/gate-10/brief_a2.md` and `reviews/gate-11/brief_a1.md` (own commit); at 20:00Z run XE-03 (four together), then the Gate 10 a2 critic, then the Gate 11 a1 critic; write the XE-03 diagnosis, rebuild Gate 9 as v4 (archive v3 first), brief_a4, its critic. Then Gate 12 and on. The rushed-work idea session (four launches) waits for a window with four spare.
+> - **Next free IDs:** ED-201, XF-574, XQ-47, XC-10, XE-04, SB-049.
+
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >
 > - **Progress: 8 of 100.** Gates 1 to 8 passed. Rules: `00_program.md` (section 3, the workflow and XD-12's agent counts: one critic per attempt, research team of 4 after three failures, at most 8 launches per 24 hours from 2 PM Central).

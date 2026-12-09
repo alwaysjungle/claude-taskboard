@@ -1,16 +1,23 @@
-# Gate 9: Multiplayer, invasions and persistence (version 3)
+# Gate 9: Multiplayer, invasions and persistence (version 4)
 
 This is the deliverable of roadmap Gate 9 (`../01_roadmap.md` version 8). It needs Gates 4 and 7, which have both passed (Gate 8, which it also builds on, passed on 8 December). It sets who plays with whom in Era 2 and how: co-op, gang invasions (C.2), base raids (C.3), blood feuds (C.4), hosted competitions, sponsor challenges (XD-05, with Gate 74), offline play, and what is saved per character and per world. It gives every row of Gate 1's register its mode (solo, co-op, competitive, invadable, raidable), and it turns C.4's fairness rules into numbers.
 
-Every number here is a tuning placeholder (R-10). Every call made in Rachel's place is logged in `../04_decisions_log.md` as ED-163 to ED-172 (several amended in versions 2 and 3) and ED-173 to ED-183, and stands until she vetoes it (XD-03). Questions for other threads are XQ-44 and XQ-45.
+Every number here is a tuning placeholder (R-10). Every call made in Rachel's place is logged in `../04_decisions_log.md` as ED-163 to ED-183 (several amended in versions 2 to 4) and ED-202 to ED-209, and stands until she vetoes it (XD-03). Questions for other threads are XQ-44 and XQ-45.
 
-**Version 3** fixes attempt 2's six required findings (`../reviews/gate-09/findings_a2.md`): a Vendetta buys one feud round, in person or by contract, and the target can buy peace (F2, F5, F6); Era 2 keeps one rolling save per world, so no load undoes a transfer (A8); A7 caps what any world receives from other worlds, by stage, so alternate accounts cannot multiply it; the rank gap is one-way and measured against the crew's effective rank, so a notorious player is always reachable (D3, E1); head mounts and Bolt Club heads have rows (X14, X15) and raids take one wall item; Davey is a duel (solo) and Kuthulu needs exactly four. Section L records both rounds of fixes. **Version 2** fixed attempt 1's ten. Versions 1 and 2 are archived in `../working/`.
+**Version 4** is the rebuild after escalation XE-03 (three failed reviews; the research team's reports and the diagnosis are in `../reviews/gate-09/research/`). It changes the structure, not the numbers:
+- **One door, two meters (A3, which absorbs version 3's A7).** Nothing reaches a world because of another player except as an entry the game's service holds (A8). Every entry, whether value another player supplied or a reward the game mints because another player acted, is metered when it is made: against the receiver's weekly inbound meter, and, where it was taken by force or fee, against the loser's weekly outbound meter. Both are keyed on Gate 4 C's effective stage. Version 3's three leaks (a host keeping visitors' buy-ins, a host's harvest, Open Wire on a staged drop-in) are entries like any other.
+- **One key (A3, "Stages and Gate 4 J8").** Every cap reads Gate 4 C's effective stage, never base size. J8 is quoted as written and applies to its five named fees only.
+- **Rights belong to their holder (F2, F6).** The feud token is renamed the **Grudge**; only its holder can spend it or let it go. Buy peace is deleted. The drain a feud can cause is bounded by the outbound meter and the repeat rule, not by the token's life.
+- **One clock rule (A5).** Exposure windows count the exposed player's online hours from when the result is applied; protection windows stay in real time.
+
+Section L records every round of fixes. Versions 1 to 3 are archived in `../working/`.
 
 **Sources read for this version (8 December 2026):**
 - GDD Appendix C v2.12: C.2 (Rival Gang Invasions), C.3 (Land Plots and Player Bases), C.4 (Blood Feuds), C.13, C.14 and C.16 (open items).
 - Rachel's directions: map MD-03 (bases, invasions, the blood feud: "similar to souls like games"); XD-05 (the sponsor challenge and the broadcast); XD-10 and XD-11; story D-29, D-59 to D-63, D-66 and D-81.
 - Gate 1 (sections B, D and E: XQ-16, XQ-27 to XQ-29; MI-118 lands here), Gate 2 (template field 21; the duel's "A duel never starts a feud"), Gate 4 (A, E3, I3 to I14, J8), Gate 5 (T2, T3, T15, C and the hand-offs to Gate 9), Gate 6 (brackets T1 to T5, B and C), Gate 7 (B2, B4, C, C6, C7 and F), Gate 8 (B3, B4, A3 and A4).
-- The decisions log (ED-001 to ED-178), the conflict register (XC-01 to XC-09) and the findings ledger (to XF-565).
+- The decisions log (ED-001 to ED-201), the conflict register (XC-01 to XC-09) and the findings ledger (to XF-575).
+- **For version 4:** attempt 3's findings (`../reviews/gate-09/findings_a3.md`) and the XE-03 reports and diagnosis (`../reviews/gate-09/research/`).
 - The map idea ledger: MI-040, MI-102, MI-114, MI-118 (lands here); MI-119 and MI-120, both **declined** by the map's critics (J); the sandbox idea ledger's index and SB-011 (Second-Hand Arms, adopted, lands at Gate 31, with Gate 5's band hand-off).
 - Gate 5's hand-off list for Gate 9 (ED-092, ED-105), C.12 (player-posted contracts), C.15 (collection runs).
 - The story thread's answers of 8 December about 20:45Z (XQ-39's follow-up, XQ-42, XQ-43, ACT-06 and ACT-08), saved in `../working/story_answers_2026-12-08b.md`; none changes a rule here.
@@ -28,7 +35,7 @@ Every player has a **world**: their own Fortuna Bay in Era 2, with their own sur
 
 ### A2. What is saved where
 
-| Saved with the **character** (it travels with the player into any world) | Saved with the **world** (it leaves only by a transfer A3 names) |
+| Saved with the **character** (it travels with the player into any world) | Saved with the **world** (it leaves only by an entry A3 names) |
 | --- | --- |
 | The survivor's looks, base ratings and game levels (Gate 7 B1), injuries (Gate 7 B3) | Bases, plots, deeds and every module (C.3) |
 | Worn gear and the weapons in hand or holstered, with their wear (Gate 6 E) | Safes and every dollar in them; garages and every vehicle |
@@ -40,87 +47,121 @@ Every player has a **world**: their own Fortuna Bay in Era 2, with their own sur
 
 **HQ-bound persistence (XG-090; GDD section 10: "account/HQ-bound persistence protecting player garages, sneaker walls, and core syndicate assets").** Everything in the right-hand column is bound to the world. Within it, three things are **HQ-bound**, meaning no visitor can ever take them, only damage or deface them: the garage's vehicles (a raider can wreck a car in the bay, never drive it out), the sneaker wall (Gate 80), and the Krane's head (Gate 8 B4). Everything else a raider can reach follows C.3's raid rules (E).
 
-### A3. What crosses between worlds: one closed list (ED-163, amended)
+### A3. The ledger between worlds: one door, two meters (ED-163, ED-174 and ED-206)
 
 **A visitor brings no cash.** A visitor brings their worn gear, the weapons they carry, and the tools a rule names (SB-011's cutter kit, F7). A visitor's own vehicle comes only as a competition's entry or a pink-slip stake (G2), or as an invader's gang car (D4). Cash, loot, deeds and goods stay in their own world.
 
-**What may cross, and nothing else.** Every transfer between two worlds is one of these rows. A rule elsewhere in this gate that moves something points to a row here; anything not listed stays in the world it is in.
+**The invariant (one door).** Nothing reaches a world because of another player except as an **entry** that the game's service holds and applies in order (A8). An entry is either:
+- **value another player supplied**: anything another player's world or character paid, lost or carried in, counted at its Gate 4 value, including buy-ins pooled into a purse and chrome cut from a visitor; or
+- **a reward the game mints because another player acted**: Open Wire's pay, D5's bonuses, Rep, Notoriety points and trophies won from other players.
 
-| # | Transfer | From → to | Colour | Cap |
-| --- | --- | --- | --- | --- |
-| X1 | A co-op guest's cut (C2) | Host's job → guest's safe | As the job pays (Gate 4 I8) | An equal share at most |
-| X2 | An invader's cut of a bag carried to the drop (D4) | Host's job → invader's safe | Dirty | 30% of the bag |
-| X3 | Tribute, including hush money (D4) | Host → invader's safe | Dirty | the J8 cap for the host's stage |
-| X4 | Raid cash (E2) | Owner's safe → raider's safe | Dirty | The loss cap (E2, F3) |
-| X5 | A no-cash prize taken in a raid (Gate 4 I14) | Owner's wall → raider's reliquary | None (never sold) | **One wall item per raid** (X5 or X14) |
-| X6 | Taken colours (D5), a feud's trophy (F6), a sponsor-challenge trophy (G4) | → the winner's base | None (never sold, I14) | One per event |
-| X7 | A ransom (E4) | Owner → raider's safe | Dirty | 10 in-game days of the member's wage, and the J8 cap |
-| X8 | Hitmen's takings (F5) | Target's safe → hirer's safe | Dirty | Half the loss cap |
-| X9 | A competition's purse or pot (G2) | The host's event → winner's safe | As Gate 4 I8 (clean for a sanctioned event) | The purse, paid once (I5) |
-| X10 | A pink-slip stake (G2; XF-329) | Loser's garage → winner's garage | A sanctioned race takes **only clean-titled cars** as stakes, and the car keeps its clean title; a street race's stake goes dirty (Gate 4 I8) | One car per event |
-| X11 | A harvested chrome part (F7; SB-011), when a visitor harvests a host | Downed host → the visitor's world's fence | Dirty | One part per fight |
-| X12 | A buy-in or a challenge fee (G2, G4) | Visitor's safe → the event, or Bates | Clean for sanctioned events and challenges | The fee |
-| X13 | A player-posted contract's reward (below) | Poster's safe → taker's safe | Dirty | The J8 cap for the **taker's** stage per contract |
-| X14 | A boss head mount carried out in a raid or feud raid (Gate 5 T10 and C; C.14; XF-547) | Owner's wall → raider's base | Dirty, so never sold (Gate 4 I8); its Ledger entry stays in the owner's world marked "taken by" the raider, who may certify it in their own name (T10); its Notoriety points go with it (Gate 5 C) | **One wall item per raid** (X5 or X14); never the Krane's head (Gate 8 B4) |
-| X15 | A Bolt Club head won from a visiting player's bot (MI-114; Gate 4 C, I14) | Loser's bot → winner's reliquary | None (never sold) | One per bout; the bot goes home headless and is refitted at Gate 4's repair price |
+This holds whoever pays the entry (the other player, an event's pot or the game itself) and whichever world it lands in, the host's own included. A rule anywhere in this gate, or in a later gate, that gives anything because another player took part makes an entry and passes both meters below; a later gate adds a catalogue row, never an exemption. Anything a visitor picks up that makes no entry stays in the world it is in: loot a visitor still carries when the visit ends drops in the host's world (Gate 7 B4).
 
-**The J8 cap.** Gate 4 J8: no fee one player pays because of another may exceed 10% of the payer's hourly income. This gate uses about 10% of Gate 4 C's lowest play style's gross per hour at each stage: **$10k (S1: $109k an hour), $85k (S2: $850k), $400k (S3: $4.05M), $950k (S4: $9.6M)**. Gate 4 C sets the stage by the largest base, so a base size and a stage name the same cap (no base or Small S1, Medium S2, Large S3, Skyscraper or Island S4). It is not Gate 4 I2 (repeat targets), which this gate applies separately (F5).
+**The two meters.** Each entry is metered when it is made, by Gate 4 C's **effective stage** (below), per **real week** (A5):
 
-**A Calling Card** is a clue, not a transfer: whoever picks it up, guest or host, holds it with their character (A2).
+| Meter | Kept on | What it counts | S1 | S2 | S3 | S4 |
+| --- | --- | --- | --- | --- | --- | --- |
+| **Inbound, money** | The receiving world | Cash entries, and items at value (a car at its Gate 4 catalogue price, a chrome part at Mister Spare's price) | $200k | $1.7M | $8M | $19M |
+| **Inbound, trophies** | The receiving world | Never-sold items won from or taken from other players (X5, X6, X14, X15) | 2 | 2 | 2 | 2 |
+| **Inbound, progression** | The receiving character | Gang Rep from events against other players (D5, E2, F6, G5) | 150 Rep | 150 Rep | 150 Rep | 150 Rep |
+| | | Notoriety points from other players (invaded-mission points, Gate 5 C; certified taken trophies, T10) | 2 points | 2 points | 2 points | 2 points |
+| **Outbound** | The losing world | Everything other players take from it or cost it by force or fee: cash carried out, tribute and ransom paid, hitmen's takings, a part cut, a stake lost, a wall item taken, and **equipment wrecked and henchmen killed** by players (at Gate 4's repair price and Gate 7 C6's replacement price) | $400k | $3.4M | $16M | $38M |
 
-Equipment in a raid is **wrecked, never carried off** (E2). Nothing picked up in a host's world that this table does not name leaves it: loot a visitor still carries when the visit ends drops in the host's world (Gate 7 B4).
+The money figures are about two hours (inbound) and four hours (outbound) of Gate 4 C's lowest play style at that stage. Gate 92 tunes them.
 
-**Player-posted contracts** (C.12: "S players can post their own contracts for other players"; XG-084; roadmap Gate 46, "with Gate 9"). Deferred to Gate 46, bound by these rules: the poster pays the reward into escrow from their own safe when they post (X13); the taker runs the contract in the taker's own world, against an NPC target; a contract never names another player or another player's world; the reward is delivered dirty on completion; A7 applies, and a contract is never offered to the poster's pair.
+**How an entry is made.** In order: the entry is cut to the loser's outbound room, then to the receiver's inbound room; what does not fit is **not taken** and stays with the loser (cash in the safe, the part on the body, the item on the wall). An entry the game mints that does not fit the receiver's room is not paid. When a world's outbound meter is full, raids, feud rounds and hitmen on it still run for their own sake until the week turns, but nothing more is taken, wrecked or killed: equipment is knocked out, not broken, and henchmen are downed, not killed. NPC attacks (C.3) are not caused by a player and are not metered.
 
-**When a transfer happens, and quits (ED-173).** A transfer is made only when the visit's result stands in both worlds, at its end; until then nothing has crossed. No load ever undoes it (A8). **A quit or a disconnect counts against the quitter:**
+**Rep from one opponent.** Rep from events against the same other world counts in full once per real week; after that, at one tenth (Gate 4 I2's repeat rule, applied to players).
+
+**A contested outcome (ED-206).** A reward the game mints because another player acted (X17, D5's colours, invaded-mission points, Rep) is paid only if the visit was **contested**: the invader stayed at least **3 real minutes** after the drop, or died to the crew, or the bag changed hands. A visitor who quits before that has caused no contest: the job counts as not invaded, and nobody is paid for it (the quitter still drops a Calling Card, F1).
+
+**Pairs and linked accounts: entries are void.** Two players are a **pair** if they have shared a crew, a party or a private event in the last **7 real days**, or are on each other's friends list; accounts the platform reports as linked (same owner, device or payment account) are a pair for good. Between a pair, every entry except X1 is **void**: a raid, a feud round, an invasion, a capture, a hitman contract, a pink-slip race or a harvest between them takes nothing and pays nothing, and the loser loses nothing (the fight still happens, for its own sake). D5's bonuses and colours are not paid when the invader and any crew member are a pair. In any event a purse paid to one of a pair is the purse **less the other's buy-in**, so throwing a match to a friend pays nothing.
+
+**The only exemptions,** each with its reason:
+- **X1, a co-op guest's equal share** of a job they played: earned by their own play in that job, and never more than an equal share.
+- **The return of the receiver's own:** their own buy-in refunded, their own part or captive taken back, their own stake returned. Nothing new reaches the world.
+
+**The catalogue.** Every way value moves because of another player is one of these rows. A later gate extends the table (Gates 31, 46, 59 to 67, 87 and 89); every new row passes the meters above.
+
+| # | Entry | From → to | Colour | Meters | Per-event cap |
+| --- | --- | --- | --- | --- | --- |
+| X1 | A co-op guest's cut (C2) | Host's job → guest's safe | As the job pays (Gate 4 I8) | Exempt (earned by play) | An equal share at most |
+| X2 | An invader's cut of a bag carried to the drop (D4) | Host's job → invader's safe | Dirty | Inbound (the bag was never the host's holding, so no outbound) | 30% of the bag |
+| X3 | Tribute, including hush money (D4) | Host → invader's safe | Dirty | Inbound; outbound | The J8 cap for the host's stage (a J8 fee) |
+| X4 | Raid cash (E2) | Owner's safe → raider's safe (a raider with no base: the Alibi front desk, ED-161) | Dirty | Inbound; outbound | The loss cap (E2, F3) |
+| X5 | A no-cash prize taken in a raid (Gate 4 I14) | Owner's wall → raider's reliquary | None (never sold) | Trophies; outbound at its Gate 4 value | **One wall item per raid** (X5 or X14) |
+| X6 | Taken colours (D5), a feud's trophy (F6), a sponsor-challenge trophy (G4) | → the winner's base | None (never sold, I14) | Trophies | One per event |
+| X7 | A ransom (E4) | Owner → raider's safe | Dirty | Inbound; outbound | 10 in-game days of the member's wage (priced on its own, not a J8 fee) |
+| X8 | Hitmen's takings (F5) | Target's safe → hirer's safe | Dirty | Inbound; outbound | Half the loss cap, halved per repeat (F5) |
+| X9 | The part of a purse or pot made of other players' buy-ins (G2), **whoever wins, the host included** | The event → winner's safe | As Gate 4 I8 (clean for a sanctioned event) | Inbound | The purse, paid once (I5); the NPC-funded rest of a purse is ordinary pay |
+| X10 | A pink-slip stake (G2; XF-329) | Loser's garage → winner's garage | A sanctioned race takes **only clean-titled cars** and the car keeps its clean title; a street race's stake goes dirty (Gate 4 I8) | Inbound and outbound at its catalogue price; a stake that would not fit cannot be put up | One car per event |
+| X11 | A host's chrome part harvested by a visitor (F7; SB-011) | Downed host → Mister Spare in the visitor's world | Dirty | Inbound and outbound at Mister Spare's price, made **when his hold ends** (F7), so a take-back cancels it | One part per fight |
+| X12 | A buy-in or a challenge fee (G2, G4) | Visitor's safe → the event, or Bates | Clean for sanctioned events and challenges | None: the payer's own spend; what it funds is metered when paid out (X9) | The fee |
+| X13 | A player-posted contract's reward (below) | Poster's safe → taker's safe | Dirty | Inbound | Gate 46 sets it, inside the inbound meter |
+| X14 | A boss head mount carried out in a raid or feud raid (Gate 5 T10 and C; C.14; XF-547) | Owner's wall → raider's base | Dirty, as anything taken by force (Gate 4 I8); never sold, because Gate 4 I1's Gavel row takes only clean earned trophies and Mister Spare's fence refuses a taken mount. Its Ledger entry stays in the owner's world marked "taken by" the raider, who may certify it in their own name (T10) | Trophies; progression (its Notoriety points); outbound at its Gate 4 value | **One wall item per raid** (X5 or X14); never the Krane's head (Gate 8 B4) |
+| X15 | A Bolt Club head won from a visiting player's bot (MI-114; Gate 4 C, I14) | Loser's bot → winner's reliquary | None (never sold) | Trophies; outbound at the refit price | One per bout; the bot goes home headless and is refitted at Gate 4's repair price |
+| X16 | An invader's chrome part harvested by the host (F7) | Downed invader → Mister Spare in the host's world | Dirty | Inbound and outbound at Mister Spare's price, made when his hold ends (F7) | One part per fight |
+| X17 | Pay the game mints because a player invaded: Open Wire's +25% (D2), D5's +15% and +10% | The game → the crew's safes | As the job pays | Inbound; contested outcome only | As D2 and D5 |
+| X18 | Rep and Notoriety points won from other players (D5, E2, F6, G5; Gate 5 C) | The game → the character | — | Progression; contested outcome only | As each rule gives |
+| W1 | Equipment wrecked and henchmen killed by a player (E2; Gate 7 C6) | The owner's world → nobody (a loss with no receiver) | — | Outbound, at the repair or replacement price | As E2 |
+
+**Stages and Gate 4 J8 (ED-203).** Every cap in this gate reads Gate 4 C's **effective stage**: the stage set by net worth (cash plus holdings at their purchase price: S1 to $5M, S2 to $50M, S3 to $500M, S4 above), **capped by the holding owned**: "A player whose net worth passes a threshold without owning that stage's holding earns at the highest stage whose holding they own." The holdings (Gate 4 G): a Small base (H1) gives S1; a Medium or Large base (H2, H3) S2; a tower with 10 module floors (H4) S3; the completed tower (H5) S4. An island base is not on Gate 4 G's ladder: it counts as H3 (S2) until Gate 89 places it (XF-578). Base size is never a stage: it is used only for the turf-raid size band (E1) and the floor plan's price (E4).
+
+Gate 4 J8's row reads, in full: "Turf tax, protection, tribute, Lo Pike's tip, contracted hitmen | C.2, C.4, C.6 | 36 to 46, 45 | No more than 10% of the target's hourly income". The **target** is the player the cost falls on: the payer of the turf tax, protection, tribute and the tip; the hit's target for hitmen. This gate uses about 10% of Gate 4 C's lowest play style's gross per hour at the target's effective stage: **$10k (S1: $109k an hour), $85k (S2: $850k), $400k (S3: $4.05M), $950k (S4: $9.6M)**: "the J8 cap". It applies to those five costs only. The sit-down's price (F6), the ransom (E4) and the floor plan (E4) are not J8 costs and are priced on their own. Gate 9's own J8 row (Open Wire, the invaded-mission bonuses, the Most Wanted multiplier: "Inside I3: they reward risk, never heat") is met in D2 and D5. Gate 4 I2 (repeat targets) is a separate rule, which this gate applies to hitmen (F5) and to Rep from one opponent (above).
+
+**A Calling Card** is a clue, not an entry: whoever picks it up, guest or host, holds it with their character (A2).
+
+Equipment in a raid is **wrecked, never carried off** (E2; W1).
+
+**Player-posted contracts** (C.12: "S players can post their own contracts for other players"; XG-084; roadmap Gate 46, "with Gate 9"). Deferred to Gate 46, bound by these rules: the poster pays the reward into escrow from their own safe when they post (X13); the taker runs the contract in the taker's own world, against an NPC target; a contract never names another player or another player's world; the reward is delivered dirty on completion as an entry on the taker's inbound meter; a contract is never offered to the poster's pair.
+
+**When an entry is made, and quits (ED-173).** An entry is made only when the visit's result stands in both worlds, at its end; until then nothing has moved. No load ever undoes it (A8). **A quit or a disconnect counts against the quitter:**
 - an invader or raider who quits counts as killed: they drop a Calling Card (F1) and take nothing; a revenge invader who quits drops no card (G5) and takes nothing;
 - a guest who quits forfeits their cut (X1);
 - a host who quits mid-job fails the job, and no guest cut is paid;
-- an owner who quits during a raid counts as downed: the raid ends, and the raider takes the loss cap;
+- an owner who quits during a raid counts as downed: the raid ends, and the raider takes the loss cap (through the meters);
 - a competitor who quits forfeits, and their buy-in stays in the pot.
 
-**Death as a visitor.** A visitor who dies **for the last time** (after the respawns their mode gives) goes home (C.2). Their worn gear takes Gate 7 B4's 10 condition, and they wake at their own nearest wake point with one injury. They carry no cash, so nothing of theirs drops; what they were carrying of the host's drops in the host's world. No death fee is charged for a visit.
+**Death as a visitor.** A visitor who dies **for the last time** (after the respawns their mode gives) goes home (C.2). Their worn gear takes Gate 7 B4's 10 condition, and they wake at their own nearest wake point with one injury. They carry no cash, so nothing of theirs drops; what they were carrying of the host's drops in the host's world. No death fee is charged for a visit. (This narrows Gate 7 B4 for visitors, who lose no carried cash because they carry none: XF-577.)
 
 ### A4. Online and offline (C.16 answered; ED-164)
 
 - **Offline play** is every activity's solo mode, with NPC rivals (ED-164, amended). It reaches every track except: what is by nature against players (the T2 Street Boss seat and the boards that rank players, T13); and **the bosses that need other players** (C.14, Rachel's call: "the biggest need other players too, Kuthulu included"): **Kuthulu** (XG-051; Gate 8; C.14's Tier IV, "4 or more players": with C1's crew cap of 4, exactly **4**; ED-183) and the **Tier III** bosses (C.14: 2 to 4 players; XG-013, XG-030, XG-032), **except Barnacle Davey**, who fights a one-on-one dice-and-cutlass duel (C.14; Gate 8 XG-032 "Found: the duel"; Gate 49) and is solo, offline too (ED-183). An offline player cannot take those Ledger entries (T10) or their Notoriety points (T3). Everything else, Tier I and II bosses included, is soloable with henchmen.
 - **Offline bases face no PvP** (C.16's assumption, kept). While a player is offline, their bases are attacked only by NPC gangs (C.3) and by NPC hitmen another player has contracted (C.4; F5).
-- **Online, away and offline.** A player is **online** while their own world is running. A player visiting another world (as a guest, an invader or a competitor) is **away**: nothing a player does can enter their world (Vendetta invasions, turf and feud raids wait), but their bases count as offline for NPC attacks and hitmen. A player not running the game, or set to Offline, is **offline**.
+- **Online, away and offline.** A player is **online** while their own world is running. A player visiting another world (as a guest, an invader or a competitor) is **away**: nothing a player does can enter their world (Grudge invasions, turf and feud raids wait), but their bases count as offline for NPC attacks and hitmen. A player not running the game, or set to Offline, is **offline**.
 - **PvP comes only into a live session** (C.3: "PvP raids only happen while you are online, as in souls-likes"). A player who sets their game to **Offline** is never matched as a target and cannot invade, host for others or take a sponsor challenge.
 
-### A5. One clock across players (Gate 5's hand-off; ED-165)
+### A5. One clock across players (Gate 5's hand-off; ED-165, amended by ED-208)
 
-Each world keeps its own in-game clock (ED-094: one in-game day per hour of play). Everything between players runs on **real time**, because two worlds' in-game clocks never agree:
-- invasion limits (one per mission per session; one per invader per host per real hour, C.2);
-- feud windows (a Return Address is 72 real hours, C.4) and feud caps (two raids per pair per real day);
-- raid limits (E3);
-- the seasons of the Street Boss seat (one real month);
-- the boards that rank players: the Wall, the Lens and the *Fortuna Living* spread (Gate 5 T13) close at the end of each real calendar month (UTC).
+Each world keeps its own in-game clock (ED-094: one in-game day per hour of play). Everything between players runs on clocks both worlds can agree on, of two kinds:
+
+**Protection windows run in real time.** They protect a player, so they must run out whatever the player does:
+- invasion limits (one per job; one per invader per host per real hour, C.2);
+- raid and feud limits (E3: two feud raids per pair per real day), grace after purchase and after a raid;
+- the matchmaking separation after a feud ends (F6) and the pair rule's 7 days (A3);
+- a captive's longest hold (E4) and the revenge's 24 hours (G5);
+- the meters' weeks (A3), the seasons of the Street Boss seat (one real month), and the boards that rank players: the Wall (Gate 5 T4) turns weekly, and the Lens and the *Fortuna Living* spread (Gate 5 T13) close at the end of each real calendar month (UTC).
+
+**Exposure windows count the exposed player's online hours** (ED-208). They give someone a right against a player, so they must not run out while that player plays elsewhere or stays away:
+- a **Return Address** (F2, E4, F5) lasts **72 hours of its bearer's online time** (A4: their own world running), starting when the result that made it has been applied in both worlds (A8);
+- **Mister Spare's hold** on a harvested part (F7) lasts until its harvester has been online in their own world for **72 hours**, and at least 7 real days.
+An exposed player who stops playing is not exposed (offline bases face no PvP, ED-164), and their window does not run down: it waits for them. (Counting play, not time, is how shipped games stop absence dodging a penalty: `../reviews/gate-09/research/report_outside.md`, section 2.)
 
 Inside one world, every track keeps ED-094's in-game time.
 
 ### A6. When multiplayer starts
 
-Multiplayer of every kind starts on **Day 1** (Gate 8 B3: invasions "with gang rank 1"). Era 1 and the postgame are single-player: no co-op, no invasions, no visits, and no story mission or story `ERA = 2` row is ever invaded (C.2: "Story missions are never invaded"). The Era 1 exceptions (D-81 lessons, grounded finds; Gate 8 A6) are solo.
+Multiplayer of every kind starts on **Day 1** (Gate 8 B3: invasions "with gang rank 1"). Era 1 and the postgame are single-player: no co-op, no invasions, no visits, and no story mission or story `ERA = 2` row is ever invaded (C.2: "Story missions are never invaded"). The Era 1 exceptions (D-81 lessons, grounded finds; Gate 8 A6) are solo. After Day 1, a story mission or any open story content (a story `ERA = 2` row) takes no co-op guests, and a turf or feud raid on a player who is in one waits until it ends, as the host's revenge does (G5).
 
-### A7. No feeding one world from another (ED-174, amended)
+### A7. No feeding one world from another (ED-174, rewritten as ED-206)
 
-Gate 4 I12's crew rule is the template. Two tests, both always on:
-
-**1. The inbound cap, on the receiving world.** Everything a world receives from other worlds by rows X2 to X5, X7 to X11, X13 and X14, counted together, is capped per **real week** by the receiving player's stage: **$200k (S1), $1.7M (S2), $8M (S3), $19M (S4)**, about two hours of Gate 4 C's lowest play style there. Because it is counted on the receiver, not per pair, any number of alternate accounts share the one cap. Cash beyond it stays where it was. **Items count at their value:** a car at its Gate 4 catalogue price, a chrome part at its fence price; a stake, contract or harvest that would pass the cap cannot be made. Never-sold items (X5, X6, X14, X15) count at nothing but are limited per raid or bout. X1 (a guest's equal share of a job they played) and X12 (paying out) are not inbound.
-
-**2. The pair rule.** Two players are a **pair** if they have shared a crew, a party or a private event in the last **7 real days**, or are on each other's friends list. Between a pair:
-- **nothing crosses** by X2 to X5, X7, X8, X10, X11, X13, X14 or X15: a raid, a feud round, an invasion, a capture, a hitman contract, a pink-slip race or a harvest between them takes nothing, and the loser loses nothing (the fight still happens, for its own sake);
-- invasion bonuses (D5) and taken colours are not paid when the invader and any crew member are a pair;
-- in any event, public or private, a purse paid to one of a pair is the purse **less the other's buy-in** (X9, X12), so throwing a match to a friend pays nothing.
-
-**3. Staged invasions.** D5's crew bonuses (+15%, +10%, Take Their Colours) are paid for a given invader **at most once per real week** per crew, and for at most **3 invasions per real day** per crew; they are new money, so they count against nothing else, but a thrown invasion cannot be repeated for profit.
+Version 3's three tests are replaced by A3's one door and two meters. What they did is kept there: the inbound meter on the receiving world, so any number of alternate accounts share one cap; the pair rule, now voiding entries; and the limit on staged invasions, now the contested-outcome rule and D5's limits. Gate 4 I12's crew rule stays the template.
 
 ### A8. Saves in Era 2 (ED-179)
 
-From Day 1, each world keeps **one rolling save**, written at the start and end of every visit and at every ordinary save point. Loading always loads it. There is no earlier save to return to, so **no load ever undoes a completed transfer** (X1 to X15) or anything in A2's character column, on either side. (Era 1 and story saves are untouched.)
+From Day 1, each world keeps **one rolling save**, written at the start and end of every visit and at every ordinary save point. Loading always loads it. There is no earlier save to return to, so **no load ever undoes a completed entry** (A3's X1 to X18 and W1) or anything in A2's character column, on either side. (Era 1 and story saves are untouched.)
 
-**A world that is not running.** What happens to it while its owner is away or offline (an NPC attack, a hitman contract, a captive's hold running out, a transfer delivered to it) is held by the game's service as an entry for that world, and applied in order the next time the world loads, with the news: "While you were out". A transfer into a world is final when it is entered, so it cannot be dodged by not loading.
+**A world that is not running.** What happens to it while its owner is away or offline (an NPC attack, a hitman contract, a captive's hold running out, an entry delivered to it) is held by the game's service as an entry for that world, and applied in order the next time the world loads, with the news: "While you were out". An entry into a world is final when it is made, so it cannot be dodged by not loading; an exposure window it opens starts only when it has been applied in both worlds (A5).
 
 ---
 
@@ -136,7 +177,7 @@ From Day 1, each world keeps **one rolling save**, written at the start and end 
 | **Invadable** | A co-op crew job (or a solo job with Open Wire) that a rival gang's player may crash | The crew, plus 1 or 2 invaders | D |
 | **Raidable** | A base that a rival may raid while its owner is online | The owner, plus 1 raider | E |
 
-**What is never invadable:** solo play without Open Wire, except a Vendetta invasion (F2) and the host's revenge (G5); story missions and story rows; hosted competitions and sponsor challenges (they have their own rules, G); the Iron Cradle and every safehouse, Alibi room and base interior outside a raid (C.2); anything at a Troop 66 cookie table (the Sacred Cookie Truce, C.2); and the first 60 seconds of any job (C.2).
+**What is never invadable:** solo play without Open Wire, except a Grudge invasion (F2) and the host's revenge (G5); story missions and story rows; hosted competitions and sponsor challenges (they have their own rules, G); the Iron Cradle and every safehouse, Alibi room and base interior outside a raid (C.2); anything at a Troop 66 cookie table (the Sacred Cookie Truce, C.2); and the first 60 seconds of any job (C.2).
 
 ### B2. The register
 
@@ -316,7 +357,7 @@ Every row of Gate 1's register (XG-001 to XG-146) with its mode. "Rule" rows bin
 
 ### C4. The souls-like summons (MD-03's feel)
 
-A host can also **ring for help** without a friend: a phone on the wall of any Alibi lobby (E rank is enough, ED-070) posts the job to players who have set themselves "for hire", of any gang not at war with the host's, whose gang rank is within 3 of the crew's top member (D3's measure). A hired guest gets the default equal share. This is how strangers meet as allies, the other half of the souls-like feel alongside invasion.
+A host can also **ring for help** without a friend: a phone on the wall of any Alibi lobby (E rank is enough, ED-070) posts the job to players who have set themselves "for hire", of any gang not at war with the host's, whose effective rank (D3) is within 3 of the crew's effective rank. A hired guest gets the default equal share. This is how strangers meet as allies, the other half of the souls-like feel alongside invasion.
 
 ---
 
@@ -342,9 +383,9 @@ Every player picks a gang in Era 2 (C.2). **Joinable:**
 ### D2. When a job can be invaded (numbers for C.2)
 
 - **Co-op crew jobs** at crew Notoriety **2 or higher** (Gate 5 T3 level 2: "You can be invaded"). Notoriety 4 and up lets a **second invader** join (C.2), led by a rank-5 Lieutenant (Gate 5 T2).
-- **Solo jobs only with Open Wire** (ED-175), which a player at **Notoriety 2 or higher** switches on at the job's start, so every Open Wire job is in a band (D3). The **+25%** is paid only if an invader actually drops in; the job then counts as invaded for Notoriety. With Open Wire, a hunt (C.14) can be crashed too; for a co-op hunt the host switches it on, at crew Notoriety 2 or higher.
+- **Solo jobs only with Open Wire** (ED-175), which a player at **Notoriety 2 or higher** switches on at the job's start, so every Open Wire job is in a band (D3). The **+25%** is paid only if an invader drops in and the invasion is **contested** (A3: the invader stayed 3 real minutes, died to the crew, or the bag changed hands); it is an entry on the crew's inbound meter (X17). Only then does the job count as invaded for Notoriety. With Open Wire, a hunt (C.14) can be crashed too; for a co-op hunt the host switches it on, at crew Notoriety 2 or higher.
 - **Collection runs** (C.15: "A pimp empire collection run is an invadable activity once the empire reaches rank 3"; Gate 5 E, T9 rank 3) are invadable at empire rank 3 and up, solo or co-op, without Open Wire, under the same bands. A Sovereign Crown invader who spoils one gets **+5 Rep**.
-- **Turf.** On a gang's turf, that gang's players defend it (rank 1 and up). Gangs at war can invade each other's crews anywhere (rank 3 and up, Gate 5 T2).
+- **Turf.** On a gang's turf, that gang's players defend it (rank 1 and up). **Gangs at war** means only a gang feud called under F6, and only for the players it names: they can invade each other's crews anywhere (rank 3 and up, Gate 5 T2) for its 7 real days. No other war between players' gangs exists in this gate.
 - **Timing.** Never in a job's first 60 seconds. The host is warned "Colours inbound" 10 seconds before the drop, 30 with Lo Pike's tip (C.2).
 - **Limits (real time, A5).** One invasion per job. The same invader cannot crash the same host twice within one real hour unless a feud is open (C.2).
 - **Counterplay before the drop** (C.2): the turf tax (halves the invasion chance for that job; priced by Gates 36 to 46 inside the J8 cap, as Gate 4 J8 gives it), Lo Pike's tip (30 seconds' warning), a lookout henchman (marks the invader's spawn corner), or routing through the Iron Cradle (no invasion while inside it).
@@ -359,10 +400,10 @@ An invader is matched only to crews in their band, by **two tests, both required
 | 3 Soldier, 4 Enforcer | 2 to 3 |
 | 5 Lieutenant and up | 2 to 5 |
 
-- **The rank gap, one way, against the crew's effective rank.** A crew's **effective rank** is the higher of its top member's gang rank and its Notoriety + 1. The invader's gang rank may be at most **2 above** it. There is no lower limit: a novice may crash a veteran crew, as C.2's Lookout row and the table allow.
+- **The rank gap, one way, effective rank on both sides (ED-182, amended by ED-209).** A player's **effective rank** is the highest of: their gang rank now, the highest gang rank they have held in any gang in the last **90 real days**, and their Notoriety + 1. A crew's effective rank is its highest member's. The invader's effective rank may be at most **2 above** the crew's. There is no lower limit: a novice may crash a veteran crew, as C.2's Lookout row and the table allow. Because the invader's measure remembers ranks held, switching gangs (which resets gang rank to Lookout, Gate 5 T2) does not open a lower band. The table's first column reads the invader's gang rank now.
 - A **second invader** must also pass both tests.
 
-So a novice crew with low Notoriety meets only invaders a little above it, and a player who never invades but grows notorious is still reachable. **Worked case:** a rank-1 player with a completed tower and a full Ledger is Notoriety 4 (Gate 5 C), effective rank 5: invaders of rank 5 to 7 can be matched (the table admits rank 5 and up at Notoriety 4), and a second invader can join, as Gate 5 C says. A rank-1 player at Notoriety 2 is effective rank 3: invaders of rank 1 to 5. A rank-8 Street Boss can never crash a crew below Notoriety 5.
+So a novice crew with low Notoriety meets only invaders a little above it, and a player who never invades but grows notorious is still reachable. **Worked case:** a rank-1 player with a completed tower and a full Ledger is Notoriety 4 (Gate 5 C), effective rank 5: invaders of rank 5 to 7 can be matched (the table admits rank 5 and up at Notoriety 4), and a second invader can join, as Gate 5 C says. A rank-1 player at Notoriety 2 is effective rank 3: invaders of rank 1 to 5. A rank-8 Street Boss (effective rank 8 or more) can crash only a crew whose effective rank is 6 or more.
 
 These are the numbers for C.2's "a rank-1 Lookout is not dropped into a Notoriety-5 crew" and C.4's rank band. (Version 2's two-way gap of 2 shut out every player who never invades; attempt 2, R-4.)
 
@@ -380,7 +421,7 @@ These are the numbers for C.2's "a rank-1 Lookout is not dropped into a Notoriet
 - **Tier 6 crossover** (C.2; D-66). If the crew's police heat passes the top during the job, the Dark Stalker comes for **both** sides (Gate 45).
 - **Police stay AI** (C.2; R-3): they answer crimes in the host's world, against the crew and the invader alike.
 
-**Invaders and the host's city.** An invader's crimes in the host's world raise C.13's footprint at **half** weight, and invaders can raise any one district's crime level by at most **one step per real day**, so a griefer cannot heat a host's city for weeks.
+**Invaders and the host's city.** An invader's crimes in the host's world raise C.13's footprint at **half** weight, and invaders together can hold at most **one step** of any one district's Crime Level at a time: a district already carrying an invader-added step takes no more from invaders until C.13's weekly cooling has removed it. So invaders cannot ratchet a district toward Militarized faster than it cools (a3 M-8); the host's own crimes are not limited.
 
 **The drops (MI-118, carried with its critics' Fix lines; ED-168).** Each gang has one drop point, a physical place the bag must reach, with **two approaches** so the crew can cut the invader off (MI-118). The map thread sites them; this gate sets one per gang, including the three the critics asked for:
 
@@ -399,8 +440,8 @@ Every drop keeps MI-118's canon check: not on L5, FG-55, Pier 7 or any seal site
 
 ### D5. Why each side plays (C.2, with numbers; Gate 4 J8 inside I3)
 
-- **The crew.** An invaded job that the crew completes pays **+15%** on its take; beating the invader pays a further **+10%** and **Take Their Colours**: the invader's gang colours as a trophy, certifiable at the Assay Office (T10), never sold (Gate 4 I14), dirty (I8). Invaded jobs add Notoriety's invaded-mission point (Gate 5 C). None of these rises with heat (Gate 4 I3).
-- **The invader.** Rep per invasion (Gate 5 T2): job spoiled 10, host dropped 6, loot taken 1 per $50k carried to the drop, turf defended +4, gang at war +3. **Most Wanted**: Rep × (1 + 0.25 × (crew Notoriety − 2)), at most × 1.75. Loot Rep is capped at **10 per invasion**. Penalties (C.2): losing your gang's car −3, killing civilians on your own turf −1 each, a payoff −1. A turf raid, a feud raid, a feud won and a capture count as invasions for T2 (Rep as E2 and F6 give) and add no other Gate 5 act (Gate 5 D).
+- **The crew.** An invaded job that the crew completes pays **+15%** on its take; beating the invader pays a further **+10%** and **Take Their Colours**: the invader's gang colours as a trophy, certifiable at the Assay Office (T10), never sold (Gate 4 I14), dirty (I8). Invaded jobs add Notoriety's invaded-mission point (Gate 5 C). All of these are paid only for a contested invasion (A3) and are entries on the crew's meters (X17, X6, X18); for a given invader they are paid **at most once per real week** per crew, and for at most **3 invasions per real day** per crew. None of them rises with heat (Gate 4 I3).
+- **The invader.** Rep per invasion (Gate 5 T2): job spoiled 10, host dropped 6, loot taken 1 per $50k carried to the drop, turf defended +4, gang at war +3. **Most Wanted**: Rep × (1 + 0.25 × (crew Notoriety − 2)), at most × 1.75. Loot Rep is capped at **10 per invasion**. Penalties (C.2): losing your gang's car −3, killing civilians on your own turf −1 each, a payoff −1. A turf raid, a feud raid, a feud won and a capture count as invasions for T2 and add no other Gate 5 act (Gate 5 D). Their Rep: a turf raid as E2 gives; a feud raid that carries anything out **10**; a feud won (F6) **25**; a capture **5**. All Rep won from other players is progression on A3's meter (X18), contested only, and counts at one tenth after the first event against the same world in a real week.
 - **Perks** (C.2), one per two ranks: "Eyes on the Street" (marks the loot carrier), "Home Turf" (+2 Muscle on home turf), "Getaway" (+20% speed with the bag), "Hard to Kill" (respawn −5 seconds), "Solid" (the season bonus).
 
 ### D6. The Street Boss seat (C.2 rank 8)
@@ -414,7 +455,7 @@ Per gang, per real month (A5): the player with the most Rep that month among tho
 ### E1. Who can raid (C.16 answered; ED-169, amended)
 
 - **Turf raids** need gang rank **6, Captain** (C.2; Gate 5 T2). C.16's assumption is kept: a turf raid needs no open war or feud, and targets only players who are online **in their own world**. An owner who is visiting another player's world (as a guest or an invader) counts as away: their bases face only NPC attacks until they come home (A4).
-- **Feud raids** need an open Vendetta or a live Return Address (C.4; F). No rank is needed.
+- **Feud raids** need an open Grudge or a live Return Address (C.4; F). No rank is needed.
 - **NPC attacks** (C.3: "NPC gangs can attack at any time") come whether the owner is online or not, at most **once per real day per base**.
 - **The band for turf raids: two tests, both required.**
   1. **Notoriety.** The owner's own Notoriety is **2 or higher**.
@@ -428,7 +469,7 @@ Per gang, per real month (A5): the player with the most Rep that month among tho
 
 - **Warning.** The owner is warned "Colours at the gate" **60 seconds** before the raider arrives and sees which way in the raider chose. **City bases** (C.3): lobby, roof, garage ramp or window-washer rig. **Island bases:** the dock, the beach, the helipad or the cliff stair; the raider arrives by boat or by air, from their gang car's slot (D4). If the owner is not in a mission, they may fast-travel to that base at once.
 - **Length.** A raid lasts at most **15 minutes**. It ends early when the raider leaves, dies for the last time (2 respawns), or downs the owner (C.3: "downing the boss ends the raid"), or when the owner reaches the panic room (stalemate; nothing more is taken).
-- **What can be taken.** Cash from the physical safe, up to the **loss cap**, carried out in the raider's bags and vehicle (C.3; X4). **One wall item per raid**: a no-cash prize to the raider's reliquary (X5; Gate 4 I14) or a boss head mount to the raider's base (X14; Gate 5 T10), never the Krane's head. **Equipment** (labs, bots, parts, modules) is **wrecked, never carried off**: it is repaired at Gate 4's repair prices. The Krane's head is only defaced (Gate 8 B4). Garage vehicles and the sneaker wall are HQ-bound (A2): wrecked at most, never taken.
+- **What can be taken.** Cash from the physical safe, up to the **loss cap** and A3's meters (X4), carried out in the raider's bags and vehicle (C.3). **One wall item per raid**: a no-cash prize to the raider's reliquary (X5; Gate 4 I14) or a boss head mount to the raider's base (X14; Gate 5 T10), never the Krane's head. **Equipment** (labs, bots, parts, modules) is **wrecked, never carried off**: it is repaired at Gate 4's repair prices, and the repair bill counts on the owner's outbound meter (W1); henchmen a raider kills count there at Gate 7 C6's replacement price. Once the meter is full, equipment is knocked out, not broken, and henchmen are downed, not killed (A3). The Krane's head is only defaced (Gate 8 B4). Garage vehicles and the sneaker wall are HQ-bound (A2): wrecked at most, never taken.
 - **The loss cap.** **25%** of the safe per raid (C.3), less **5% per vault floor**, never below **10%**. Nobody is wiped out in a night.
 - **Defence.** Henchman floors, the armory, turrets, trap floors, the base's bots, Brain-Linked meat shields (C.3; Gate 7 C5), the Trophy Hall's auras (Gate 4 I14; they work on defenders as in any fight), the panic room, and the Flash-Mob Riot for a Root Key holder (C.3).
 - **What the raider gets.** Cash taken (dirty, home, X4), Rep (a turf raid: 15, plus 1 per $100k carried out, at most 10 from cash; D5), and, if they die for the last time or quit, a Calling Card left behind (F1).
@@ -446,11 +487,11 @@ Per gang, per real month (A5): the player with the most Rep that month among tho
 ### E4. Gate 7's hand-offs: capture, the floor plan, the recluse's store (ED-170, amended)
 
 - **Capture of crew.** A named crew member or legend downed in a raid (Gate 7: "left injured, never killed by one raid") can be **carried to the raider's vehicle and taken**. The captive **never leaves the owner's world** (A2): they are held off the map, in a lock-up the raider's gang keeps in that world, for at most **72 real hours**. The owner gets them back:
-  - by paying the **ransom** the raider sets, at most 10 in-game days of that member's wage (Gate 7 C) and never more than the J8 cap for the owner's stage, dirty (X7); or
-  - by a **feud raid** on the raider: every capture leaves a **Return Address** on the raider's world for 72 real hours (F2), so no Calling Card is needed; reaching the raider's base frees the captive; or
-  - by waiting: after 72 hours they come home on their own, injured.
+  - by paying the **ransom** the raider sets, at most 10 in-game days of that member's wage (Gate 7 C), dirty, an entry on both meters (X7). A ransom is not one of Gate 4 J8's five fees (A3) and is priced on its own; or
+  - by a **feud raid** on the raider: every capture leaves a **Return Address** on the raider (72 hours of the raider's online time, A5), so no Calling Card is needed; reaching the raider's base frees the captive; or
+  - by waiting: after 72 real hours (a protection window, A5) they come home on their own, injured.
   **At most one captive per raid, and at most two held from one owner at a time.** Henchmen are never captured (they die, Gate 7). Followers are never captured: Brain-Link reboots them (Gate 7 C5).
-- **The floor plan.** A walked-out henchman's floor plan (Gate 7 C6; MI-102) sells at the hiring hall to a feud rival for **$10k (Small), $25k (Medium), $75k (Large), $250k (Skyscraper or Island)**, dirty, a sink paid in the buyer's own world (it buys information, so nothing crosses). For 7 in-game days of the buyer's world it shows that base's module order and trap floors, and opens one more way in for one raid (a service door, or on an island a sea cave).
+- **The floor plan.** A walked-out henchman's floor plan (Gate 7 C6; MI-102) sells at the hiring hall to a feud rival for **$10k (Small), $25k (Medium), $75k (Large), $250k (Skyscraper or Island)**, dirty, a sink paid in the buyer's own world (it buys information, so no entry is made). For 7 real days it shows that base's module order and trap floors, and opens one more way in for one raid (a service door, or on an island a sea cave).
 - **The recluse's store** (Gate 7 C7) is raided like a Small base, under E1 to E3; she is downed, not killed. Her store holds up to $200M (Gate 7 C7), so a Small-base raider could reach a rich safe; the loss cap (E2) still binds, and this stays on Rachel's veto list.
 
 ---
@@ -459,13 +500,16 @@ Per gang, per real month (A5): the player with the most Rep that month among tho
 
 ### F1. The Calling Card
 
-An invader (gang invasion, turf raid or feud round) who is **killed** for the last time drops a **Calling Card** at the place they fell (MD-03: "if you have attacked someone and they kill you you leave behind a type clue to were you are located"). **Quitting counts as being killed** (A3's quit rule): an invader who quits, disconnects or reloads mid-visit drops the card where they stood. An invader who wins, or whose visit ends on the timer, drops nothing. The card is a physical clue pointing to their world and one of their bases, or to their hold if they own none (C.4: a matchbook, a parking ticket, a dry-cleaning tag, a torn patch of colours). It lies there **10 real minutes** (Gate 7 B4's drop time).
+An invader (gang invasion, turf raid or feud round) who is **killed** for the last time drops a **Calling Card** at the place they fell (MD-03: "if you have attacked someone and they kill you you leave behind a type clue to were you are located"). **Quitting counts as being killed** (A3's quit rule): an invader who quits, disconnects or reloads mid-visit drops the card where they stood. An invader who wins, or whose visit ends on the timer, drops nothing. The card is a physical clue pointing to their world and one of their bases, or, if they own none, to their Alibi hotel, where what they own waits at the front desk (Gate 8 ED-161) (C.4: a matchbook, a parking ticket, a dry-cleaning tag, a torn patch of colours). A feud round against a player with no base is fought in that hotel's garage level: it is a round like any other (F3, F6), but there is no safe, and the front desk is HQ-bound (A2), so it carries nothing out. It lies there **10 real minutes** (Gate 7 B4's drop time).
 
-### F2. The Vendetta and the Return Address (ED-176)
+### F2. The Grudge and the Return Address (ED-176, amended by ED-207)
 
-- **Picking up the card opens a Vendetta.** The holder can invade the card's owner's world **whenever that player is online** (A4: not while they are away) (MD-03: "they can invade your game when ever they want"), and go for the named base. No matchmaking, no Notoriety requirement (C.4). The Vendetta **lasts until it is used, burned or settled** (F6); it never runs out on a timer. **It buys one feud round**: the holder uses it in person, or, if the card's owner is offline, by a hitman contract (F5; C.4: "Offline targets can only be hit by contracting it out"). Either way it is spent. The feud goes on only if the other side answers (the Return Address below), and a new card comes only from a new kill.
-- **Answering it leaves a Return Address** on the answerer's world for **72 real hours** (C.4; MD-03: "temp tag that allows someone to raid you"), during which the other side can raid back.
+The token version 3 called the Vendetta is renamed the **Grudge** (the word "Vendetta" names a feature of a patented nemesis system: `../reviews/gate-09/research/report_outside.md`, section 4). It is held in the holder's Grudge Book (A2).
+
+- **Picking up the card opens a Grudge.** The holder can invade the card's owner's world **whenever that player is online** (A4: not while they are away) (MD-03: "they can invade your game when ever they want"), and go for the named base. No matchmaking, no Notoriety requirement (C.4). **The Grudge belongs to its holder:** it lasts until the holder uses it or lets it go (F6), never runs out on a timer, and nothing the other side does or pays can burn it. **It buys one feud round:** the holder uses it in person, or, if the card's owner is offline or away, by a hitman contract (F5; C.4: "Offline targets can only be hit by contracting it out"). Either way it is spent. The feud goes on only if the other side answers (the Return Address below), and a new card comes only from a new kill.
+- **Answering it leaves a Return Address** on the answerer (C.4; MD-03: "temp tag that allows someone to raid you") for **72 hours of the answerer's online time**, starting when the round's result has been applied in both worlds (A5, A8). During it, the other side can raid back. It cannot be run out by playing in other worlds or staying away; it runs out only by play.
 - **Feud Heat** rises by 1 per exchange, from 1 to **5**.
+- **What bounds the drain** is not the token's life but A3's outbound meter (everything other players take from one world in a real week), F4's band and bully cut, F5's halving per repeat contract, and E3's two feud raids per pair per real day.
 
 ### F3. What Feud Heat changes (C.4's two lines reconciled; ED-171)
 
@@ -490,18 +534,20 @@ Vault floors lower each figure as in E2 (never below 10%).
 
 ### F5. Contracting it out (C.4)
 
-A Vendetta holder may spend the Vendetta on a hitman contract at the hiring hall (MI-102) when its target is offline or away (A4). The price is **the J8 cap for the target's base**: **$10k (Small), $85k (Medium), $400k (Large), $950k (Skyscraper or Island)**, dirty or clean, a sink paid in the hirer's own world. The hitmen fight the base's henchmen with no player present; if they win, they carry out **half** the normal loss cap and the hirer gets it, dirty (X8; C.4: "a smaller payout").
-- **One contract per Vendetta** (F2): it spends the card.
+A Grudge holder may spend the Grudge on a hitman contract at the hiring hall (MI-102) when its target is offline or away (A4). The price is a Gate 4 J8 fee, "No more than 10% of the target's hourly income": Gate 45 sets it inside **the J8 cap for the target's effective stage** (A3); the placeholder is the cap itself, **$10k (S1), $85k (S2), $400k (S3), $950k (S4)**, dirty or clean, a sink paid in the hirer's own world. The hitmen fight the base's henchmen with no player present; if they win, they carry out **half** the normal loss cap, through A3's meters, and the hirer gets it, dirty (X8; C.4: "a smaller payout").
+- **One contract per Grudge** (F2): it spends the card.
 - **Repeat targets** (Gate 4 I2; C.13): each contract on the same target within **30 real days** of the last, by anyone, carries out half as much again (half the cap, then a quarter, then an eighth).
 - At most **one contract per target per real day**, counted inside E3's NPC limit. Hitmen never capture (E4) and never harvest (F7).
-- The result reaches the target's world as A8 gives, and the target hears who paid for it, which gives them a **Return Address** on the hirer for 72 real hours (F2).
+- The result reaches the target's world as A8 gives, and the target hears who paid for it, which gives them a **Return Address** on the hirer: 72 hours of the hirer's online time, starting when the result has been applied in the target's world (A5).
 
-### F6. How it ends (C.4; ED-176)
+### F6. How it ends (C.4; ED-176, amended by ED-207)
 
-- **Let it go.** Burn the card, or let a Return Address run out without answering. The two players are kept apart by matchmaking for **30 real days**, and after that are matched at one tenth of the normal weight (MD-03: "it will be unlikely that they will find you again in a random invasion").
-- **The sit-down.** Either side may propose one; it is held in the world of the side that **accepts**, on neutral ground (MI-040's espresso court, or a Troop 66 cookie table under the Sacred Cookie Truce, where nobody may draw). Each side pays tribute of **Feud Heat × one fifth of the J8 cap for their own stage** (so the full cap at Heat 5; clean or dirty, a sink, paid in the payer's own world, so nothing crosses). The feud closes and both get **Made Peace**: neither can open a new Vendetta on the other for **30 real days**. A side that does not turn up within **10 real minutes** of the agreed time pays nothing, loses **3 Rep**, and the feud goes on.
-- **Buy peace.** Either side may end the feud alone by paying the sit-down tribute alone (Feud Heat × one fifth of the J8 cap for their own stage, a sink). Every Vendetta and Return Address between the two is burned, and Made Peace follows. So the target of a feud can always end it.
-- **Win it.** Win three feud rounds in a row and take the trophy at stake (F3; X6), certifiable under T10, never sold (Gate 5 T15; Gate 4 I14). The feud closes in the winner's favour.
+Only a token's holder can end their own side of a feud, and every way a feud ends keeps the two players apart afterwards (MD-03: "it will be unlikely that they will find you again in a random invasion").
+
+- **Let it go.** A holder burns their own Grudge, or leaves a Return Address they hold unused until it runs out. The hunted side's way out is MD-03's: **don't answer**, which makes no new exposure. When neither side holds a live token, the feud closes, and the two players are kept apart by matchmaking for **30 real days**, then matched at one tenth of the normal weight.
+- **The sit-down.** Either side may propose one; it happens only if the other **accepts**, and it is held in the accepting side's world, on neutral ground (MI-040's espresso court, or a Troop 66 cookie table under the Sacred Cookie Truce, where nobody may draw). Each side pays its own price, **Feud Heat × $2k (S1), $17k (S2), $80k (S3) or $190k (S4)** by its own effective stage, clean or dirty, a sink paid in the payer's own world, so no entry is made. This is a one-off price, not one of Gate 4 J8's fees (Gate 5 B: "a one-off price, not the running tribute Gate 4 J8 limits"). By both sides' consent every Grudge and Return Address between them is burned. Both get **Made Peace**: neither can open a new Grudge on the other for **30 real days**, and they are kept apart by matchmaking as above. A side that does not turn up within **10 real minutes** of the agreed time pays nothing, loses **3 Rep**, and the feud goes on.
+- **No buying out.** Nothing one side pays can burn a token the other side holds. (Version 3's "buy peace" is withdrawn: it let the target cancel the holder's right, against MD-03, ED-204.)
+- **Win it.** Win three feud rounds in a row and take the trophy at stake (F3; X6), certifiable under T10, never sold (Gate 5 T15; Gate 4 I14). The feud closes in the winner's favour, with the same separation.
 - **Gang feuds.** At Feud Heat 3 or more, either side may call in their gang, **once per feud**. The war is **between the feuding pair and their crews only** (the players who fought on either side in one of its rounds): for **7 real days** each of them can crash the other side's jobs anywhere (D2's rank-3 rule, for these players alone). Nobody else in either gang is drawn in. This narrows Gate 5 T15's "Can drag both players' gangs into a turf war" to the players who fought (XF-566). A feud never drags in Troop 66 (D-61).
 - **A duel never starts a feud** (Gate 2), and a sponsor challenge's revenge is one-off (G5).
 
@@ -510,8 +556,8 @@ A Vendetta holder may spend the Vendetta on a hitman contract at the hiring hall
 SB-011 (Second-Hand Arms, adopted): "If an invader or feud rival downs you, they can harvest one part (never more per fight)."
 - **When.** In an invasion, a raid or a feud round, a player who downs a chromed rival may harvest **one part per fight**, only if **both** of ED-105's conditions hold: gang ranks **within 2 and** Notoriety **within 1**. Outside that band, no harvest.
 - **The kit.** The **cutter kit** ($10k, Gate 4 F093) may be carried into another world as gear (A3). Cutting takes 8 to 20 seconds on the ground, exposed (SB-011).
-- **Where the part goes.** A host who harvests an invader sends the part to Mister Spare's fence in the host's own world (nothing crosses). A visitor who harvests a host carries the part home in the ice cooler when the visit ends (X11), straight to Mister Spare's fence in the visitor's world (SB-011), dirty, with the victim's name on it; it sells at 30% to 60% of new (Gate 4 F094).
-- **The victim.** Wakes with the hook-and-strap temporary prosthetic (SB-011). Being harvested gives the victim a **Vendetta** on the harvester, with or without a card (SB-011: "starting a feud (C.4) to recover it is allowed"). A feud raid that reaches the harvester's base takes the part back while Mister Spare still holds it (**7 real days**, A5); after that it is sold.
+- **Where the part goes.** A host who harvests an invader sends the part to Mister Spare's fence in the host's own world (X16). A visitor who harvests a host carries the part home in the ice cooler when the visit ends (X11), straight to Mister Spare's fence in the visitor's world (SB-011), dirty, with the victim's name on it. Either way it is an entry, and Mister Spare **holds** it before he sells it: until its harvester has been online in their own world for 72 hours, and at least 7 real days (A5). It is paid to the harvester at 30% to 60% of new (Gate 4 F094) when the hold ends, through both meters; nothing is paid before.
+- **The victim.** Wakes with the hook-and-strap temporary prosthetic (SB-011). Being harvested gives the victim a **Grudge** on the harvester, with or without a card (SB-011: "starting a feud (C.4) to recover it is allowed"). A feud raid that reaches the harvester's base takes the part back while Mister Spare still holds it, which cancels the entry (it is the victim's own, A3); after the hold it is sold. Staying away or offline does not run the hold down (A5).
 - **Never** from Troop 66, a minor or a civilian (SB-011's canon check). Gate 31 sets the parts, quirks and ice timing.
 
 ---
@@ -524,10 +570,10 @@ Any player whose standing at a venue lets them enter its events (the game's spec
 
 ### G2. Money and what travels
 
-- Buy-ins and purses follow Gate 4 (I5: a purse is paid once per event instance). A visitor's buy-in is paid **from their own world's safe** when they join (X12: they carry no cash). A **sanctioned** event's buy-in is paid in **clean** cash only (Gate 4 I8); a street event's in either. Winnings are delivered home in the colour Gate 4 I8 gives (X9).
+- Buy-ins and purses follow Gate 4 (I5: a purse is paid once per event instance). A visitor's buy-in is paid **from their own world's safe** when they join (X12: they carry no cash). A **sanctioned** event's buy-in is paid in **clean** cash only (Gate 4 I8); a street event's in either. Winnings are delivered home in the colour Gate 4 I8 gives. The part of a purse made of other players' buy-ins is an entry on the winner's inbound meter **whoever wins, the host included** (X9); the rest of the purse, which Gate 4 funds for the event, is ordinary pay.
 - A visitor's vehicle, bot or rig for a machine game comes from their own garage or workshop as the event's **entry** and goes home with its damage after the event (Gates 61, 62, 66, 67). A pink-slip stake moves one car (X10; XF-329).
 - Titles and Ledger entries are earned in the winner's own world (T10, T4): the visitor's win is recorded in their world and shown as a result in the host's.
-- Pairs of players are bound by A7.
+- Pairs of players are bound by A3: a purse paid to one of a pair is the purse less the other's buy-in, and a pink slip between a pair is void.
 
 ### G3. Broadcast moments (C0 j; XD-05; Gate 74 builds the template)
 
@@ -558,9 +604,9 @@ Rachel's words: "find a player competing, got enogh money and gear you can chall
 ### G5. The host's revenge (XQ-29; ED-029, ED-073; ED-178)
 
 Rachel's words: "all though he may kill you after the game lol."
-- **Who and where.** After the event, the challenged host may **invade the challenger's world once**, within **24 real hours**, the next time both are online. The target is the challenger **in free roam**: this is an exception to B1's rule that a solo player outside Open Wire is never invaded, as F2's Vendetta invasion is. It never lands in a story mission (B1); if the challenger is in one, the revenge waits until it ends.
+- **Who and where.** After the event, the challenged host may **invade the challenger's world once**, within **24 real hours**, the next time both are online. The target is the challenger **in free roam**: this is an exception to B1's rule that a solo player outside Open Wire is never invaded, as F2's Grudge invasion is. It never lands in a story mission (B1); if the challenger is in one, the revenge waits until it ends.
 - **Warning and length.** The challenger gets **60 seconds'** warning ("Bates says hi"). The revenge lasts up to **10 minutes**, or until one side is downed.
-- **Risks.** If the host downs the challenger, the challenger bears Gate 7 B4's ordinary death costs **in their own world**. The host is a visitor under A3: they bring no cash, and if downed they go home as any visitor does. Nothing crosses either way (A3 has no row for it).
+- **Risks.** If the host downs the challenger, the challenger bears Gate 7 B4's ordinary death costs **in their own world**. The host is a visitor under A3: they bring no cash, and if downed they go home as any visitor does. No entry is made either way except the winner's Rep (X18).
 - **What it pays.** A revenge win gives the winner **+5 Rep** (T2). No Calling Card is dropped and no feud starts (ED-029); a feud starts only if either side then invades the other again (C.4).
 - **An NPC champion's revenge** (ED-073): **4 of the champion's crew soldiers**, sent once, under the same warning and length. **Troop 66 never takes revenge** (D-61; XQ-11).
 - **Dodging.** Going Offline (A4) does not erase it. If the host was online in their own world at some time in the 24 hours and the challenger was not reachable at any of those times (Offline, away, or never in free roam), the challenge board marks them **"ran"** and they lose **3 Rep**. If the host never came online, the revenge lapses with no mark.
@@ -575,9 +621,9 @@ How this gate delivers it:
 - **Invasion comes into your live session**, uninvited, with a short warning (D2; E2): the dread of "Colours inbound".
 - **Death as an invader is cheap but leaves a trace** (A3; F1): you go home, and your card lies where you fell. Quitting does not dodge it.
 - **The clue is physical** and points to a real base (F1).
-- **The hunt is yours to time:** the Vendetta never expires; you use it whenever they are online (F2).
-- **Answering costs exposure** (F2: the 72-hour Return Address).
-- **Letting go is real** (F6: 30 days apart, then rare).
+- **The hunt is yours to time, and yours alone:** the Grudge never expires, only you can let it go, and nobody can buy it off; you use it whenever they are online (F2, F6).
+- **Answering costs exposure** (F2: the Return Address, 72 hours of your own play, which no absence runs down).
+- **Letting go is real** (F6: don't answer, and you are 30 days apart, then rare).
 - **Help comes from strangers too** (C4's ring-for-help phone).
 
 ---
@@ -588,16 +634,22 @@ How this gate delivers it:
 | --- | --- |
 | Crew size | Host + up to 3 guests |
 | Invadable from | Crew Notoriety 2; second invader from 4 |
-| Invasion band | D3's table, and the invader at most 2 ranks above the crew's effective rank (the higher of top rank and Notoriety + 1) |
+| Invasion band | D3's table, and the invader's effective rank at most 2 above the crew's (effective rank: the highest of gang rank now, the highest held in 90 real days, and Notoriety + 1) |
 | Warning | 10 s (30 s with Lo Pike); raids 60 s; revenge 60 s |
 | No-invasion window | First 60 s of a job |
 | Invasion length | 15 minutes |
 | Invader respawn | 20 s; Street Cred 5 |
+| Contested outcome (pays any minted reward) | Invader stayed 3 real minutes, died to the crew, or the bag changed hands |
 | Invader's cut of the bag | 30% |
-| Open Wire | Notoriety 2+; +25% pay, only if invaded |
-| Invaded job completed / invader beaten | +15% / +10% more |
-| Tribute | 10% to 40% of the haul, never above the J8 cap for the host's stage |
-| the J8 cap (Gate 4 J8) | $10k / $85k / $400k / $950k by stage (S1 to S4) |
+| Open Wire | Notoriety 2+; +25% pay, only if contested |
+| Invaded job completed / invader beaten | +15% / +10% more; once per invader per crew per real week; 3 invasions per crew per real day |
+| Invaders and Crime Level | Half weight; at most one invader-added step held per district |
+| Tribute | 10% to 40% of the haul, never above the J8 cap for the host's effective stage |
+| The J8 cap (Gate 4 J8: turf tax, protection, tribute, Lo Pike's tip, hitmen only) | $10k / $85k / $400k / $950k by the target's effective stage (S1 to S4) |
+| Inbound meter, per receiving world per real week | Money $200k / $1.7M / $8M / $19M by effective stage; 2 trophies; 150 Rep and 2 Notoriety points per character |
+| Outbound meter, per losing world per real week | $400k / $3.4M / $16M / $38M by effective stage (cash, fees, takings, stakes, items, wrecks, henchmen killed) |
+| Rep from one opponent world | Full once per real week, then one tenth |
+| Pairs | Shared crew, party or private event in 7 real days, friends, or linked accounts: entries void (X1 aside) |
 | Raid rank | Captain (6); owner's Notoriety 2+; base one size up or down (five sizes, Island the fifth) |
 | Raiding down a size | Half share (bully cut) |
 | Raid length | 15 minutes; 2 respawns |
@@ -605,21 +657,20 @@ How this gate delivers it:
 | Raid limits | 1 turf raid per target per real day; 2 feud raids per pair per real day; 1 NPC attack per base per real day |
 | Grace | 24 h after purchase; 2 h after a raid |
 | Calling Card | Dropped when killed (a quit counts); 10 minutes on the ground |
-| Vendetta | One feud round (in person, or a hitman contract if the target is offline); never expires |
-| Return Address | 72 real hours (also after any capture or harvest) |
+| Grudge | One feud round (in person, or a hitman contract if the target is offline or away); only its holder spends it or lets it go |
+| Return Address | 72 hours of its bearer's online time, from when the result is applied in both worlds (also after any capture or contract) |
 | Feud band | Ranks within 2 or Notoriety within 1 (ED-092); outside it, half share |
-| Harvest band | Ranks within 2 and Notoriety within 1 (ED-105); one part per fight |
-| Buy peace | Pay the sit-down tribute alone; ends the feud |
-| Let it go; Made Peace | 30 days apart, then one tenth weight; no new Vendetta for 30 days |
-| Sit-down | Feud Heat × one fifth of the J8 cap each; no-show −3 Rep |
-| Contracted hitmen | $10k / $85k / $400k / $950k by base; half the cap; halved again per repeat on a target within 30 days |
-| Capture | Held up to 72 h in the owner's world; ransom up to 10 days' wage and the J8 cap |
-| Floor plan | $10k / $25k / $75k / $250k |
-| Feeding a world (A7) | Inbound cap per receiving world per real week: $200k / $1.7M / $8M / $19M by stage; nothing crosses between a pair (shared crew, party or private event in 7 real days, or friends) |
-| Saves (A8) | One rolling save per Era 2 world; no load undoes a transfer |
+| Harvest band | Ranks within 2 and Notoriety within 1 (ED-105); one part per fight; Mister Spare holds it 72 online hours of the harvester and at least 7 real days |
+| Let it go; Made Peace | 30 real days apart, then one tenth weight; no new Grudge for 30 days after a sit-down |
+| Sit-down | Both must accept; Feud Heat × $2k / $17k / $80k / $190k each by own effective stage; no-show −3 Rep |
+| Feud Rep | Feud raid 10; feud won 25; capture 5 |
+| Contracted hitmen | Inside the J8 cap for the target's effective stage (Gate 45; placeholder the cap); half the loss cap; halved again per repeat on a target within 30 days |
+| Capture | Held up to 72 real hours in the owner's world; ransom up to 10 in-game days' wage, through both meters |
+| Floor plan | $10k / $25k / $75k / $250k by base size; 7 real days |
+| Saves (A8) | One rolling save per Era 2 world; no load undoes an entry |
 | Raid takes | One wall item (prize or head mount); one captive, two held at most |
 | Sponsor challenge revenge | One invasion within 24 real hours; 10 minutes; +5 Rep; "ran" −3 Rep |
-| Seasons and player boards | Real calendar months, UTC |
+| Seasons and player boards | The Wall weekly; seasons and the T13 boards real calendar months, UTC |
 
 ---
 
@@ -632,34 +683,41 @@ How this gate delivers it:
 | XQ-44 | May players join the Velvet Syndicate (Rachel's "G-Mafia", P-14) as a gang in Era 2 (D1)? Its crews are the story's if never recruited (SYS-21) | Story thread | Yes, as a syndicate, with no story character named in it |
 | XQ-45 | Do C.2's street gangs (the Copper Tweakers, the Deadstock Cartel, Las Tóxicas, AntiFun, the Trailer Park crews) each get a corner and a drop in the map's houses? | Map thread | Yes; the map thread sites each gang's corner and drop (D4) |
 
-**Rachel's veto list from this gate:** the sci-fi factions are not joinable yet (ED-016, carried); offline bases face no PvP (ED-164); turf raids need no war or feud (ED-169); the Feud Heat cap rises to 35% (ED-171); the recluse's $200M store raids as a Small base (E4); the host's revenge reaches a solo player in free roam (G5; ED-178); a sponsor challenge reaches only public hosted events and NPC champions' events, never a private event or a player's solo play (G4; XD-05 narrowed; ED-172); invaders respawn (D4: 20 s, Street Cred 5; raids 2 respawns), C.2's rule, read against Rachel's "once you die as an invader you go back to your game" (MD-03), which this gate reads as the last death; one rolling save per world (A8; ED-179); Barnacle Davey is a solo duel (ED-183).
+**Rachel's veto list from this gate:** the sci-fi factions are not joinable yet (ED-016, carried); offline bases face no PvP (ED-164); turf raids need no war or feud (ED-169); the Feud Heat cap rises to 35% (ED-171); the recluse's $200M store raids as a Small base (E4); the host's revenge reaches a solo player in free roam (G5; ED-178); a sponsor challenge reaches only public hosted events and NPC champions' events, never a private event or a player's solo play (G4; XD-05 narrowed; ED-172); invaders respawn (D4: 20 s, Street Cred 5; raids 2 respawns), C.2's rule, read against Rachel's "once you die as an invader you go back to your game" (MD-03), which this gate reads as the last death; one rolling save per world (A8; ED-179); Barnacle Davey is a solo duel (ED-183); **new in version 4:** the two meters and their figures, which also cap honest winners (A3; ED-206); the token renamed the Grudge, and buy peace withdrawn (F2, F6; ED-207); exposure windows on online time (A5; ED-208); an island base counts as H3 for the stage (A3; ED-209).
 
-**Changes to passed gates (ledger):** Gate 5 C's default (the host's Notoriety for a crew) becomes the crew's highest member's (ED-166; XF-563). Gate 5's season and Wall clocks run on real time between players (ED-165; XF-564). Gate 5 T15's gang war is narrowed to the feuding players (F6; XF-566). The bully cut is an exception to Gate 4 I9 (E1, F4; XF-567, for Gate 92).
+**Narrowings of Rachel's words (ED-204's rule: each quotes the words, names the binding rule that forces it, is the least narrowing that serves it, and is listed here):**
+- MD-03, "they can invade your game when ever they want": the Grudge invades only while its target is online (A4), because C.3 binds PvP to live sessions ("PvP raids only happen while you are online, as in souls-likes") and ED-164 keeps offline bases free of PvP; offline or away, the holder spends it by contract (F5), as C.4 gives. Nothing else limits when the holder strikes.
+- XD-05, the sponsor challenge "find a player competing": reaches public events only (G4), because a private event cannot be found (ED-172).
+- C.4's "higher loot caps": rise to a 35% ceiling (F3), because C.4's own "the 25% loot cap from C.3 still applies" and acceptance 3 forbid a wipe-out (ED-171).
 
-**Ideas (C0 g).** MI-118 lands here (Gate 1 E) and is carried with all three critics' Fix lines (D4). **Declined ideas, not used:** MI-119 (the throne houses) and MI-120 (the Cold Trail) were both declined by the map's critics. Version 1 linked them; version 2 does not. The Street Boss throne stands on C.2 and the map program's Gate 67 (D6); the Calling Card stands on C.4 alone (F1). SB-011 is carried for its multiplayer part (F7) and lands at Gate 31.
+**Changes to passed gates (ledger):** Gate 5 C's default (the host's Notoriety for a crew) becomes the crew's highest member's (ED-166; XF-563). Gate 5's season clocks run on real time between players (ED-165; XF-564). Gate 5 T15's gang war is narrowed to the feuding players (F6; XF-566). The bully cut is an exception to Gate 4 I9 (E1, F4; XF-567, for Gate 92). A visitor's death costs narrow Gate 7 B4 (A3; XF-577). An island base's place on Gate 4 G's holding ladder (A3; XF-578, for Gates 4 and 89).
+
+**Ideas (C0 g).** MI-118 lands here (Gate 1 E) and is carried with all three critics' Fix lines (D4). **Declined ideas, not used:** MI-119 (the throne houses) and MI-120 (the Cold Trail) were both declined by the map's critics. Version 1 linked them; versions 2 to 4 do not. The Street Boss throne stands on C.2 and the map program's Gate 67 (D6); the Calling Card stands on C.4 alone (F1). SB-011 is carried for its multiplayer part (F7) and lands at Gate 31. The XE-03 idea man's pitches are research input, not adopted ideas: pitch 1's single meter and pitch 2's holder-owned tokens shaped A3 and F6 as the author's fix; pitches 3 to 5 were not used (the diagnosis says why).
 
 **Links to other gates:**
 
 | Gate | Takes from this gate |
 | --- | --- |
 | 2 | Field 21 is filled by B2's mode for every row |
-| 4 | The J8 cap and the inbound cap (A3, A7); I2's repeat rule for hitmen (F5); the bully cut as an I9 exception; Open Wire, invaded-job pay, the Most Wanted multiplier (Rep only), tribute, the sit-down, hitmen and ransom inside the J8 cap (J8); the floor plan; clean buy-ins for sanctioned events; A3's list X1 to X13; A7's pair cap after I12 |
-| 5 | Head mounts carried out (X14; T10 and C); T15's war narrowed (F6); crew Notoriety is the highest member's (C2); one real-time clock for seasons and player boards (A5); T2's Rep numbers (D5, E2, G5); ED-092's band for feuds (F4) and ED-105's for harvesting (F7) |
+| 4 | The effective stage as every cap's key (A3); the J8 cap for J8's five fees only; the meters (A3); I2's repeat rule for hitmen and Rep from one opponent; the bully cut as an I9 exception; Open Wire, invaded-job pay and the Most Wanted multiplier inside I3; the floor plan; clean buy-ins for sanctioned events; the catalogue X1 to X18 and W1; the island's holding rung (XF-578) |
+| 5 | Head mounts carried out (X14; T10 and C); T15's war narrowed (F6); crew Notoriety is the highest member's (C2); one real-time clock for seasons and player boards (A5); T2's Rep numbers (D5, E2, F6, G5) and the progression meter (A3); ED-092's band for feuds (F4) and ED-105's for harvesting (F7) |
 | 6 | Brackets gate hosted events and sponsor challenges (G) |
-| 7 | Visitors' death (A3); co-op downs (C3); the revenge's death costs (G5); capture, the floor plan and the recluse's store (E4) |
-| 8 | Multiplayer from Day 1; Era 1 and the postgame single-player (A6); the head defaced only (E2) |
+| 7 | Visitors' death (A3; XF-577); co-op downs (C3); the revenge's death costs (G5); capture, the floor plan and the recluse's store (E4); henchmen killed by players count on the outbound meter (W1) |
+| 8 | Multiplayer from Day 1; Era 1 and the postgame single-player (A6); the head defaced only (E2); a baseless player's things at the Alibi front desk (F1; ED-161) |
 | 21 | The sci-fi factions stay contracts only (D1) |
-| 31 | Chrome harvesting between players (F7) |
-| 35 to 46 | Every crime's invadable flag (B2); the turf tax's price inside the J8 cap (D2); police stay AI (D4) |
+| 31 | Chrome harvesting between players (F7; X11, X16; Mister Spare's hold) |
+| 35 to 46 | Every crime's invadable flag (B2); the turf tax's price inside the J8 cap (D2); police stay AI (D4); invaders' Crime Level step (D4) |
 | 42 | The Velvet Syndicate's racket, and its kit if XQ-44 holds |
-| 45 | Tier 6 crossover in invasions (D4) |
-| 46 | Player-posted contracts (A3, X13) |
+| 45 | Tier 6 crossover in invasions (D4); the hitmen's price inside the J8 cap (F5) |
+| 46 | Player-posted contracts (A3, X13), inside the inbound meter |
 | 47 to 54 | Hunts invadable only with Open Wire (D2); the bosses that need other players (A4); Davey's duel solo (49); Kuthulu at 4 (50); head mounts (X14, 53) |
-| 55 to 75 | Hosting, visitors' entries and winnings, the broadcast moments, sponsor challenges and revenge (G) |
+| 55 to 75 | Hosting, visitors' entries and winnings, the broadcast moments, sponsor challenges and revenge (G); every new prize between players is a catalogue row under the meters |
+| 62 | Pink slips (X10) inside both meters |
+| 67 | Bolt Club heads between players (X15) |
 | 74 | G3's moments and G4's callout become the broadcast template |
 | 80 | The sneaker wall is HQ-bound (A2) |
-| 67 | Bolt Club heads between players (X15) |
-| 87; 89 | Raids, loss caps, limits and grace (E); the size band with the island; the Iron Cradle plot |
+| 87; 89 | Raids, loss caps, limits and grace (E); the size band with the island; the Iron Cradle plot; the island's stage rung |
+| 92 | The meters' figures, the contested-outcome threshold and the progression caps are tuned here, never removed |
 
 ---
 
@@ -667,23 +725,50 @@ How this gate delivers it:
 
 1. **Every activity in the register has its mode.** B2 gives all 146 rows (XG-001 to XG-146) a mode and how, with rule and world rows marked.
 2. **C.16's open items on raids and offline PvP** are answered: turf raids from Captain rank with no war needed, online targets in their own world only (E1); offline bases face only NPC attacks and contracted hitmen (A4; F5).
-3. **Anti-griefing rules are numbers:** D3's one-way gap against effective rank, E1's two tests and bully cut, F2's one round per Vendetta, F5's repeat rule, E3's limits, F4's band and bully cut, F6's separation and the gang war's scope, A7's inbound cap and pair rule, A8's save rule, I.
+3. **Anti-griefing rules are numbers** (read with ED-202: no player can impose on another a loss uncapped per event or sustainable without limit; everything a world gains because of a visit passes one receiving-side cap keyed to the effective stage): D3's one-way gap on effective ranks, E1's two tests and bully cut, F2's one round per Grudge, F5's repeat rule, E3's limits, F4's band and bully cut, F6's separation and the gang war's scope, A3's two meters, contested outcome and pair rule, A8's save rule, D4's Crime Level step, I.
 4. **XQ-16** is carried (D1; ED-016): the sci-fi factions and the Men In Suits are not joinable; Troop 66 never.
 5. **Every competition lists its broadcast moments** (G3), private ones included.
 6. **The sponsor challenge's reach and the host's revenge** follow XQ-27 to XQ-29 (G4, G5; ED-027 to ED-029, ED-073).
-7. **C0.** (b) no contradiction of canon: story missions never invaded, revenge included; no story line names a visitor; police stay AI (R-3); Troop 66 never in any mode and never takes revenge; P-14's names used (D1). (c) all Era 2, from Day 1 (A6). (d) every fee one player pays because of another sits inside Gate 4 J8's cap (I2: tribute, sit-down, hitmen, ransom, the turf tax); Open Wire's +25% needs Notoriety 2 and is paid only if invaded; nothing crosses between worlds outside A3's list, and no load undoes a transfer (A8); prices are listed for Gate 92. (e) new names: the three faction kits, "Colours at the gate", "Bates says hi", "ring for help" are descriptive; the drop names are MI-118's. (f) R-8: no minor or scout is a target, guest, captive or harvest. (g) MI-118 carried; MI-119 and MI-120 declined and not used. (h) XQ-44 and XQ-45 pending. (i) the R-9 sources are listed. (j) G3. (k) Troop 66 follows XQ-11. (l) no chores: ring-for-help, hosting and the revenge are choices.
+7. **C0.** (a) per ED-205, what this gate itself specifies (visits, saves, co-op, offline play, hosting) is specified here; C.2 to C.4's full R-4 treatment is Gate 89's. (b) no contradiction of canon: story missions never invaded, revenge included; no story line names a visitor; police stay AI (R-3); Troop 66 never in any mode and never takes revenge; P-14's names used (D1). (c) all Era 2, from Day 1 (A6). (d) every J8 fee (tribute, the turf tax, Lo Pike's tip, protection, hitmen) sits inside the J8 cap for the target's effective stage; Open Wire's +25% needs Notoriety 2 and a contested invasion; nothing reaches a world because of another player outside A3's door and meters, and no load undoes an entry (A8); prices are listed for Gate 92. (e) new names: "the Grudge" (renamed from "Vendetta" after the outside report's flag), the three faction kits, "Colours at the gate", "Bates says hi", "ring for help" are descriptive; the drop names are MI-118's; all go to Gate 95's name screen with Gate 3's rules. (f) R-8: no minor or scout is a target, guest, captive or harvest. (g) MI-118 carried; MI-119 and MI-120 declined and not used. (h) XQ-44 and XQ-45 pending. (i) the R-9 sources are listed. (j) G3. (k) Troop 66 follows XQ-11. (l) no chores: ring-for-help, hosting and the revenge are choices.
+
+**The attack test.** Every mechanic against the five attacks the critics used, in money and in progression. "Meters" means A3's inbound and outbound meters by effective stage; "void" means the pair rule.
+
+| Mechanic | An alternate account | A staged trigger, then quit | Absence or reload | Host and visitor swapped | Buying a right off |
+| --- | --- | --- | --- | --- | --- |
+| Co-op cut (X1) | Equal share of a job the alt played: earned by play; Rep only from jobs, not from the host | A quitting guest forfeits the cut | Rolling save (A8) | No row pays the host from a guest | No right involved |
+| Invasion: bag, tribute, bonuses (X2, X3, X17, D5) | Linked: void; unlinked: inbound meter, colours on the trophy meter, Rep one tenth after the first event per week | No contest, no pay; the quitter drops a card | Rolling save; entries made when the result stands | Invader's take and crew's bonuses each pass the receiver's meter | Tribute is the crew's choice inside the J8 cap |
+| Turf raid (X4, X5, X14, W1) | Void, or both meters; one wall item per raid | An owner who quits counts as downed, through the meters | A raider who reloads counts as killed; an away owner faces only NPCs | The raided world's outbound meter bounds every raider together | No right involved |
+| Feud round, hitmen (X8) | Void, or both meters; repeat contracts halve | A quitting invader drops a card | Return Address counts online hours (A5); offline targets only by contract, through the outbound meter | Each side's losses pass its own outbound meter | Impossible: only the holder ends a Grudge (F6) |
+| Capture, ransom (X7) | Void, or both meters | No ransom without a raid that stands | Captive home after 72 real hours; the raider's Return Address counts online hours | One captive per raid, two held at most | The ransom buys the captive back, not a right |
+| Harvest both ways (X11, X16) | Void, or both meters at Mister Spare's price | No harvest without a downed rival in band | Mister Spare's hold counts the harvester's online hours | Host and visitor harvests are rows of the same kind | Take-back is by feud raid only |
+| Hosted event, pink slip (X9, X10) | The buy-in part of a purse is an entry whoever wins; pairs: purse less the other's buy-in | A quitter forfeits; buy-in stays in the pot | Rolling save | A host winning their own event passes the same meter | No right involved |
+| Sponsor challenge, revenge (X6, X18) | A challenge pays no cash (Gate 4 E3); trophy and Rep on the meters | A quitting revenge invader drops no card and takes nothing | "Ran" mark if unreachable in 24 h | The revenge makes no entry but Rep | The fee is Bates's, never the host's |
+| Bolt Club bout, trophies (X15, X6) | Void, or the trophy meter (2 a week) | No head without a bout that stands | Rolling save | One per bout either way | No right involved |
+| Player-posted contracts (X13) | Never offered to the poster's pair; inbound meter | No reward without completion | Escrow at posting | The contract never names a player | No right involved |
 
 ---
 
 ## L. How the findings were fixed
 
+**Attempt 3 (rebuilt in version 4 after escalation XE-03):**
+
+| Finding | Fix in version 4 |
+| --- | --- |
+| R-1 feeding a world (a host's purse of visitors' buy-ins, a host's harvest, Open Wire on a staged drop-in) | A3 rebuilt as one door and two meters (ED-206): every entry caused by another player, minted by the game or supplied by a player, in any world, the host's own included, passes the inbound meter; force and fees also pass the loser's outbound meter. X9 counts a purse's buy-in part whoever wins; X16 is the host's harvest, paid after Mister Spare's hold; X17 is Open Wire and D5's pay, contested only; the take-back cancels an entry |
+| R-2 buy peace, waiting out the Return Address, F5's clock start | Buy peace withdrawn; only a token's holder can end it; every ending keeps the pair 30 days apart (F6; ED-207). Exposure windows count the exposed player's online hours from when the result is applied in both worlds (A5; ED-208) |
+| R-3 base size as stage; caps over J8; J8 misquoted | Every cap keyed on Gate 4 C's effective stage, quoted (A3; ED-203); J8 quoted in full and applied to its five fees only; hitmen keyed on the target's effective stage (F5); the sit-down, ransom and floor plan priced on their own |
+| Minors | M-1 records updated (sources, ED rows, links to X1 to X18, K 7(d)); M-2 floor plan in real days, the Wall is T4's and weekly (A5); M-3 D3's rank-8 sentence and C4's measure; M-4 Rep for a feud raid, a feud won and a capture (D5); M-5 "gangs at war" defined (D2); M-6 a baseless player as a feud target and a baseless raider's X4 (F1, X4); M-7 XF-577; M-8 one invader-added Crime Level step per district (D4); M-9 trophies, Rep and Notoriety on the inbound meter (A3); M-10 no guests or raids in open story content (A6); M-11 labels checked; M-12 X14's Gavel and fence citation; repair at Gate 4's repair price; M-13 effective rank on both sides (D3; ED-209) |
+| Optional | O-1 F5's price is Gate 45's, inside the cap; O-2 sent to Gates 59 to 65 through the links table (every prize a catalogue row under the meters); O-3 a feud raid that answers a Return Address leaves a new Return Address on its raider (F2's rule for every answer) |
+
+**XE-03.** The research team's four reports and the diagnosis are in `../reviews/gate-09/research/`. The criteria challenger's clarifications are logged as ED-202 to ED-205.
+
 **Attempt 2 (fixed in version 3):**
 
 | Finding | Fix in version 3 |
 | --- | --- |
-| R-1 the Vendetta and hitmen | A Vendetta buys one round, in person or by contract (F2, F5); repeat contracts on a target halve each time within 30 days (Gate 4 I2); the target can buy peace alone (F6); every contract gives the target a Return Address on the hirer |
+| R-1 the Vendetta and hitmen | A Vendetta buys one round, in person or by contract (F2, F5); repeat contracts on a target halve each time within 30 days (Gate 4 I2); the target can buy peace alone (F6, withdrawn in version 4); every contract gives the target a Return Address on the hirer |
 | R-2 reloads | A8: one rolling save per Era 2 world; results for a world not running are held and applied at its next load |
-| R-3 feeding a world | A7: an inbound cap on the receiving world by stage (alternate accounts share it); the pair rule covers every row; pairs' purses lose the other's buy-in; X13 capped by the J8 cap; sanctioned stakes clean-titled only; items counted at value; D5's bonuses once per invader per week |
+| R-3 feeding a world | A7: an inbound cap on the receiving world by stage (alternate accounts share it); the pair rule covers every row; pairs' purses lose the other's buy-in; X13 capped; sanctioned stakes clean-titled only; items counted at value; D5's bonuses once per invader per week (all carried into version 4's A3) |
 | R-4 the rank gap | D3: one-way gap against effective rank (top rank or Notoriety + 1); E1: no rank test beyond Captain; both checked on the worked case |
 | R-5 head mounts, Bolt Club heads | X14 and X15; one wall item per raid (X5 or X14) |
 | R-6 Davey and Kuthulu | Davey is a solo duel; Kuthulu exactly 4 (C.14's "4 or more" under C1's cap); ED-183 |

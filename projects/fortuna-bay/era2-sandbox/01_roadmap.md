@@ -12,7 +12,8 @@
 > - **Gate 12 PASSED at attempt 2 (9 Dec 09:26Z); checker count 12.** Attempt 1 REVISE (followers in a player raid; no row for XD-10), fixed in version 2 (ED-230, ED-231, XG-147). Minors XF-625, optionals XF-626. **Next:** idea session 2 (arms, legends, prototypes) from Gate 12 G's gap list, then Gate 13.
 > - **Idea session 2 paused (9 Dec 09:35Z).** Brief v4 is written (`working/00_brief.md`, session 2 section). Both idea-man launches (D: how weapons play, SB-049 on; E: legends, prototypes and the arms trade, SB-064 on) were stopped by the model provider's safety filter before writing anything; no idea text exists. Not retried; waiting on michael's call on how to run session 2 (Gate 13's Needs include it).
 > - **Retry (9 Dec 09:55Z, ED-232):** one idea man relaunched with a game-design-only brief; it was stopped by the same safety filter, again before writing anything. The program is paused at 12 of 100: Phase 2 (arms) is not started, by the author's call, since its gates are the same subject. Waiting on michael or Rachel.
-> - **Next free IDs:** ED-232, XF-627, XQ-48, XC-10, XE-05, SB-049, XL-164, GP-17, XG-148.
+> - **Resumed (9 Dec 20:40Z, ED-233):** Phase 2 skipped and parked (XF-627) on michael's word. Next: idea session 3 (body), then Gates 29 to 32 and 34 (33 waits for 27). Cost rules: at most 2 agents at once, at most 2 critic passes per gate, then park.
+> - **Next free IDs:** ED-234, XF-628, XQ-48, XC-10, XE-05, SB-049 (session 3 starts here; session 2 wrote none), XL-164, GP-17, XG-148.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >

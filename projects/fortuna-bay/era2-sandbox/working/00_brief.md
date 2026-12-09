@@ -1,4 +1,4 @@
-# Era 2 sandbox content: idea man brief (version 4, 9 December 2026: session 2 added at the end)
+# Era 2 sandbox content: idea man brief (version 5, 9 December 2026: sessions 2 and 3 at the end)
 
 The standing brief for every idea session of the Era 2 sandbox program (program section 4). Version 1, used for session 1, is archived at `00_brief_session1_archive.md`; version 3 at `00_brief_v3_archive.md`. Each session adds its own target gates at the end.
 
@@ -71,3 +71,16 @@ Roadmap: "Idea session 2 (arms, legends, prototypes) runs before this phase." Re
 **Sealed picks.** At the end of your report, under "Sealed picks", name your three best ideas and why, in one line each. The author keeps them sealed until the vote is in.
 
 **Session 2 scope note (ED-232, 9 Dec).** This is a game-design session. Write gameplay systems, choices, economy and progression only. Never describe how a real weapon, part or round is built, made, loaded or modified; handloading, the Bench and prototypes are abstract game mechanics (a menu choice with a trade-off), not procedures.
+
+**Session 2 outcome (ED-233).** Not run: every launch was stopped by the provider's safety filter, and michael skipped Phase 2 for now (XF-627). Do not write weapons ideas in any later session.
+
+## Session 3 (9 December 2026): the body (Phase 3, Gates 29 to 34)
+
+Roadmap: "Idea session 3 (body) runs before this phase." Read the Phase 3 entries (Gates 29 to 34) in `01_roadmap.md`. Gate 33 is parked with Phase 2 (it needs Gate 27), so aim ideas at Gates 29, 30, 31, 32 and 34 (Gate 33's sculpting may get ideas, marked for when it opens).
+
+**This is a game-design session, as session 2's scope note says.** Write systems, choices, trade-offs, economy and progression. Chrome, surgery and sculpting are Era 2 science fiction: describe what the player chooses and what it costs in play, never real medical procedure. Bates Juice and the other consumables (Gate 32) are fictional game items with a crash and dependence model in game terms (meters, timers, prices); never real drugs, doses or how anything is made.
+
+**Binding already:** session 1's SB-009 (the Meat Ledger: Load, Heat, Rejection, Upkeep), SB-010 (the Chrome Houses) and SB-011 (Second-Hand Arms: harvested chrome, with its rank-band fix), all adopted for Gates 29 to 31; Rachel's XD-04 (Bates body sculpting from $1M) and XD-11 (Brain-Link by surgery, firmware: Gate 7 C5, ED-133, ED-138, ED-139); Gate 6 (grades, the one-trick rule, chrome as tricks, ED-124; brackets that ban chrome); Gate 7 (injuries B3, followers C5); Gate 9 A2 and A3 (what crosses worlds; harvesting, F7); R-8 (no childlike body, ever).
+
+**IDs.** Session 3 starts at SB-049 (session 2 wrote none). 10 to 15 ideas. Sealed picks at the end, as before.
+

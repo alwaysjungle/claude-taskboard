@@ -707,3 +707,7 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 | M-7 seller and hour leads | D4: seller leads true at the rate, families and repeats as for places; a false auction hour drawn evenly from the day's other hours |
 | M-8 small items | C.1's incidents in Messages, in words (D1); spotted watches on relocators (B13); XF-598 O-5 (the Butcher Shop, A10) taken and O-4 sent as a courtesy note (CROSS_THREAD_QUESTIONS); owning gates add fixed subjects through their own field 19, checked by their phase's integration gate (A10); full stops in the decisions log |
 | Optional | O-2 taken (MI-125's race trophies are grounded and pass the class rule: E1 stands); O-1 (trust drift) and O-4 (the fog calendar) to the ledger (XF-607); O-3 already sent as XF-603's courtesy note |
+
+## L5. Review record
+
+Passed at attempt 5 (reviews/gate-11/findings_a5.md, fresh critic, 9 Dec 06:45Z to 07:24Z, 100 tool calls): 0 required, 11 minor (XF-608 to XF-618) and 6 optional (XF-619) to the ledger, for this gate's next touch and the gates named there. Attempts 1 to 4 were REVISE (findings_a1 to a4); XE-04's research team ran after attempt 4 by the author's error (recorded in the audit log and XE-04).

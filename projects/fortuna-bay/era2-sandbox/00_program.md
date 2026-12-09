@@ -149,6 +149,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-09 | **10 of 100** | **Gate 9 PASSED** at attempt 6 (0 required, 14 minor to the ledger, XF-600; optionals XF-601). Multiplayer, invasions and persistence (version 6: one door and two meters, the Grudge, visit loot, the stores rule) stands, after three failures, escalation XE-03 and a rebuild. Gate 11 attempt 2: REVISE (2 required: leads that give away their truth; a robbed store's next site guessable; XF-602). Next: Gate 11 version 3 |
 | 2026-12-09 | **10 of 100** | Gate 11 attempt 3: REVISE (1 required: a known candidate list or public lore still sorts false leads from true; 11 minor; XF-604). Version 3's fixes for attempt 2 hold. Next: Gate 11 version 4 |
 | 2026-12-09 | **10 of 100** | Gate 11 attempt 4: REVISE (3 required: false-lead pools not bounded by free tells; a legend held by another player's raid; and the research team, due after attempt 3, not run). The author's error: the team (XE-04) ran after attempt 4, at 06:19Z to 06:37Z, and its reports were committed before attempt 4's findings. Next: Gate 11 version 5, rebuilt from XE-04's diagnosis |
+| 2026-12-09 | **11 of 100** | **Gate 11 PASSED** at attempt 5 (0 required, 11 minor to the ledger, XF-608 to XF-618; optionals XF-619). The information rule (version 5, rebuilt from XE-04: the live set, declared channels, the A11 outputs table; legends NPC-only) stands. XF-606 and XE-04 closed. Next: Gate 12, Phase 1 integration |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

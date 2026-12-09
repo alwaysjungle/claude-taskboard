@@ -668,3 +668,7 @@ Also:
 | M-15 | The story's dotted sub-IDs keep their hyphen | A6 |
 
 The optional findings are left for later: O-1 (a Counter-only check per store) and O-3 (family codes reused across catalogues) go to Gate 95's checks; O-2 (size as an attribute) stays as rows per size; O-4 is done in part, as the Codes sheet now lists the spec IDs and serial blocks.
+
+## J. Review record
+
+Passed at attempt 3 (reviews/gate-10/findings_a3.md, fresh critic, 9 Dec 03:21Z to 03:55Z): 0 required, 11 minor (XF-584 to XF-594) and 5 optional (XF-595) to the ledger, for this gate's next touch and the gates named there.

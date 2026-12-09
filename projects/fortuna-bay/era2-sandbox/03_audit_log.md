@@ -56,3 +56,5 @@
 | 10 | 1 | Fresh general-purpose session, Opus 5.5, max | 9 Dec (about 32 min, 156 tool calls; relaunched once after a worker restart) | REVISE (5 required, 15 minor) | reviews/gate-10/findings_a1.md | 8 of 100 |
 | 10 | 2 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 01:43Z, 02:19Z (about 36 min, 99 tool calls) | REVISE (4 required, 16 minor) | reviews/gate-10/findings_a2.md | 8 of 100 |
 | 11 | 1 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 01:43Z, 02:23Z (about 40 min, 72 tool calls) | REVISE (7 required, 19 minor) | reviews/gate-11/findings_a1.md | 8 of 100 |
+| 9 | 5 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 03:21Z, 03:53Z (about 32 min, 96 tool calls) | REVISE (1 required, 12 minor) | reviews/gate-09/findings_a5.md | 8 of 100 |
+| 10 | 3 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 03:21Z, 03:55Z (about 34 min, 90 tool calls) | PASS (0 required, 11 minor) | reviews/gate-10/findings_a3.md | 9 of 100 |

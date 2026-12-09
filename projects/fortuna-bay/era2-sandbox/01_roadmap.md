@@ -3,7 +3,8 @@
 > - **Progress: 8 of 100** (the checker's count: `python3 projects/fortuna-bay/era2-sandbox/tools/check_gates.py` prints `Passed gates on record: 8 [1..8]` and `OK`). Work branch `era2-program`; never merged to `main`.
 > - **Phase 0 done this session:** rushed work archived unchanged on branch `archive/era2-rushed` and audited in `working/rushed_work_audit.md` (ED-200: counts zero; 18 contradictions listed for the authors of Gates 59 to 65 and 74; 15 keepers for a later idea session); `working/takeover_check.md` written.
 > - **Launch counts:** XD-12's counts were lifted by michael at 01:42Z on 9 December (XD-12a, ED-201). The workflow is unchanged.
-> - **Next, in this order (9 Dec, about 03:50Z):** Gate 9 attempt 5 and Gate 10 attempt 3 critics, together; Gate 11 v2 from findings_a1 (7 required), then its a2 critic. Then Gate 12 and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
+> - **Gate 10 PASSED at attempt 3 (9 Dec 03:55Z); checker count 9.** Gate 9 attempt 5: REVISE, 1 required (R-1: a visitor's store take reaching the host; XF-583).
+> - **Next, in this order (9 Dec, about 04:10Z):** Gate 9 v6 from findings_a5 (R-1 and 12 minors), then its a6 critic; Gate 11 v2 from findings_a1 (7 required), then its a2 critic, run alongside. Then Gate 12 and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
 > - **Next free IDs:** ED-202, XF-574, XQ-47, XC-10, XE-04, SB-049.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**

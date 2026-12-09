@@ -9,12 +9,13 @@ Format: one row per question. ID uses the program's own series (XQ-, XC-, or XF-
 | ID | To | Question | Working assumption (stands until answered) | Raised (gate, date) | Answer (pasted by Rachel) | Status |
 | --- | --- | --- | --- | --- | --- | --- |
 | XQ-47 | Map | Map Gate 1's C.14 row gives "two or more" candidate lairs per boss; may the boss gates name at least 4 for each boss whose lair no adopted idea fixes? | Yes, 4 or more where the ground allows; where only 2 or 3 fit, the boss gate says so and the seed's other choices carry the guide test (ED-193) | Gate 11, 9 Dec | | Open |
+| XF-603 | Story (courtesy) | Gate 11 ED-197 opens two player-made changes in Era 1 free roam: opening MI-169's sluice and restarting MI-191's ropeway. Do they clash with any free-roam mission? | No clash assumed; free roam only, never in a mission | Gate 11, 9 Dec | | Open |
 | XQ-46 | Story | May world-clock events such as the eclipse and snow fall in Era 1 free roam? | Yes, never in a mission or on a story date | Gate 11, 9 Dec | | Open |
 | XF-571 | Story (roster note) | JDM-01's name carries a real model code | Flagged; roster vehicles are never renamed in this program (passdown A2) | Gate 10, 9 Dec | | Open |
 | XQ-43 | Story | MI-181 duel split | See Gate 8 record | Gate 8, 8 Dec | | Open |
 | XQ-44 | Story | Gate 9's first gang question | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
 | XQ-45 | Map | Gate 9's second gang question (each street gang's corner and drop) | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
-| XQ-23 | Map | Candidate sites per relocated store | Working figure 5 | Gate 1 onward | | Open |
+| XQ-23 | Map | Candidate sites per relocated store | Updated by Gate 11 v3: at least 3 districts it can move to and at least 4 sites in each (12 or more per store), so MI-122's district arrow leaves at least 4 | Gate 1 onward; Gate 11 v3, 9 Dec | | Open |
 | MI-157 | Map | MI-157's identity versus MI-066 | See map idea ledger | — | | Open |
 
 Earlier story answers received 8 December are in `working/story_answers_2026-12-08b.md`. Earlier rows XQ-01 to XQ-42 and their status are in `04_decisions_log.md` and the gate records.

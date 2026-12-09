@@ -70,6 +70,20 @@ Kept by the standing idea man of the Era 2 sandbox program (program section 4), 
 | SB-046 | The Mirror Trade | Gate 85 (with 39) | Yes, Yes, Yes | Adopted |  |
 | SB-047 | After Dark | Gate 86 | Maybe, Maybe, Maybe | Declined |  |
 | SB-048 | Street Snaps | Gate 86 | Yes, Yes, Maybe | Adopted |  |
+| SB-049 | Trunk Lines | Gate 29 (body map, EMP and Brain-Link interactions); Gate 34 (balance check). | Yes, Yes, Yes | Adopted |  |
+| SB-050 | Swap Collars | Gate 29 (slot rule); Gate 31 (install and upkeep). | Yes, Yes, Yes | Adopted |  |
+| SB-051 | House Lock-In | Gate 30 (makers); Gate 31 (upkeep). | No, Maybe, Maybe | Declined |  |
+| SB-052 | The Dial | Gate 29 (part behaviour); Gate 31 (rebuilds); Gate 34 (competition lock). | Yes, Yes, Yes | Adopted |  |
+| SB-053 | Fresh Off the Bench | Gate 31. | Yes, Yes, Yes | Adopted |  |
+| SB-054 | Hot Parts | Gate 31 (harvesting); Gate 30 (fence stock). | Yes, Yes, Yes | Adopted |  |
+| SB-055 | The Juice Curve | Gate 32; Gate 34 (stacking). | Yes, Yes, Yes | Adopted |  |
+| SB-056 | Bootleg Lots | Gate 32. | Yes, Yes, Yes | Adopted |  |
+| SB-057 | The Habit Meter | Gate 32; Gate 29 (Governor part). | Yes, Yes, Yes | Adopted |  |
+| SB-058 | The Belt | Gate 32; Gate 34. | Yes, Yes, Yes | Adopted |  |
+| SB-059 | The Stack Sheet and Redline | Gate 34; Gate 29 (meters). | Yes, Yes, Yes | Adopted |  |
+| SB-060 | Doc Trust | Gate 31. | Yes, Yes, Yes | Adopted |  |
+| SB-061 | Meat Premium | Gate 29; Gate 34. | No, No, No | Declined |  |
+| SB-062 | Serials Don't Sculpt (for when Gate 33 opens) | Gate 33. | Yes, Yes, Yes | Adopted |  |
 
 ## Session 1: every critic's vote and reason
 
@@ -312,6 +326,80 @@ Kept by the standing idea man of the Era 2 sandbox program (program section 4), 
 - Critic A, Yes: Five roaming photographers with tastes, a column and a Best Dressed 100 that opens doors, and a snap of your heist fit is evidence for C.13. Fix: MI-096's Fortuna Living is a monthly, so the column can't be weekly.
 - Critic B, Yes: Hangs photo mode on adopted MI-096's Fortuna Living, gives five photographers with tastes, a Best Dressed 100 that opens doors, and a real risk (police use a snap of your heist fit). Fix: Ines Bao repeats NULL SIGNAL founder's first name.
 - Critic C, Maybe: Photographers with tastes and a column that makes NPCs copy your fit is a fine loop, and the crime-fit risk is smart. But it puts Ines Bao and the mannequins at the Galleria, which MI-012 makes a dead mall and Era 2 arena. Fix: move them.
+
+## Session 3 (9 December 2026, about 20:50Z to 21:30Z): the body, every critic's vote and reason
+
+Idea man: one fresh agent, game-design-only brief (ED-234). Ideas: `working/ideas_session3.md`; context pack `working/session3_context.md`; rules, orders, votes and sealed picks in `working/critics_vote/` (s3_ files).
+
+### SB-049 Trunk Lines: Adopted
+- Critic A, Yes: Three trunk Heat pools turn slot choice into cluster or spread, and the T3 spine bypass buys a planned burst. Fix: the chip's +10 Heat per weekly reboot and EMP +2 s are moot (an EMP already drops a follower); give it an Upper Load draw.
+- Critic B, Yes: Three trunk Heat pools turn twelve slots into a cluster-or-spread choice, keep SB-009's four limits, give Gate 29 its Brain-Link and EMP hooks, and anchor the Heat numbers SB-052, SB-053 and SB-059 build on.
+- Critic C, Yes: Three trunk Heat pools turn twelve slots into a cluster-or-spread decision, make a T3 spine bypass worth buying, and place XD-11's chip for followers. Fix: Gate 29 says the trunk stall replaces SB-009's per-part stall.
+
+### SB-050 Swap Collars: Adopted
+- Critic A, Yes: Collars price SB-009's arm-set switching with +1 Rejection, a quarter-tier install, shelf upkeep and a 4 s harvest that makes you easier to strip. Fix: a shelved part takes no immunosuppressants; bill it as cold storage, not meds.
+- Critic B, Yes: Collars price SB-009's arm-set switching with Rejection, shelf upkeep and a 4-second harvest: flexibility against exposure. Fix: a part's first fit into a collar still takes one of SB-010's three install routes and its roll.
+- Critic C, Yes: Prices SB-009's 'switch arm sets for the job' with +1 Rejection, shelf upkeep and 4-second harvests. Fix: a part joins a collar only after one install through SB-010's routes, so swaps skip neither the doc roll nor SB-011's ice.
+
+### SB-051 House Lock-In: Declined
+- Critic A, No: Conflict: no farming and Gate 6 G's grade ladder. Sawbones' service roll can raise a tier, so a cheap T1 part rerolled to T5 and sold to Mister Spare prints money. Fix: reroll condition, never tier; the cross-maker tax is a good trade.
+- Critic B, Maybe: Maker service pricing is a real trade-off, but Sawbones' repeatable re-roll can lift a part a tier for a service fee, and a $50k Bates shell makes SB-009 servicing free. Re-roll condition, not tier; make Bates cheap, not free.
+- Critic C, Maybe: Sawbones' service reroll can raise a part a tier, so repeated cheap services climb toward T5 below C.6 prices; cap rises at the sold tier. Also say how chop-docs and own bays service, and make Bates Compatible a subscription.
+
+### SB-052 The Dial: Adopted
+- Critic A, Yes: Eco/Stock/Hot puts SB-009's 'cannot run every part at full power' on a live dial; Strain bills Hot only when used; competition stays Stock. Fix: state Hot's Load. Note: 'gorilla arm' is also Cyberpunk 2077's arm-implant name.
+- Critic B, Yes: Eco, Stock and Hot with a visible Strain count make Load and Heat a live budget, and competition stays at Stock. Fix: rename Hot (it clashes with SB-054's Hot parts and SB-009's Heat) and define a use for always-on eyes and ears.
+- Critic C, Yes: Eco/Stock/Hot makes SB-009's 'cannot run every part at full power' a live choice, Hot is paid in rebuilds, and competition stays at Stock. Fix: refuse a switch-up that passes battery Load, so Eco is a budget, not a free toggle.
+
+### SB-053 Fresh Off the Bench: Adopted
+- Critic A, Yes: Makes SB-009 upkeep a timing tool with no chore: auto-pay holds Good, a bench slot makes parts Fresh for a big job. Fix: as written Good has no failure roll either, so Fresh's only edge is +15% Heat; add one (e.g. half Strain from Hot).
+- Critic B, Yes: Auto-pay keeps servicing painless while Fresh makes a booked bench slot a pre-heist tool: upkeep that pays off in strategy, not a chore. Fix: count Fresh headroom once per trunk, however many of its parts are Fresh.
+- Critic C, Yes: Auto-pay keeps upkeep chore-free while a paid bench slot lets you time a Fresh build to a heist, feud or boss, and SB-009's 'fails at the worst moment' becomes visible odds.
+
+### SB-054 Hot Parts: Adopted
+- Critic A, Yes: Wash, wait or flaunt is a real choice, and trophy respect turns a Hot Bratva arm into a cartel door. Fix: SB-011's quirks (the Red Pier tattoo) already make a gang hostile on sight; let Hot be the daily trace, so wash and flash differ.
+- Critic B, Yes: Hot status gives harvested chrome a wash, wait or flaunt choice with faction stakes, inside no-farming and the rank band. Fix: route a player's part through the fence first, as SB-011 says, so the owner keeps a way to recover it.
+- Critic C, Yes: Wash, wait or flaunt turns each harvest into a faction choice, and named donors keep it unfarmable. Fix: rename the status (SB-052 has a Hot dial, SB-009 Heat) and drop the band clause: SB-011's fix bars out-of-band taking.
+
+### SB-055 The Juice Curve: Adopted
+- Critic A, Yes: Surge, Crash and Tolerance make Juice a timing puzzle and keep SB-009's suppress-then-spike. Fix: say if the pump's auto-dose on a down revives. Note: SB-009's 'second heart' (revive once) is a Cyberpunk 2077 implant name.
+- Critic B, Yes: Surge, Crash and Tolerance make Juice a timing puzzle, deliver SB-009's suppress-then-spike and stay a 2-point trick. Fix: drop 'before the second heart'; SB-009 puts the pump and the second heart in the one Heart and lungs slot.
+- Critic C, Yes: Surge, Crash and Tolerance make a dose a timing call, the Crash spike is SB-009's own Rejection rule, and it is a street trick only. Fix: pump and second heart share the Heart and lungs slot, so drop 'before the second heart'.
+
+### SB-056 Bootleg Lots: Adopted
+- Critic A, Yes: Hidden-stat lots, a lot book and weekly Bates raids make cheap Juice a learnable gamble. Fix: give each seller a fixed lean so trust survives the weekly rotation; the street 'tag check' does nothing, as a bootleg still counts as the trick.
+- Critic B, Yes: Hidden-stat lots, a lot book and weekly rotation make cheap Juice a learnable gamble; sanctioned tests and the one-trick rule hold. Fix: give each seller a lean (Surge or kick bias) so seller trust means more than the 10% discount.
+- Critic C, Yes: Lots, sellers and a lot book make cheap Juice a gamble you learn, with raids and sanctioned bans as risk. Fix: no lot should beat Bates Juice on every axis (a Bonus lot at Surge 130%, Crash 80% does, at 30% of the price).
+
+### SB-057 The Habit Meter: Adopted
+- Critic A, Yes: Habit taxes Rejection room, so heavy Juice costs chrome, with three outs: time with Shakes, money with ads, or a Governor in the pump's slot. Fix: rename 'Easy Off'; Easy-Off is a real oven-cleaner trademark.
+- Critic B, Yes: Habit trades Juice power for Rejection room, with three priced exits and no content lockout: Gate 32's dependence model. Fix: rename 'Easy Off' (Easy-Off is a real oven-cleaner brand) and 'Juice Club' (Jamba Juice's original name).
+- Critic C, Yes: Gate 32's dependence model as a build trade, Juice power for Rejection room, with paid, slow and chrome exits and no content lockout. Fix: rename Bates 'Easy Off'; Easy-Off is a real oven-cleaner brand.
+
+### SB-058 The Belt: Adopted
+- Critic A, Yes: Three slots, chrome-added pockets and one active item at a time make the belt a real pre-fight loadout; every item is paid and counts as the one street trick. Fix: say instants (medkit, Coolant Shot, Scrubber) do not end a running item.
+- Critic B, Yes: A three-slot belt with one active item at a time makes consumables a loadout; chrome adds pockets, every item is priced, and Gate 6's one-trick and sanctioned-test rules hold. Delivers Gate 32's combat consumables.
+- Critic C, Yes: A 3-slot belt with one active item makes Gate 32's consumables a priced loadout; each is a street trick and banned in sanctioned play (C.6). Fix: rename Steadies; Fallout: New Vegas has an aim chem called Steady.
+
+### SB-059 The Stack Sheet and Redline: Adopted
+- Critic A, Yes: Gives Gate 34 numbers (full, half, quarter, capped) and Redline, a chosen burst paid in injury and stall. Fix: ribs-or-Burns is no choice (Burns is cheaper, shorter, no injury term); dials are locked at Stock (SB-052), not tricks.
+- Critic B, Yes: Same-effect stacking with halving and hard caps gives Gate 34 its numbers, and Redline is a costly, chosen open-world gamble. Fix: write the pitch's once-per-fight limit into Redline, and keep dials locked at Stock (SB-052), not tricks.
+- Critic C, Yes: Gives Gate 34 its stacking numbers with Gate 6 untouched, and Redline trades a sure injury and a 10 s stall for a burst. Fix: limit Redline to once per fight, as pitched, and treat dials as locked at Stock (SB-052), not as tricks.
+
+### SB-060 Doc Trust: Adopted
+- Critic A, Yes: Trust turns SB-010's word-of-mouth docs into a relationship you build, poach into your base and defend from bribes and raids. Fix: floor the roll at 1%; Skill 5 plus Trust 5 hits 0%, so a back-alley doc beats the licensed clinic outright.
+- Critic B, Yes: Skill and Trust turn SB-010's word-of-mouth docs into a relationship to build, poach and defend, and a route to the base surgeon. Fix: Skill 5 plus Trust 5 drops the roll to 0%; keep a floor so the licensed clinic keeps its edge.
+- Critic C, Yes: Makes SB-010's 'keep a trusted doc' a ladder you can lose to bribes and raids, and poaching one fills the surgeon role. Fix: floor the roll above 0%; Skill 5 at Trust 5 reaches 0% and beats the licensed clinic's trade.
+
+### SB-061 Meat Premium: Declined
+- Critic A, No: Conflict: SB-010 and Gate 6's chrome bans. Clean scan lets dirty cash past Hōsei's clean-money rule and up to four hidden parts into chrome-banning sanctioned circuits (ED-118). Fix: keep +1 Rejection per natural slot; drop Clean scan.
+- Critic B, No: Conflict: clean scan lets a body with up to four skin-covered parts skip Hōsei's clean-money rule (SB-010) and pass Gate 6's chrome-banning circuits (ED-118). Natural slots as a build are worth keeping without those two waivers.
+- Critic C, No: Conflict: the clean scan lets up to four hidden chrome parts into chrome-banning sanctioned circuits (Gate 6, ED-118) and lets dirty money past Hōsei's clean-money rule (SB-010). Resubmit with the Rejection bonus alone.
+
+### SB-062 Serials Don't Sculpt (for when Gate 33 opens): Adopted
+- Critic A, Yes: Gives Gate 33 its chrome link: seen parts restore heat on the new face, so a sculpt is a planned disappearance (re-shell, cover, swap); adults only, no stat change. Fix: Sector 51 parts have no maker desk; let Spare's wash re-shell them.
+- Critic B, Yes: A new face that chrome serials can betray turns disappearing into a plan and gives Gate 33 its chrome and wanted links; keeps XQ-20. Fix: price skin covers or let hunters' scanners read under them, or covering always beats re-shelling.
+- Critic C, Yes: Turns the $1M sculpt into a planned disappearance: seen chrome restores heat until re-shelled, covered or swapped. No stat change (XQ-20), adult bodies only, and it carries Gate 33's chrome and heat links.
 
 ## Next sessions
 Session 2 (arms, legends, prototypes) runs before Phase 2 opens (roadmap Gate 13), after Gate 12 lists the gaps.

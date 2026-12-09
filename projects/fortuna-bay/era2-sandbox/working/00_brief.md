@@ -70,3 +70,4 @@ Roadmap: "Idea session 2 (arms, legends, prototypes) runs before this phase." Re
 
 **Sealed picks.** At the end of your report, under "Sealed picks", name your three best ideas and why, in one line each. The author keeps them sealed until the vote is in.
 
+**Session 2 scope note (ED-232, 9 Dec).** This is a game-design session. Write gameplay systems, choices, economy and progression only. Never describe how a real weapon, part or round is built, made, loaded or modified; handloading, the Bench and prototypes are abstract game mechanics (a menu choice with a trade-off), not procedures.

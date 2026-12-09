@@ -15,7 +15,7 @@ Format: one row per question. ID uses the program's own series (XQ-, XC-, or XF-
 | XQ-43 | Story | MI-181 duel split | See Gate 8 record | Gate 8, 8 Dec | | Open |
 | XQ-44 | Story | Gate 9's first gang question | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
 | XQ-45 | Map | Gate 9's second gang question (each street gang's corner and drop) | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
-| XQ-23 | Map | Candidate sites per relocated store | Updated by Gate 11 v3: at least 3 districts it can move to and at least 4 sites in each (12 or more per store), so MI-122's district arrow leaves at least 4 | Gate 1 onward; Gate 11 v3, 9 Dec | | Open |
+| XQ-23 | Map | Candidate sites per relocated store | Updated by Gate 11 v3 and v4: at least 3 districts it can move to and at least 4 sites in each (12 or more per store), so MI-122's district arrow leaves at least 4; since v4 the site is chosen evenly with no exclusion, so 4 per district is enough | Gate 1 onward; Gate 11 v3 and v4, 9 Dec | | Open |
 | MI-157 | Map | MI-157's identity versus MI-066 | See map idea ledger | — | | Open |
 
 Earlier story answers received 8 December are in `working/story_answers_2026-12-08b.md`. Earlier rows XQ-01 to XQ-42 and their status are in `04_decisions_log.md` and the gate records.

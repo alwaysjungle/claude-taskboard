@@ -1,6 +1,6 @@
-# Era 2 sandbox content: idea man brief (version 3, 7 December 2026)
+# Era 2 sandbox content: idea man brief (version 4, 9 December 2026: session 2 added at the end)
 
-The standing brief for every idea session of the Era 2 sandbox program (program section 4). Version 1, used for session 1, is archived at `00_brief_session1_archive.md`. Each session adds its own target gates at the end.
+The standing brief for every idea session of the Era 2 sandbox program (program section 4). Version 1, used for session 1, is archived at `00_brief_session1_archive.md`; version 3 at `00_brief_v3_archive.md`. Each session adds its own target gates at the end.
 
 Rachel's requests, in her words. XD-01 (03:32Z, 7 Dec 2026): "create a thread that fleshes out the era 2 content, listen i want serious content, i want each game to have layers and layers of play, easy to play hard to master, fully customizable, everything, every known weapon in existence even ones of urban legend and experimental, basket ball plays just like NBA jams, racing plays like tokyo extrem racing, customimzation in a garage feels like changing parts in modern day racing game, weapon addons, skins, etc everything even sneakerscollectables,etc entire real colthign lines that you would want to wear and buy, this is just a snippet bring in an idea guy for this, this includes big game hunting "world bosses" types of crimes, bionic body parts, etc, you fill in thegaps in not remembering, flesh them out and think of new things to add."
 
@@ -54,3 +54,19 @@ Easy to learn, hard to master, fully customizable. Each idea states its layers: 
 **Second take.** What you first had and why you changed it.
 **Canon and originality check.** The limits it was checked against, and the real-world names it avoids.
 **Where it lands.** The roadmap gate or gates that must carry it (one or more gate numbers, with the XG rows it serves).
+
+## Session 2 (9 December 2026): arms, legends, prototypes (Phase 2, Gates 13 to 28)
+
+Roadmap: "Idea session 2 (arms, legends, prototypes) runs before this phase." Read the Phase 2 entries (Gates 13 to 28) in `01_roadmap.md`, and Gate 12's gap list, section G of `gates/gate-12_foundations_integration.md` (GP-01 to GP-16). **Every idea answers at least one GP gap, names it, and keeps the passed rule that gap names.**
+
+**Since session 1, these passed gates bind every idea** (read the sections named; they outrank anything in session 1's text):
+- Gate 4 (economy: cash is physical; F rows; I1 resale ladders; I8 colour; J8's 10% cap), Gate 5 (A rule 2: no progress from time or risk-free repetition), Gate 6 (grades G1 to G5, one trick, the band, wear in E), Gate 7 (C2 henchman tiers; D carrying), Gate 8 (A5, A6: Era 1 sees only grounded items; B3), Gate 9 (A2, A3: what crosses worlds; D1: factions are contracts, never joined), Gate 10 (the item schema and rarity; once-per-world legends; ED-213 boss keys), Gate 11 (found, not marked: A10, B17, the live set; legends hunted through chains of at least 4 candidate sites per link; only NPCs take a legend, ED-221), and Gate 12 (G's gaps; XG-147, the shadow web store, is Gate 89's spec).
+- Session 1's adopted arms ideas are requirements already: SB-001 (the Armoury Codex), SB-003 (the Bench), SB-004 (Patina), SB-006 (Prototype Row), SB-007 (the Reloading Room), SB-008 (Steel Language), SB-011 (Second-Hand Arms). Build on them; do not repeat them.
+- **Declined in session 1, do not bring back in the same form:** SB-002 The Eight Houses (named real arms makers) and SB-005 The Whisper Arsenal (named a real maker; curses as flavour). A new idea in the same area must fix the reason it was declined and say so in its Second take.
+
+**What the critics will reject.** Session 1's critics voted No only on Conflict or Harm; Maybe went to ideas that repeated another, leaned on a real name, or were dressing rather than play. For session 2: every idea must change what the player does or decides (a loop, a choice, a risk), not only what something looks like; every number is a placeholder on Gate 4's bands; no real gun makers, model names or trademarked nicknames (say "1920s drum-fed SMG", never the nickname).
+
+**IDs.** Session 2 starts at SB-049. Each idea man is given a block of IDs.
+
+**Sealed picks.** At the end of your report, under "Sealed picks", name your three best ideas and why, in one line each. The author keeps them sealed until the vote is in.
+

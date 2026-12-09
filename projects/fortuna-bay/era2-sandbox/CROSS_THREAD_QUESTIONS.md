@@ -19,3 +19,5 @@ Format: one row per question. ID uses the program's own series (XQ-, XC-, or XF-
 | MI-157 | Map | MI-157's identity versus MI-066 | See map idea ledger | — | | Open |
 
 Earlier story answers received 8 December are in `working/story_answers_2026-12-08b.md`. Earlier rows XQ-01 to XQ-42 and their status are in `04_decisions_log.md` and the gate records.
+
+**Courtesy note to the story thread (Gate 11 v5, 9 Dec; XF-598 O-4).** From Day 1, Gate 11 B3 adds four Era 2 slots to the story's stations (a night call-in show, a dockside band, chop-shop scanner chatter, classified adverts). The story's own station content (TX-07, TX-08, TX-11, TX-16.L1) is untouched. No answer is needed; the story thread may veto.

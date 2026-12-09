@@ -173,7 +173,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-001 | The two registers | 2 (pillars, tone) | Gate 2 P14 | Rule |
 | XG-002 | Haunted Victorian mansions | 8; 45 (hauntings as escalation) | Gate 8 C1 | World |
 | XG-003 | The DARPA Portal Ring | 8 (era state only; the ring is story Gate 94 and the map's) | Gate 8 C1 | World |
-| XG-004 | The Bates Pavilion and its Brain-Link line (with XD-11's surgery chip and firmware, ED-133) | 71; 8; 7 (Gate 8 C1 adds it) | Gate 8 C1; Gate 7 C5 (the Pavilion booths; XD-11's chip and firmware, ED-138, ED-139) | World; solo (a service) |
+| XG-004 | The Bates Pavilion and its Brain-Link line (with XD-11's surgery chip and firmware, ED-133) | 71; 8; 7 (Gate 8 C1 adds it); 29 (the chip as a body-map entry, ED-285) | Gate 8 C1; Gate 7 C5 (the Pavilion booths; XD-11's chip and firmware, ED-138, ED-139); Gate 29 7.11 (the chip entry; pending its pass) | World; solo (a service) |
 | XG-005 | Supertower penthouses | 87; 89 | — | Solo, raidable |
 | XG-006 | The Floor 13 robotics vault | 44 (heist target); 8 | Gate 8 C1 | Solo, co-op, invadable |
 | XG-007 | Laser perimeters on the Cliffs | 36, 44 (security); 8 | Gate 8 C1 | Solo, co-op, invadable |
@@ -220,7 +220,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-047 | The bonus horrors (Glass-Eyes, the Crater Sappers, the Trillionaire Wolfman, the Scrapyard Blob) | 48 | — | Solo, co-op; invadable with Open Wire |
 | XG-048 | The sky playground and the Traveling Circus | 75 | — | Solo, competitive |
 | XG-049 | Cosplay transformations | 33 | — | Solo; goods |
-| XG-050 | Ripperdoc chrome; Smelter mech fights | 29 to 31; 67 | — | Solo; goods; competitive (mech fights) |
+| XG-050 | Ripperdoc chrome; Smelter mech fights | 29 to 31; 67 | Gate 29 (body map, Section 7's parts, chop-doc; pending its pass) | Solo; goods; competitive (mech fights) |
 | XG-051 | Barnacle Davey and Kuthulu | 49; 50 | — | Co-op, exactly 4 (Kuthulu: C.14 Tier IV, under C1's cap); Davey solo (his duel) |
 | XG-052 | Sneakers as power-ups | 80; 81; 87 (XO-02) | — | Solo; goods |
 | XG-053 | Tier 6, "Super Villain" | 45 | — | World, in every mode |
@@ -237,8 +237,8 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-064 | Project TOMORROW | 68; 50 | — | Solo, co-op, invadable (the heist); co-op (Kuthulu, A4) |
 | XG-065 | Citizen Strike | 71 | — | Solo, competitive |
 | XG-066 | The Era 1 "taste-test" hustles | 8 | Gate 8 C1 | Solo, competitive (Era 2) |
-| XG-067 | Bates Juice | 32 | — | Solo; goods |
-| XG-068 | Bootleg Bates Juice | 32 | — | Solo; goods |
+| XG-067 | Bates Juice | 32 | Gate 32 (pending its pass) | Solo; goods |
+| XG-068 | Bootleg Bates Juice | 32 | Gate 32 (pending its pass) | Solo; goods |
 | XG-069 | The Dark Stalker's GDD kit | 45; 21 | — | World |
 | XG-070 | Rookwood's guano cave and its Tier 6 response | 45 | — | World |
 | XG-071 | The Chinchilla Kings (F-38) | 58 | — | Solo, competitive |
@@ -257,7 +257,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-084 | C.12 The Alibi Hotels | 46 (the spec); 5 (the ranks); 35 (the crime list); 44 (the weekly hotel heist); 9 (player-posted and co-op contracts); 90 (the calendar); the nine sites, map Gate 76; map MI-153's retired legends are reconciled with C.12's S-rank contacts at Gate 46 (MI-153's critics' fix) | Gate 5 T1 (the ranks); Gate 9 A3 X13 and C (player-posted contracts' rules, co-op) | Solo, co-op, invadable (contracts) |
 | XG-085 | C.13 Crime footprint | 35; 36; 4 | Gate 4 I2, I3, I7, I11 | Rule in the host's world |
 | XG-086 | C.14 World bosses and trophies | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
-| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source) | Solo; goods; heists co-op and invadable |
+| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source); Gate 29 (the cyberware build model; pending its pass) | Solo; goods; heists co-op and invadable |
 | XG-088 | Section 8's 12-to-25-hour pillars | 2 (pillar); every spec gate under R-4 (e) | Gate 2 P2, P6, P13 | Rule |
 | XG-089 | "No Funny Money" | 4 (XC-01) | Gate 4 A (physical cash) | Rule |
 | XG-090 | Era 2's HQ-bound persistence | 9; 87 | Gate 9 A2 (world-bound and HQ-bound) | World |
@@ -272,7 +272,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-099 | Clothing lines | 77 to 79; 88 | — | Solo; goods |
 | XG-100 | World bosses | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
 | XG-101 | Types of crimes | 35 to 46 | — | Solo, co-op, invadable |
-| XG-102 | Bionic body parts | 29 to 31 | — | Solo; goods |
+| XG-102 | Bionic body parts | 29 to 31 | Gate 29 (slots, classes, meters; pending its pass) | Solo; goods |
 | XG-103 | Fill in the gaps | Idea sessions (program section 4); gap checks at 12, 28, 34, 46, 54, 76, 88, 94 | Gate 12 G (the gap list for idea session 2) | Rule |
 | XG-104 | Dance-offs and moves | 72 (with map MI-061 to MI-066 and MI-084) | — | Solo, competitive |
 | XG-105 | Collecting from games and exploration | 25; 33; 80; 81; 86 (exploration finds at 11) | Gate 11 C (finds as seeded caches) | Solo; goods |
@@ -293,7 +293,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-125 | D-68: the G-Mafia's crews | 42 (the racket and the crews); 45 (street attacks as heat); 74 (commentary); 76 (the G-Mafia's teams in every game) | — | Solo, co-op, invadable |
 | XG-126 | D-69: yakuza played straight | 61 and 62 (the Kuro-Kai's touge and highway crews); 76 (their teams); 74 (commentary) | — | Rule |
 | XG-127 | D-65: the escape from the Dark Stalker | 45 (the pursuit's feel, R-5); 96 (the look from D-64's character sheet) | — | Rule |
-| XG-116 | XD-04: Bates sculpting | 33 (body sculpting, under XQ-20 and XQ-26); 29 to 31 (ties to bionics); 4 (the sculpting ladder) | Gate 4 E2 (the sculpting ladder) | Solo; goods |
+| XG-116 | XD-04: Bates sculpting | 33 (body sculpting, under XQ-20 and XQ-26); 29 to 31 (ties to bionics); 4 (the sculpting ladder) | Gate 4 E2 (the sculpting ladder); Gate 29 field 22 (the tie to bionics; pending its pass) | Solo; goods |
 | XG-117 | XD-05: the island, the top plot | 4 (the plot ladder, with the island at its top); 87; 89 (the island tier; XQ-21); never Stein Island (R-8) | Gate 4 E1 (the plot ladder, the island at its top) | Solo, raidable |
 | XG-118 | XD-05: commentators and replays | Each competition lists its broadcast moments: 9, 51, 52, 55 to 62, 66 to 73, 75 (the list under roadmap C0); 74 turns them into templates | Gate 9 G3 (hosted competitions' moments) | Competitive (presentation) |
 | XG-119 | XD-05: sponsor challenges | 74 (sponsor challenges); 9 (across worlds and the revenge); 4 (price); 6 (gear gate). Pending on XQ-22 and XQ-27 to XQ-29 | Gate 4 E3 (price); Gate 6 C.1 (the gear gate); Gate 9 G4 and G5 (across worlds; the revenge) | Competitive (sponsor challenge) |

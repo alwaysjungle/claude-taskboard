@@ -298,6 +298,27 @@ New calls this program makes under the rule are added here as they are made.
 | ED-262 | Gate 32 version 1 (9 Dec, author agent) | SB-061's natural-slot Juice bonus is not used | Declined, No, No, No | Rachel may vote it in |
 | ED-263 | Gate 32 version 1 (9 Dec, author agent) | Field 10's conversions use a placeholder 180 s street bout with a 60 s deciding window | Gate 70 has not set its bout | Gate 70 |
 | ED-264 | Gate 32 version 1 (9 Dec, author agent) | The adrenal pump never revives; fired on a down it lengthens the down to 45 s | SB-055 critic A's Fix | Gate 29 |
+| ED-265 | Gate 29 version 2 (9 Dec, author agent) | Chop-docs: six Relocators as 19.1; "who cut you?" no source | R-1; Gate 11 A1 to A6, B1, C | Gates 31, 34 |
+| ED-266 | Gate 29 version 2 (9 Dec, author agent) | Chrome & Co.'s A10 line; minute one at a chop-doc; T5 rep | R-1, M-15 | Gates 31, 34 |
+| ED-267 | Gate 29 version 2 (9 Dec, author agent) | Dial up (A), down (B), no wrap; down never refused | M-1 | Gate 34 |
+| ED-268 | Gate 29 version 2 (9 Dec, author agent) | Governor at Habit 3+: Habit to 2, Shakes a day a step, cut by tier | M-7 | Gate 32 |
+| ED-269 | Gate 29 version 2 (9 Dec, author agent) | Maker ±1 on one number a part (7.2); row fields; kit gap ≤ 13 points | M-5, M-16 | Gate 30 |
+| ED-270 | Gate 29 version 2 (9 Dec, author agent) | Hours from Gate 4 D by price; chrome is not net worth | M-6 | Gate 92 |
+| ED-271 | Gate 29 version 2 (9 Dec, author agent) | Followers' chrome: F001 to F005, lost with them; no henchmen; chip off spread | M-13 | Gate 89 |
+| ED-272 | Gate 29 version 2 (9 Dec, author agent) | Vault 6 to 10; Unblessed fitted by chop-docs only; fence-rung resale | M-14 | XQ-49; 31 |
+| ED-273 | Gate 29 version 2 (9 Dec, author agent) | Small rules (6, 7.4, 7.7, 7.8, 7.10); tricks; SKL (amends ED-236) | M-8, M-16, O-2 | Gates 27, 30, 34 |
+| ED-274 | Gate 29 version 2 (9 Dec, author agent) | XQ-50, 51, 58 to 60 logged as field 27 | M-11 | Owners |
+| ED-275 | Gate 32 version 2 (9 Dec, author agent) | A raid leaves a consumable stash and bought-out lots **untouched** (not taken, not wrecked); no new catalogue row | Gate 9 E2 takes cash and one wall item and wrecks only equipment; A3 is closed (a1 R-1) | none |
+| ED-276 | Gate 32 version 2 (9 Dec, author agent) | Sellers are Gate 11 Persons (day, night, rain places, reseeded weekly) in 4 districts of 6 sites in 3 areas; on a raid they relocate to one of the 3 other districts; Day-1 district is lore; nothing guide-able by design | Gate 11 A1, A5, A6, A10, C (a1 R-2) | Gate 34's field-19 check; XQ-62 |
+| ED-277 | Gate 32 version 2 (9 Dec, author agent) | Bootleg doses and drugs never sold on the web (`sold_where` None) | A seller is found, not ordered (a1 R-2, M-13) | Gate 89 |
+| ED-278 | Gate 32 version 2 (9 Dec, author agent) | Medkits and trauma kits are tricks as SB-058 adopted; no belt item in a sanctioned round; between-round healing is the game gate's | Gate 6 C.6; SB-058 (a1 R-3) | Game gates |
+| ED-279 | Gate 32 version 2 (9 Dec, author agent) | A consumables belt row beside Gate 7 D1's weapon belt: 3 pockets, +1 spine, +1 pump (Juice only), free to move; one item a pocket, Juice stacks 2 of one kind; `carry` on every CNS row | Gate 7 D1; Gate 10 `carry` (a1 R-4) | Gate 7 D1 note at Gate 34 |
+| ED-280 | Gate 32 version 2 (9 Dec, author agent) | Every CNS row resale Never sold | Gate 10 B2 (a1 R-5) | none |
+| ED-281 | Gate 32 version 2 (9 Dec, author agent) | Governor: fitted at Habit 3+ drops Habit to 2 at once; removed, Habit rises again | A way off must lower Habit (a1 M-10) | Gate 29 (XQ-61) |
+| ED-282 | Gate 32 version 2 (9 Dec, author agent) | Lot draw: kick, then Surge (Bonus capped at 90%), then Crash; Kolb's Bonus 0, its 10% to Fizz and Lag | a1 M-7 | Gate 92 |
+| ED-283 | Gate 32 version 2 (9 Dec, author agent) | First-timer discount 10% off a character's first dose; Scrubber leaves banked Crashes; pump Low fires once a fight (a hostile's shot or blow within 30 s) | a1 M-18 | Gate 92 |
+| ED-284 | Gate 32 version 2 (9 Dec, author agent) | Belt doses travel and work in any world, the lot-book entry stays; on death the belt drops for NPCs only | Gate 9 A3; Gate 7 B4 (a1 M-11) | Gate 7 B4, Gate 9 notes at Gate 34 |
+| ED-285 | Logging of Gates 29 and 32 v2 (9 Dec, the program's author) | (1) S3 marks for XG-050, XG-067, XG-068, XG-087, XG-102 and XG-116 entered in Gate 12 C's done-where column, each 'pending its pass'; Gate 29 added to XG-004's owners (Gate 29 a1 M-10, Gate 32 a1 R-6; ED-226 says the owning gate marks its part). (2) The questions XQ-48 to XQ-64 are logged here with their working assumptions as written in Gates 29 (B, field 27) and 32 (F); those for the story or map thread, or Rachel, are copied to CROSS_THREAD_QUESTIONS.md. XQ-53, XQ-58 and XQ-61 are answered between the two gates (Gate 29 7.5 and 7.2; Gate 32 C3.4). (3) Owed, not yet done: Gate 10's Codes sheet rows for ED-236's chrome codes (SKL in place of SKU), the Gate 3 C1 searches for the new names, notes at Gates 6, 7, 8, 9 and 10 (named in Gates 29 and 32 and in XQ-64): Gate 34 carries them | Gate 12 C's own rule; no-blockers | A critic may ask for the owed items sooner |
 
 ## 6. Rachel's own rulings since the rule
 

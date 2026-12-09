@@ -21,3 +21,11 @@ Format: one row per question. ID uses the program's own series (XQ-, XC-, or XF-
 Earlier story answers received 8 December are in `working/story_answers_2026-12-08b.md`. Earlier rows XQ-01 to XQ-42 and their status are in `04_decisions_log.md` and the gate records.
 
 **Courtesy note to the story thread (Gate 11 v5, 9 Dec; XF-598 O-4).** From Day 1, Gate 11 B3 adds four Era 2 slots to the story's stations (a night call-in show, a dockside band, chop-shop scanner chatter, classified adverts). The story's own station content (TX-07, TX-08, TX-11, TX-16.L1) is untouched. No answer is needed; the story thread may veto.
+| XQ-48 | Rachel (GDD thread) | May the GDD's "hydraulic gorilla fists" (s7) appear in game as **ram fists**, since "gorilla arm" is a known game's implant name? | Yes; the GDD wording stays a design label | Gate 29, 9 Dec | | Open |
+| XQ-49 | Map | MI-137 (the Ex-Voto Wall) is held for later. Does Gate 29's chrome model end the hold for the wall's rules (box, Unblessed, vault)? | Yes for the rules, as a proposal; the chapel is unchanged | Gate 29, 9 Dec | | Open |
+| XQ-50 | Rachel (GDD thread) | Does Section 9's "cyberware trees" mean more than slot x tier x maker builds (a skill tree)? | No: the tree is the body map and Gate 30's makers | Gate 29, 9 Dec | | Open |
+| XQ-51 | Story | Do story-owned Era 2 scenes (PG-08) show a chromed survivor as he is? | Yes, as he is; no line names chrome (as XQ-26) | Gate 29, 9 Dec | | Open |
+| XQ-57 | Map (for Rachel) | MI-150's endangered-animal ingredients (the map ledger's own flag): keep, reshape or drop? | Held with MI-150; nothing written in Gate 32 | Gate 32, 9 Dec | | Open |
+| XQ-59 | Map | Can the map site the six chop-docs' candidate trees (Gate 29 field 19.1: at least 96 back rooms, none shared)? | Yes; if not, fewer docs, never fewer candidates | Gate 29, 9 Dec | | Open |
+| XQ-62 | Map | Can the map site 2 sites in each named area of Gate 32 field 19b (96 seller sites, sharing allowed)? | Yes; until sited, the tree stands at area level | Gate 32, 9 Dec | | Open |
+| XQ-63 | Map | "Wai Sang Tong" (MI-150) is one word from a listed herbal-medicine brand (Wai Yuen Tong): keep the name? | Keep: a surname and a generic word | Gate 32, 9 Dec | | Open |

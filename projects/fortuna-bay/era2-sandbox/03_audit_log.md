@@ -51,4 +51,7 @@
 | 9 | 2 | Fresh general-purpose session, Opus 5.5, max | 8 Dec (about 35 min, 138 tool calls) | REVISE (6 required, 19 minor) | reviews/gate-09/findings_a2.md | 8 of 100 |
 | 9 | 3 | Fresh general-purpose session, Opus 5.5, max | 9 Dec (about 34 min, 138 tool calls) | REVISE (3 required, 13 minor) | reviews/gate-09/findings_a3.md | 8 of 100. Third failure: XE-03 research team due |
 | 9 | XE-03 | — | 8 Dec 23:15Z | Escalation opened after the third failure; team briefs written; team held to the next launch window (XD-12) | reviews/gate-09/research/ | 8 of 100 |
+| 9 | XE-03 | Four fresh general-purpose sessions, Opus 5.5, max (pattern, outside, criteria, idea man) | 9 Dec 01:43Z to about 02:12Z (pattern 55, outside 125, criteria 70, idea man 63 tool calls) | Team reported; reports saved verbatim from the agents' hand-backs (the agents write no files) | reviews/gate-09/research/ | 8 of 100 |
 | 10 | 1 | Fresh general-purpose session, Opus 5.5, max | 9 Dec (about 32 min, 156 tool calls; relaunched once after a worker restart) | REVISE (5 required, 15 minor) | reviews/gate-10/findings_a1.md | 8 of 100 |
+| 10 | 2 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 01:43Z, 02:19Z (about 36 min, 99 tool calls) | REVISE (4 required, 16 minor) | reviews/gate-10/findings_a2.md | 8 of 100 |
+| 11 | 1 | Fresh general-purpose session, Opus 5.5, max | 9 Dec 01:43Z, 02:23Z (about 40 min, 72 tool calls) | REVISE (7 required, 19 minor) | reviews/gate-11/findings_a1.md | 8 of 100 |

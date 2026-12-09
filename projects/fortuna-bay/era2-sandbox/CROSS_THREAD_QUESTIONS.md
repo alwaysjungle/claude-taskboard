@@ -8,11 +8,12 @@ Format: one row per question. ID uses the program's own series (XQ-, XC-, or XF-
 
 | ID | To | Question | Working assumption (stands until answered) | Raised (gate, date) | Answer (pasted by Rachel) | Status |
 | --- | --- | --- | --- | --- | --- | --- |
+| XQ-47 | Map | Map Gate 1's C.14 row gives "two or more" candidate lairs per boss; may the boss gates name at least 4 for each boss whose lair no adopted idea fixes? | Yes, 4 or more where the ground allows; where only 2 or 3 fit, the boss gate says so and the seed's other choices carry the guide test (ED-193) | Gate 11, 9 Dec | | Open |
 | XQ-46 | Story | May world-clock events such as the eclipse and snow fall in Era 1 free roam? | Yes, never in a mission or on a story date | Gate 11, 9 Dec | | Open |
 | XF-571 | Story (roster note) | JDM-01's name carries a real model code | Flagged; roster vehicles are never renamed in this program (passdown A2) | Gate 10, 9 Dec | | Open |
 | XQ-43 | Story | MI-181 duel split | See Gate 8 record | Gate 8, 8 Dec | | Open |
 | XQ-44 | Story | Gate 9's first gang question | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
-| XQ-45 | Story | Gate 9's second gang question | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
+| XQ-45 | Map | Gate 9's second gang question (each street gang's corner and drop) | See `gates/gate-09_multiplayer.md` open questions | Gate 9, 8 Dec | | Open |
 | XQ-23 | Map | Candidate sites per relocated store | Working figure 5 | Gate 1 onward | | Open |
 | MI-157 | Map | MI-157's identity versus MI-066 | See map idea ledger | — | | Open |
 

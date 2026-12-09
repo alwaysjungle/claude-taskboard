@@ -1,8 +1,10 @@
-# Gate 11: The information rule: rumours, no markers, the phone (version 1)
+# Gate 11: The information rule: rumours, no markers, the phone (version 2)
 
 This is the deliverable of roadmap Gate 11 (`../01_roadmap.md` version 8). It needs Gates 2 and 5, which have both passed. It sets the one rumour engine for everything the game keeps off the map, the sources that feed it, how every system feeds and reads it, and what the phone shows.
 
-Every call made in Rachel's place is logged as ED-191 to ED-199 and stands until she vetoes it (XD-03). One question goes to the story thread (XQ-46), with a working assumption that binds until it answers.
+Every call made in Rachel's place is logged as ED-191 to ED-199 (several amended in version 2) and ED-215 to ED-217, and stands until she vetoes it (XD-03). One question goes to the story thread (XQ-46) and one to the map thread (XQ-47), each with a working assumption that binds until it answers.
+
+**Version 2** fixes attempt 1's seven required findings (section L): MI-046's Pylon Line and Chop Radio's photo wall are carried (B17); subjects whose place or clock an adopted idea or a passed gate fixes keep it (A10); caches refill on the world clock (A1, A5); chain links are seeded and the guide test is counted in visits (A6); henchmen report presence and a tell, never the spot, and paid leads have a subject rule and a cap (B12, B13); "instant photos" replaces a trademark; MI-127's walled-up stock stays an Era 2 find (E1).
 
 **Every number here is a tuning placeholder (program R-10).** Gate 92 balances the whole sandbox.
 
@@ -17,11 +19,12 @@ Every call made in Rachel's place is logged as ED-191 to ED-199 and stands until
 - Gate 8: A2's six Era 1 states (the sandbox writes no Era 1 rumour), A4, A5 and A6 (the class rule for grounded finds, which this gate applies to each session 6 idea).
 - Gates 3, 6 and 10, for names, ranges and the WPN.LEG `rumour_chain` field.
 - Appendix C v2.12: C.1 (the intel network), C.8 (the Find route), C.10, C.11 (Strays), C.12, C.13 (relocation and the footprint map), C.14 (no map markers) and C.16.
-- GDD v2.12, pages 12 and 13 (the Poacher's Butcher Shop's "zero map markers"; Tutorial-Proof roaming skins, "bound to a per-save randomized seed and live migration clock").
+- GDD v2.12: footer page 10 (the Poacher's Butcher Shop's "zero map markers") and page 13 (Tutorial-Proof roaming skins, "bound to a per-save randomized seed and live migration clock", tracked "strictly" through chop-shop radio chatter, dockside rumours and photos).
 - DOC-04 revision 230: section 3's pools (TX-07 to TX-11 for radio, television, texts and street talk) and section 15 (phone, contacts and messages).
-- The map idea ledger: sessions 5 and 6 in full for every idea landed here, with the critics' agreed fixes.
+- The map idea ledger: sessions 5 and 6 in full for every idea landed here, with the critics' agreed fixes; and, for version 2, MI-024 (the fog bank), MI-025 (the belfry), MI-046 (the Pylon Line), MI-052 (the Back Nine), MI-053 (the Sump), MI-066 (the masters), MI-080 (the GPS shadows) and the declined session 6 ideas.
+- The map program's MD-09 ("no one time events": every map event, find or appearance recurs on the world clock) and map Gate 1's C.14 row ("Two or more candidate lairs per boss").
 
-Gate 9 (multiplayer) is not passed. No rule here rests on it (J).
+Gate 9 (multiplayer) is not passed. No rule here rests on it (J). Gate 10 (the item database) passed on 9 December.
 
 ---
 
@@ -33,12 +36,12 @@ A **subject** is anything the game hides: one thing with a true location the pla
 
 | Kind | What it is | Examples | How it changes |
 | --- | --- | --- | --- |
-| **Cache** | A fixed find in a fixed place | MI-121's vessels and their contents; MI-126's sealed shelters; MI-147's buried shops; MI-172's paintings | Never moves. It is gone once taken |
-| **Mover** | Something on a route | Roaming skins (XG-055); roaming bosses (C.14); Strays (C.11); MI-162's falls | Moves on the migration clock (A5) |
+| **Cache** | A find in a fixed vessel | MI-121's vessels and their contents; MI-126's sealed shelters; MI-147's buried shops; MI-172's paintings | The vessel never moves. Its contents **refill on the world clock** (A5, the cache clock): an emptied vessel stays empty until the season turns, and its district refills another vessel (MI-121; MD-09; Gate 4 J10) |
+| **Mover** | Something on a route | Roaming skins (XG-055); roaming bosses (C.14); Strays (C.11) | Moves on the migration clock (A5) |
 | **Relocator** | Something that moves when hit or on a rota | Robbed stores (C.13); MI-180's supper club; MI-181's duelling grounds | Moves to a new seeded site on its trigger |
 | **Person** | Someone with habits | Street dancers and skaters who teach (XG-104, XG-108); MI-066's masters; the Retired (MI-153); MI-178's Occupants | Keeps a schedule (where, when, in what weather) |
-| **Event** | Something on the world clock | MI-161's eclipse; MI-164's snow; MI-167's glowing tide; MI-168's bore; MI-179's train | Recurs on the world clock (Rachel, 7 December: "no one time events") |
-| **Chain** | A trail of clues, each pointing to the next | Legendary weapons' rumour chains (Gate 22); MI-176's hide; MI-185's follies; MI-197's proof trail | Each link is a subject of its own |
+| **Event** | Something on the world clock | MI-161's eclipse; MI-162's falls; MI-164's snow; MI-167's glowing tide; MI-168's bore; MI-179's train; the Ghost Yachts in MI-024's fog bank | Recurs on the world clock (Rachel, 7 December: "no one time events"; map MD-09) |
+| **Chain** | A trail of clues, each pointing to the next | Legendary weapons' rumour chains (Gate 22); MI-176's hide; MI-185's follies; MI-197's proof trail | Each link is a subject of its own, at a seeded site (A6) unless an adopted idea fixes it (A10) |
 
 ### A2. Leads and the precision ladder (ED-191)
 
@@ -67,13 +70,19 @@ A **lead** is one piece of information about one subject. The player gets leads 
 
 ### A3. Truth (ED-192)
 
-Every lead is decided true or false when it is given, by its source's **truth rate** (B). A false lead names a real place of the right kind for the subject (a real warehouse, a real cellar), chosen by the seed from the subject's own candidates, so it cannot be told from a true one by its wording. A false lead never points to a story place, a seal site or anywhere R-8 bars.
+Every lead is decided true or false when it is given, by its source's **truth rate** (B). A false lead names a real place of the right kind for the subject (a real warehouse, a real cellar), so it cannot be told from a true one by its wording. A false lead never points to a story place, a seal site or anywhere R-8 bars.
 
-**Where false leads come from.** Honest mistakes (most of them), planted rumours (a rival crew covering its own hunt, A6; MI-125's kept bird), scams (paid informants and web sellers with no record, B11 and D4), and set-ups: a false lead bought from someone the player has wronged (a feud, C.4) leads to an ambush in 1 case in 5.
+**Where a false lead points (a1 M-8).** A false lead's place is drawn by the seed from **every place of the right kind in the city**, not from the subject's own candidates, so false leads never list the candidates (a false lead tells the player nothing about where the subject is not). It is never the true place, and at P1 and P2 it is never the true district or area: a false lead is wholly wrong. No two false leads on one subject at one rung name the same place, from any source or family, so two false leads never agree (A2).
 
-**Trust.** Every named contact (a bartender, a barber, a chop-shop foreman, an informant, a Loyal worker) has a trust level from 0 to 5. Trust starts at 1. It rises by 1 each time a lead from that contact proves true at the spot (to 5), and falls by 2 each time one proves false (to 0). Each level adds 5 points to that contact's truth rate, up to the source's ceiling (B). A contact at 0 gives nothing until the player buys their goodwill back (a favour or $5k). Nothing shows a contact's trust as a number: the player reads it in the Lead Book's own record of hits and busts (A8), and in the contact's manner (a bartender at 5 leans in; at 0 he wipes the same glass).
+**Where false leads come from.** Honest mistakes (most of them), planted rumours (a rival crew covering its own hunt, A6; MI-125's kept bird, E1), scams (paid informants and web sellers with no record, B12 and D4), and set-ups.
 
-**Stale leads.** A lead on a mover or relocator goes stale when its subject moves. Nothing marks it stale. The player finds out at the place: an empty bay with fresh oil, a boarded shop, tracks a day old. A stale lead is still worth something: the place shows which way the subject went (a P1 lead to its next stop), because the world keeps the trail.
+**Set-ups: one rule (ED-192, amended in version 2; a1 M-9).** A source is **hostile** while the player has wronged it: a contact the player has robbed, shorted or betrayed (D2), or a stranger tied to a gang the player has an open feud with (C.4). A hostile source's truth rate is **50%** whatever its trust, until it is made right, and **1 in 5 of its false leads is a set-up**: an ambush waits at the place it names. A hostile source still gives true leads half the time, so its tips cannot be used as a list of where not to look.
+
+**Trust (a1 M-7).** Every named contact (a bartender, a barber, a chop-shop foreman, an informant, a Loyal worker) has a trust level from 0 to 5. B1's base truth rate is the rate at **trust 0**; each level adds 5 points, up to the source's ceiling, so a contact at trust 5 reaches base + 25 (a paid informant's 65% becomes 90%). A **stranger** (a source the player has not yet dealt with) is not yet a contact: their truth is 50% for paid informants (B12) and the base rate for everyone else. After the first dealing the stranger becomes a contact at **trust 1**. Trust rises by 1 each time a lead from that contact **proves true** (to 5), and falls by 2 each time one **proves false** (to 0). A contact at 0 gives nothing until the player buys their goodwill back (a favour or $5k), which restores **trust 1**.
+
+**When a lead proves true or false.** The player reaches the place a lead names (the district for P1, the area for P2, the site for P3). It **proves true** if the subject is there, or if the world shows its trail from the lead's day (a stale lead was true when given, so it counts as true). It **proves false** if the subject was never there: no trail, no tell. A P1 or P2 lead whose place the player has walked without finding the subject stays open until a later P3 or P4 on the same subject settles it, then it is marked true or false in the Lead Book. The record is the survivor's own (A8). Nothing shows a contact's trust as a number: the player reads it in the Lead Book's own record of hits and busts (A8), and in the contact's manner (a bartender at 5 leans in; at 0 he wipes the same glass).
+
+**Stale leads.** A lead on a mover or relocator goes stale when its subject moves. Nothing marks it stale. The player finds out at the place: an empty bay with fresh oil, a boarded shop with MI-122's chalk arrow on it (E1), tracks a day old. A stale lead is still worth something: the place shows which way the subject went (a P1 lead to its next stop), because the world keeps the trail. For trust it counts as true (above).
 
 ### A4. What the player does with a lead
 
@@ -86,21 +95,23 @@ The player decides which leads to chase, in what order, and with whom. A lead do
 
 ### A5. Clocks (ED-191)
 
-All clocks run on the world clock, where one in-game day is one hour of play (Gate 4, ED-069).
-- **Movers.** Each mover has a seeded route of 5 to 8 stops (carriers, lairs, haunts). It stays at a stop for 3 to 6 in-game days, then moves to the next. A roaming skin's stops are its carriers: gang car trunks, a migrating marlin's or the Megalodon's jaws, a Copper Tweaker on the run, a Traveling Circus wagon, an MIS-captured alien van (GDD p13). A boss roams within its lair range for 2 to 4 days, then shifts lair (Gates 47 to 50 set the ranges).
+All clocks run on the world clock, where one in-game day is one hour of play (Gate 4, ED-069). Where an adopted idea or a passed gate fixes a subject's clock, that clock rules (A10).
+- **Caches (the cache clock; MI-121; MD-09; Gate 4 J10; a1 R-3).** The seed fills **about one vessel in four** in each district. An emptied vessel stays empty until the season turns (placeholder: one real-time month; Gate 90 owns the interval), and its district then refills **another** vessel, chosen by the seed among at least 4 of that district's empty vessels of the right grammar. Nothing marks a refill: the world's tells (the vessel's own sign) are true only of filled vessels, so a tell seen on an emptied vessel the next month is a new find. The same clock runs for MI-126's sealed shelters (contents only; the 40 shelters stay fixed), MI-147's buried shops (their stock), MI-172's paintings (a recovered work is replaced next season by another work of the same collection going missing, on a new chain), MI-199's registers (a new page each season, so each summit can be signed again) and every other cache an owning gate registers, unless its own idea or gate gives another clock (A10).
+- **Movers.** Each mover has a seeded route of 5 to 8 stops (carriers, lairs, haunts). It stays at a stop for 3 to 6 in-game days, then moves to the next. A roaming skin's stops are its carriers: gang car trunks, a migrating marlin's or the Megalodon's jaws, a Copper Tweaker on the run, a Traveling Circus wagon, an MIS-captured alien van (GDD p13), and **every route keeps to MI-046's Pylon Line** (B17): each stop is a Tweaker camp under one of the line's 60 pylons or a carrier within 500 m of the line, and the sea carriers take a skin on at the line's harbour substation. The seed picks the stops within that corridor. A boss whose lair no adopted idea fixes roams within its lair range for 2 to 4 days, then shifts lair (Gates 47 to 50 set the ranges); a boss whose lair or clock an idea fixes keeps them (A10). A **Stray** (C.11) has the same 5 to 8 haunts on the expressway and its pull-offs, and appears at one only under its C.11 condition (rain, a full moon, the car class the player drives, a highway at an hour; Gate 61 gives each Stray one).
 - **Relocators.** A robbed store reopens the next in-game day at a seeded site from its candidates (C.13). A rota venue (MI-180's supper club) moves every in-game week (7 hours of play). Duelling grounds (MI-181) change with each duel.
 - **Persons.** Each person keeps a seeded weekly schedule of 2 to 4 places by time of day and weather. Some appear only in rain, at night, or at a tide.
 - **Events.** Each event recurs on the world clock at a seeded interval Gate 90 sets inside each idea's own terms (A9). When it recurs, its seeded contents reseed: the eclipse's caches are new caches each time.
-- **Chains.** A chain's links do not move. A contested chain has a rival clock (A6).
+- **Chains.** A chain's links are placed by the seed at the start (A6) and do not move while the chain is open. When a chain closes (the prize found or taken), it reopens on the world clock at the season's turn with its links reseeded, unless A10 fixes them. A contested chain has a rival clock (A6).
 
 ### A6. The per-save seed: why guides fail (acceptance 2; ED-193)
 
-The GDD binds roaming skins to "a per-save randomized seed and live migration clock so online guides never work" (p13). This gate extends that to every subject.
+The GDD binds roaming skins to "a per-save randomized seed and live migration clock so online guides never work" (p13). This gate extends that to every subject, inside whatever an adopted idea or a passed gate fixes (A10).
 
-**What the seed sets, once per save** (at the start of Era 1, so Era 1's grounded finds are seeded too):
-- which reward each fixed vessel holds (MI-121), with every vessel's place fixed by the map;
+**What the seed sets** at the start of the save (the start of Era 1, so Era 1's grounded finds are seeded too), and again wherever a clock reseeds (a cache's refill, an event's recurrence, a closed chain's reopening; A5):
+- which vessels are filled (about one in four per district, MI-121) and with what, with every vessel's place fixed by the map; and, at each season's turn, which emptied district refills which vessel (A5's cache clock);
 - each mover's route and its timing, and each relocator's next sites;
-- each boss's lairs, from the candidate lairs the boss gates name;
+- each boss's lairs, from the candidate lairs the boss gates name, and, for a boss whose lair an idea fixes, what A10 leaves open (which drain, which den, which belfry);
+- **each chain's links:** for every link an owning gate writes at least 4 candidate sites, and the seed picks one; the clue at each link points to the site the seed picked for the next (a1 R-4). Legendary weapons' chains (Gate 22, 3 to 5 links) are seeded this way;
 - each person's schedule;
 - the place every false lead names;
 - the codes and coordinates that ideas leave open (MI-126's numbers station, folding declined MI-188's pad and drops in as the critics asked);
@@ -108,9 +119,16 @@ The GDD binds roaming skins to "a per-save randomized seed and live migration cl
 
 **What the seed never touches:** the places themselves (the map's), each district's hiding grammar, the sources and where they stand, the people and their faces, the riddles' logic. MI-126's 40 sealed shelters stay fixed on the map, with only their contents seeded, as its critics asked.
 
-**The guide test.** Every seeded choice picks among at least 4 candidates, and a robbed store among at least 5 sites (the working figure for XQ-23, which is the map thread's to set). So a guide's answer from another save is right at most 1 time in 4 for one subject, and at most 1 in 64 across a three-link chain. A guide can still teach what a guide should: how each district hides things, which sources are worth cultivating, how to read a track. That is mastery (F), and the game rewards it.
+**The guide test, counted in visits (a1 R-4).** Every seeded choice picks among at least 4 candidates, and a robbed store among at least 5 sites (the working figure for XQ-23, which is the map thread's to set). Counted as visits a player must make:
+- **With no lead,** a player who knows a subject's candidates needs at most 4 site visits to find it (2.5 on average); a three-link chain needs at most 12 (7.5 on average), each link found before the next is known.
+- **A guide from another save** names one candidate per link. It is right 1 time in 4, so trying its pick first saves **nothing on average** (2.5 visits a link either way: the guide's pick is no likelier than any other candidate), and it never tells a player which candidate is right in their save. Its real value is the candidate list, which the district's own grammar already teaches.
+- **True leads** cut visits: a true P3 lead makes a link one visit; two agreeing P2 leads cut the candidates to one area. So in this engine the way to find things faster is leads, not guides.
 
-**Contested subjects.** Some chains and caches have a rival: an NPC crew hunting the same thing (legendary weapons, Gate 22; MI-172's paintings; MI-175's getaway cars; MI-176's hide). When the player writes the first lead on a contested subject, the rival starts: it takes 20 in-game days to reach the end, one link at a time, and it plants one false lead on its own trail. If the rival gets there first, the prize is not lost: it goes to the rival's headquarters, where it can be taken back by force (C.2 and Gate 36's robberies). The rival is a faction of the area (the Bratva at the Docks, and so on), never Troop 66 (XQ-11) and never a story character the story has fenced off.
+A guide can still teach what a guide should: how each district hides things, which sources are worth cultivating, how to read a track. That is mastery (F), and the game rewards it. Subjects that A10 leaves guide-able by design are listed there with their reasons.
+
+**Legendary weapons and MD-09 (ED-215).** A legend is one of a kind in each world (the roadmap's "once-per-world legends" with their "relocation", Gate 22). Its chain is seeded and contested (above). The find recurs on the world clock in this way: while a legend is not in the player's hands (never found, taken by the rival to its headquarters, sold, or lost in a raid), its chain is live, and each time a chain closes without the player holding the legend, it reopens at the season's turn with its links reseeded. A legend the player holds closes its chain for as long as it is held. This is the reading of MD-09 for unique items, logged for Rachel's veto (ED-215).
+
+**Contested subjects.** Some chains and caches have a rival: an NPC crew hunting the same thing (legendary weapons, Gate 22; MI-172's paintings; MI-175's getaway cars; MI-176's hide). When the player writes the first lead on a contested subject, the rival starts: it takes 20 in-game days to reach the end, one link at a time, and it plants one false lead on its own trail. If the rival gets there first, the prize is not lost: it goes to the rival's headquarters, where it can be taken back by force (C.2 and Gate 36's robberies). **A planted lead** (MI-125's kept bird, E1) can slow a rival: a rival who hears a planted lead on its subject loses 2 in-game days going to the wrong place, once per subject per rival. The rival is a faction of the area (the Bratva at the Docks, and so on), never Troop 66 (XQ-11) and never a story character the story has fenced off.
 
 ### A7. Never a marker (P7; ED-191)
 
@@ -124,7 +142,7 @@ None of these exists for any subject, in any era:
 What is allowed, because it is the player's own work:
 - writing and sticking things in the Lead Book (A8);
 - pinning photographs on a cork board at a base (a base fitting, Gate 87);
-- pencil marks on a paper street map bought at a gas station or newsstand ($20): the player can mark only the spot where they are standing, at the moment they mark it.
+- pencil marks on a paper street map bought at a gas station or newsstand ($20 for the city), or on MI-080's hand-drawn enclave maps ($5 at each enclave's newsstand, where the phone's map dot fails): the player can mark only the spot where they are standing, at the moment they mark it.
 
 ### A8. The Lead Book (ED-194)
 
@@ -134,13 +152,32 @@ Leads live in a paper notebook the survivor carries, beside the Grudge Book (Gat
 - **Hits and busts.** When the player reaches the spot a lead named, the survivor writes "found" or "nothing there" beside it. That record is how the player judges a contact's trust (A3). Nothing else grades a source.
 - **Closed subjects** (found, taken, beaten to it) are struck through, never deleted.
 - The book holds no map and no list of the unknown.
+- **Whose book (a1 M-14).** The Lead Book belongs to the character the player is playing. In Era 1 it holds only grounded finds (A9), whoever is played; a chapter's book closes with that chapter. The survivor's book carries into Era 2 with its open entries on grounded finds.
 
 ### A9. Era 1 (Gate 8 A2 and A6; ED-199)
 
 - **The sandbox writes no Era 1 rumour.** In Era 1 every spoken source (bars, barbers, radio, chop shops, informants, contacts' texts) plays only the story's own pools (TX-07 to TX-11). The engine's spoken sources start on Day 1.
 - **The world's signs work in Era 1** for grounded finds that pass Gate 8 A6's four tests: the hiding grammar, the chalk code, the benchmarks, the ghost signs in rain, the fallout signs, homing birds, the prism lights, and the session 6 ideas this gate rules open (E2). These are world, not rumour: they are marks, buildings and animals, not lines.
 - **The Lead Book exists in Era 1** for those grounded finds only. A grounded find kept in Era 1 carries into Era 2 as an item (Gate 8 A6), and earns no Gate 5 progress until its Era 2 act.
-- **Nothing above the line has a lead in Era 1.** A monster, a roaming skin, a sci-fi faction's cache: in Era 1 these are only what the story's own street talk says of them (Rumour state), and the engine holds no subject for them until Day 1.
+- **Nothing above the line has a lead in Era 1.** A monster, a roaming skin, a sci-fi faction's cache: in Era 1 these are only what the story's own street talk says of them (Rumour state), and the engine holds no subject for them until Day 1. **Found photos in Era 1** (B5) show only grounded subjects: never a mover, a boss or a chain above the line (a1 M-15). MI-046's Pylon Line, the Tweakers' camps and the shack on pylon 31 are world in Era 1 and can be climbed, but its wall holds only old photos with no subject until Day 1 (B17).
+
+### A10. Subjects an adopted idea or a passed gate fixes (ED-216; a1 R-2)
+
+**The rule.** Where an adopted idea or a passed gate fixes a subject's place, clock, tell or pointer, the engine keeps it, and the seed chooses only what the idea leaves open. Facts the idea itself makes public lore (a wolf on the full moon, a lagoon gone down) may be spoken in any source; words still never give P4 (A2). Where nothing is left open, the subject is **guide-able by design**, and this list says why. An owning gate that fixes something else must add it here through Gate 12's integration check, with its reason.
+
+| Subject | What the idea or gate fixes | What the seed chooses | Guide-able by design, and why |
+| --- | --- | --- | --- |
+| **The Ghost Yachts** (XG-012; MI-024 The Fog Bank, Gates 49 and 51) | An event, not a mover: the fog bank rolls out from under the Cliffs at midnight, and the yachts drift inside it until dawn, when they vanish with anyone still aboard (MI-024; Gate 1 E: "The fog bank gives the Ghost Yachts and the Maelstrom times and rules") | Which nights the fog comes (Gate 49 and 51 set the rule, Gate 90 the clock), where in the fog each yacht drifts that night (among at least 4 berths), and which safes and cabins hold what, reseeded each fog night | The place and the hour, by the idea: the fog bank is the yachts' home. The finding is the night's drift and the safes |
+| **The Wolfman** (MI-052 The Back Nine, Gate 48) | He comes out of the private forest at the 7th hole on full-moon nights; the bunkers are his ambush pits; the silver is in the clubhouse | Which of at least 4 dens in the private forest he lies up in by day (found by tracks, B10), and which bunkers he hunts from each full-moon night | The night and the 7th hole, by the idea: the hunt is the supply chain (steal, melt, return before the moon sets), not the finding |
+| **The Blob** (MI-053 The Sump, Gate 48) | It lives in the Iron Cradle lagoon and leaves at night through the scrapyard's drains; its tell is the gauge post standing in dry sludge | Which of at least 4 drains it leaves by each night, and its route along the yard roads (tracks, B10) | The lagoon and the gauge, by the idea: the tell is the point. The haul for the nitrogen charge is the challenge |
+| **The vampire bat** (MI-025 The Belfry) | It roosts in Old Downtown's belfries | Which of at least 4 belfries it roosts in, moving on the boss clock (A5); MI-125's birds bend round the one it holds (B9) | No: the seed picks the belfry |
+| **MI-066's six masters** (Gate 8 B5; ED-160; Gates 70 and 72) | Each master is at a post under Gate 8's teacher rule, named by three helped performers in their own lesson lines (not rumour: Gate 8 "MI-066's pointers are lesson lines, not rumour") and marked by a physical clue (chalked footprints, a song only one bar plays) | Nothing: no source but the lesson lines and the clue points to a master | Yes: the master's task is the gate, and the pointer is earned by helping three performers |
+| **MI-157's eight lens panels** | Each panel's place is named by the idea (a chandelier, a teahouse ceiling, a back-bar, a bank lobby, the Breakers' scrap, the Pledge House, the Backlot's prop store, the seabed) | Nothing | Yes: the challenge is getting each panel out (a bank lobby, the seabed), not finding it |
+| **The riddle chains** (MI-163 The Sun Slot, MI-185 The Follies, MI-186 The Orrery, MI-195 The Hum, MI-197 The Statue) | Each idea fixes its steps: the beam at equinox dawn, nine follies spelling a riddle, the projector's date, the proof trail | Nothing | Yes: a riddle's reward is solving it, and the ideas make the steps the content. A player who reads the answer spoils it for themselves only |
+| **Barnacle Davey** (XG-032, XG-051; Gate 49) | His galleon at crystal-domed Atlantis (Gate 1's register) | Nothing | Yes: the one-on-one duel is the challenge, and the place is the GDD's |
+| **The relocated stores' sign** (MI-122) | The chalk arrow on a moved store's boarded shell points toward the district it moved to, never its door | The new site (A5) | No |
+
+**Chains the ideas leave open** are seeded link by link (A6): MI-171's trail to the crash site, MI-174's cairns, mule shoes and assay slip (the mine's place is the map's; the seed picks which cairns stand among at least 4 per stage), MI-176's three collections (which collection holds which piece), MI-179's timetable scraps, and every legendary weapon's chain.
 
 ---
 
@@ -148,29 +185,47 @@ Leads live in a paper notebook the survivor carries, beside the Grudge Book (Gat
 
 ### B1. The table
 
-Each source has rules and numbers. "Family" groups sources for agreement (A2): two leads from the same family never confirm each other. "Ceiling" is the highest truth rate trust can raise it to. Rates are per in-game day (one hour of play).
+Each source has rules and numbers. "Family" groups sources for agreement (A2): two leads from the same family never confirm each other. "Base truth" is the rate at trust 0, and "ceiling" is the highest truth rate trust can raise it to (A3). Rates are per in-game day (one hour of play).
+
+**Which subject a lead is about (a1 M-18).** Where the player asks, they name a **kind** ("anything moving with paint on it?"), never a subject; where the source volunteers, it chooses. Either way the seed picks the subject among those the source can hear, weighted toward subjects the player has no lead on yet:
+
+| Source | It hears subjects whose current place is in | Who chooses the kind |
+| --- | --- | --- |
+| Bar talk, overheard | The bar's district and the next | The seed |
+| Bar talk, asked | The bar's district and the next | The player |
+| Radio | The whole city, of the slot's kinds (B3) | The slot |
+| Barbers | The shop's district and the next: persons and relocators | The seed |
+| Chop-shop chatter | The shop's district and the next: vehicles and anything carried in one | The player, among those |
+| Loyal workers | The areas each worker works | The seed |
+| Contacts' tips | The contact's district, of their trade | The seed |
+| Paid informants | The district the player names, of the informant's trade (B12) | The player |
+| Henchmen on watch | The site they watch | The player names one subject with an open lead |
+| Chop Radio's wall; the Listening Places | As B17 and B18 | The seed |
+| Insight | Anywhere | The player names one subject with an open lead |
 
 | Source | Family | Where | Subjects it hears | Highest rung | Base truth (ceiling) | How often | Cost |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Bar talk** (B2) | Street | Any bar, dive or club with a bartender | All kinds, by the bar's district | P2 (P3 from a bartender at trust 4+) | 60% (85%) | 1 overheard lead per 10 minutes in the bar; 1 asked lead per bartender per day | Overheard free; asking is a drink ($20) and a tip ($200) |
-| **Radio** (B3) | Air | Car radios, base radios, a crank radio | Movers, events, bosses, relocated stores' adverts | P1 (P2 on the scanner) | 80% (fixed) | 1 lead per station per day | Free |
-| **Barbers and salons** (B4) | Street | Barbershops, salons, shoeshine stands | Persons, relocators, the area's gossip | P2 (P3 at trust 3+) | 70% (90%) | 1 lead per visit, one visit per day per shop | A cut or shine ($40 to $400 by the shop) |
-| **Photographs** (B5) | Image | Found Polaroids, MI-187's postcards, MI-182's darkroom, the player's own camera | Caches, chains, movers (a photo of a trunk, a carrier's plate) | P3 (a place in the picture) | 100% when taken; stale for movers | Found, never bought | Free |
+| **Bar talk** (B2) | Street | Any bar, dive or club with a bartender | All kinds, by the bar's district | Overheard P1; asked P2 (P3 from a bartender at trust 4+) | 60% (85%) | Overheard: 1 lead per 10 minutes in the bar, at most 3 per bar per day; asked: 1 per bartender per day | Overheard free; asking is a drink ($20) and a tip ($200) |
+| **Radio** (B3) | Air | Car radios, base radios, a crank radio | Movers, events, bosses, relocated stores' adverts | P1 (P2 on the scanner, Chop Radio) | 80% (fixed) | 1 lead per station per day | Free |
+| **Barbers and salons** (B4) | Street | Barbershops, salons, shoeshine stands | Persons, relocators, the area's gossip | P2 (P3 at trust 3+) | 70% (90%) | 1 lead per visit, one visit per day per shop | A cut or shine ($40 to $400 by the shop, inside Gate 4 F148's $25 to $500; a shine at a restored throne, F059) |
+| **Photographs** (B5) | Image | Found instant photos, MI-187's postcards, MI-182's darkroom, the player's own camera | Caches, chains, movers (a photo of a trunk, a carrier's plate) | P3 (a place in the picture) | 100% when taken; stale for movers | Found, never bought | Free |
 | **Chop-shop chatter** (B6) | Trade | Chop shops, junkyards, garages, the tuners' counters | Vehicles, movers in vehicles (skins in trunks, getaway cars, Strays), stolen goods | P3 | 75% (95%) | 1 lead per visit, one visit per day per shop | Free with business (a sale or a job); otherwise $500 |
 | **Loyal workers** (B7) | Street | The player's own workers (C.1, Gate 42) | Anything in the areas they work | P2 | 70% (90%) | 1 lead per Loyal worker per day, by text | Their wages (no extra) |
 | **The city's signs** (B8) | World | Chalk marks, fallout signs, ghost signs, benchmarks, prism lights, district tells | Caches and persons | P4 (the world's own last step) | 100% (stale only if taken) | Fixed in the world | Learning them (MI-122's 30 signs, for favours) |
 | **Animals** (B9) | World | Homing birds (MI-125); bats bending round belfries (MI-025); gulls on a kill | Caches (lofts), bosses | P4 by following | 100% | Where they are | Bread or a net |
 | **Tracks and sign** (B10) | World | Spoor, kills, wrecks, sonar buoys, bait (C.14) | Bosses and hunted movers | P4 by following | 100%; fresh for 1 day | Where the subject has been | Buoys and bait (Gate 47) |
 | **Regulars** (B11) | World | The people who used a relocated store or a hidden venue | Relocators | P4 by following them home | 100% | Each relocator has 3 regulars who walk to it once a day | Free |
-| **Paid informants** (B12) | Paid | Fixers in bars, the Alibi concierges (C.12, Gate 46), dockside spotters | Any kind the informant's trade covers | P3 | 65% (90%); 50% for a stranger at trust 0 or 1 | 1 lead per informant per day | $1k (P1), $5k (P2), $25k (P3), to Gate 92 |
-| **Henchmen on watch** (B13) | Crew | The player's own henchmen sent to watch a P3 site (Gate 7) | Anything at that site | P4, after 1 in-game day of watching | 100%; the henchman can be spotted (B13) | One site per henchman | Their wages; 1 in 10 is spotted and the subject moves early (movers) or the henchman is beaten up (persons, caches under guard) |
-| **The web's boards** (B14) | Web | The shadow web store's boards (D4) | Contraband, sellers, flash auctions, stolen goods | P2 | 50% (fixed; a seller's vouches are the only guide) | 3 posts per day | Free for a base owner |
+| **Paid informants** (B12) | Paid | Fixers in bars, the Alibi concierges (C.12, Gate 46), dockside spotters | Any kind the informant's trade covers | P3 | 65% at trust 0 (90%); 50% for a stranger | 1 lead per informant per day; **at most 1 paid P3 lead per subject per in-game week, across all informants** (B12) | $1k (P1), $5k (P2), $25k (P3), to Gate 92; Lo Pike's inside the J8 cap |
+| **Henchmen on watch** (B13) | Crew | The player's own henchmen sent to watch a P3 site (Gate 7) | The subject the player names, at that site | **P3 confirmed, never P4:** after 1 in-game day, whether the subject was at the site and one tell the henchman saw | 100% on presence; the henchman can be spotted (B13) | One site per henchman | Their wages; 1 in 10 is spotted and the subject moves early (movers) or the henchman is beaten up (persons, caches under guard) |
+| **The web's boards** (B14) | Web | The shadow web store's boards (D4) | Contraband, sellers, flash auctions, stolen goods | P2 | 50% (fixed) | 3 posts per day | Free for a base owner |
 | **Contacts' tips** (B15) | Street | Texts from the player's contacts (D2) | What the contact's trade covers | P2 | As the contact's trust | At most 1 tip per contact per in-game week | Free |
 | **Insight** (B16) | Air | SB-042's set bonus (Gate 5 T10) | One subject the player has an open lead on | P2 | 100% | 1 per in-game week | The displayed set |
+| **Chop Radio's photo wall** (B17; MI-046) | Image | The plywood shack 30 m up pylon 31 on the Pylon Line, reached only by its ladder | Roaming skins (XG-055) only | P3 (a photo shows the carrier and the place) | 100% when pinned; stale once the skin moves | The wall holds the 6 latest sightings; 2 new photos a day replace the oldest | The climb (30 m, exposed, past the Tweakers' camp) |
+| **The Listening Places** (B18; MI-189) | Street | MI-189's places to eavesdrop from afar | What is said in the room or yard overheard: persons, relocators, heist intel (C) | P2 | 75% (fixed: the speakers do not know you) | 1 lead per place per day | Getting there unseen |
 
 ### B2. Bar talk
 
-- **Overheard.** In a bar the player hears one lead every 10 minutes of real time spent inside, from the tables nearest them. The lead is about a subject whose current place is in the bar's district or the next one, chosen by the seed with weight to subjects the player has no lead on yet (so bars open new trails).
+- **Overheard.** In a bar the player hears one lead every 10 minutes of real time spent inside, from the tables nearest them, **at P1 and at most 3 per bar per in-game day** (a1 M-12): sitting longer hears the same talk again. The lead is about a subject whose current place is in the bar's district or the next one, chosen by the seed with weight to subjects the player has no lead on yet (so bars open new trails).
 - **Asked.** The player can ask a bartender once a day. It costs a drink and a tip, and gives one lead at P2 on a subject kind the player names ("anything moving with paint on it?", "seen any new shops open?"). At trust 4 or more the bartender gives P3.
 - **What raises it.** Presence (Gate 5 T7) above 6 in a bar's own style makes the bartender's first asked lead each day free.
 - **Who talks.** Lines are new Era 2 street talk, written by the gates that own the subjects, in TX-09's register (DOC-04 section 3), under the barks' interruption rules.
@@ -180,18 +235,18 @@ Each source has rules and numbers. "Family" groups sources for agreement (A2): t
 - **Stations.** The story's stations (TX-07, TX-08, TX-11, TX-16.L1) keep their content. Day 1 adds four Era 2 slots to them:
   - **the night call-in show,** where callers report sightings (bosses, Ghost Yachts, strange lights, hauntings), at P1;
   - **the dockside band,** marine traffic and fishermen's talk (fish runs, sea bosses, wrecks, the glowing tide), at P1;
-  - **the chop-shop scanner chatter** the GDD names (roaming skins in trunks, hot cars, Strays), heard on a car or base radio with a scanner fitted (a $2k fitting, Gate 63 or 87), at P2;
+  - **the chop-shop scanner chatter** the GDD names (roaming skins in trunks, hot cars, Strays), broadcast by **Chop Radio** from the shack on pylon 31 (MI-046; B17), heard on a car or base radio with a scanner fitted (a $2k fitting, Gate 63 or 87), at P2;
   - **the classified adverts,** where a relocated store announces it has reopened "under new management" with no address, at P1 (C.13: no new address).
 - **Rate.** One lead per station per in-game day, heard if the player is listening when it plays (a car or base radio). The radio's truth is 80% and cannot be raised: callers are callers.
-- **The crank radio** (MI-126) picks up the numbers station from a sealed shelter or anywhere high: the coordinates it reads are a P3 lead to one seeded dead drop a week, true, and the code book that reads them is MI-126's find.
+- **The crank radio** (MI-126) picks up the numbers station (from Day 1: it is a broadcast, and the sandbox writes no Era 1 rumour; a1 M-1) from a sealed shelter or anywhere high: the coordinates it reads are a P3 lead to one seeded dead drop a week, true, and the code book that reads them is MI-126's find.
 
 ### B4. Barbers and salons
 
-One lead per visit. A barber hears about people: where a teacher dances on Thursdays, where the supper club ate last, which store reopened. It costs the service. At trust 3 or more it is P3. A visit also refreshes the player's grooming for the Read (Gate 84), so it is never a chore taken for the lead alone.
+One lead per visit. A barber hears about people: where a teacher dances on Thursdays, where the supper club ate last, which store reopened. It costs the service, at Gate 4 F148's haircut prices ($25 to $500; this gate uses $40 to $400 by the shop) or a shine at a Shoe-Shine Throne restored under F059. At trust 3 or more it is P3. A visit also refreshes the player's grooming for the Read (Gate 84), so it is never a chore taken for the lead alone.
 
 ### B5. Photographs
 
-- **Found Polaroids** are left at a subject's past stops and in stashes (one in every fourth seeded vessel). Each shows a place at the time it was taken: true at P3 for caches and chains, stale for movers (it shows where the mover was, which points to its route).
+- **Found instant photos** are left at a subject's past stops and in stashes (one in every fourth seeded vessel). Each shows a place at the time it was taken: true at P3 for caches and chains, stale for movers (it shows where the mover was, which points to its route).
 - **The player's own camera** (D1) adds any photo to the Lead Book. A photo of a ghost sign in the rain, a chalk mark or a plate is a lead of the player's own, at the rung of what it shows.
 - **MI-187's postcards** and **MI-182's darkroom** are photograph sources of their own (E).
 
@@ -215,17 +270,42 @@ These are the world's own last step (P4), and they work in Era 1 for grounded fi
 
 ### B12. Paid informants
 
-Fixers sell leads by the rung: $1k for P1, $5k for P2, $25k for P3 (priced here, no Gate 4 row; to Gate 92). These sit well under the cap Gate 4 sets on tips (no more than 10% of the target's hourly income): a P3 lead is 13% of one hour of S1 income, paid once. A stranger (trust 0 or 1) is right only half the time, and 1 in 5 of a stranger's false leads is a set-up if the player has a feud running (A3). The Alibi concierges (C.12) are informants at trust 3 from the start for a guest of rank C or above (Gate 5), and their leads never go to a hotel's neutral ground (C.13).
+Fixers sell leads by the rung: $1k for P1, $5k for P2, $25k for P3 (priced here, no Gate 4 row; to Gate 92).
+- **Prices against Gate 4 (a1 M-5).** Gate 4 J8 caps five named costs, Lo Pike's tip among them, at "No more than 10% of the target's hourly income". A fixer's fee is not one of the five, so J8 does not bind it, but the figure is plain: a $25k P3 lead is **13%** of Gate 4's S1 hour ($192.5k) and **23%** of S1's lowest play style ($109k), paid once. ED-198 says so for Rachel's veto. **Lo Pike** (C.2: she "sells information to everyone") is an informant whose price is a J8 cost: any rung costs at most the J8 cap for the buyer's effective stage (Gate 9 A3's figures: $10k at S1, $85k at S2, $400k at S3, $950k at S4), so at S1 her P3 is $10k; she covers every kind, at 65% base.
+- **What the player buys (a1 R-5).** The player names a **kind and a district** ("painted guns at the Docks"), never a subject. The seed picks the subject among that kind's subjects whose current place is in that district, weighted toward subjects the player has no lead on. If there are none, the fixer says so and keeps the money's worth for next time (no charge).
+- **The cap per subject.** At most **one paid P3 lead per subject per in-game week**, across every informant in the city: a fixer asked again for a subject already sold that week gives P2 at most ("That one's been sold. Somebody's ahead of you."). Paid P1 and P2 leads are not capped beyond one lead per informant per day.
+- **Strangers and hostility.** A stranger is right half the time, and A3's hostile rule applies: an informant tied to a gang the player feuds with is hostile, at 50%, with 1 in 5 of his false leads a set-up.
+- **The Alibi concierges** (C.12) are informants at trust 3 from the start for a guest of rank C or above (Gate 5), and their leads never go to a hotel's neutral ground (C.13).
+
+**Money and crew never skip the last step: a worked example (a1 R-5).** A player at S3 ($4.05M an hour at the lowest style) or S4 ($9.6M) wants a roaming skin known to be at the Docks.
+1. They buy P3 leads on "painted guns at the Docks" from five fixers ($125k, small change at S3). The seed picks among the skins currently at the Docks; whichever skin it picks, only one P3 lead on it is sold that week, so at most one of the five leads is a paid P3 on any one skin, and the rest are P2 or about other skins. At trust 0 each is 65% true.
+2. They send henchmen to watch every P3 site named. After one in-game day each henchman reports **whether the skin was at his site and one tell** ("a Bratva sedan sat by the reefer stacks all night, trunk never opened"), never the spot (B13). One in ten is spotted, and a spotted watch moves the skin at once.
+3. At best they now know a site of about 100 m and one tell, a day old, for a skin that moves every 3 to 6 days. They still have to go, read the cars in the lot, find the right trunk and open it: the world's last step (A2).
+So money and crew buy speed up to P3, at a price and a cap, and never the spot. At S4 the price is trivial and the cap is the same, so a rich player is no closer to P4 than one who cultivated a chop-shop foreman to trust 5.
 
 ### B13. Henchmen on watch
 
-The player sends a henchman to watch a P3 site for one in-game day (Gate 7's people). If the subject is there, the henchman reports the spot (P4). One in ten is spotted: a mover then moves at once; a person skips that place for a week; a guarded cache's guards beat the henchman (injured for 3 in-game days, Gate 7). A kept bird (MI-125) can carry the henchman's report from outside Brain-Link reach.
+The player sends a henchman to watch a P3 site for one in-game day (Gate 7's people), naming one subject the player has an open lead on. **The henchman reports presence and a tell, never the spot (a1 R-5; ED-191 holds: words never give P4):** whether the subject was at the site during the watch, and one thing he saw that the subject left or did there (a car that never moved, a door used at 3 a.m., fresh spoor by the fence). The report confirms the P3 as true or false for the Lead Book; finding the vessel, car, door or person is still the player's own step. One in ten is spotted: a mover then moves at once; a person skips that place for a week; a guarded cache's guards beat the henchman, who is injured and off the roster until treated (Gate 7 B3). Reports come by text where Brain-Link or the phone reaches, otherwise in person when he returns.
 
 ### B14 to B16. The web's boards, contacts' tips and Insight
 
-- **The web's boards** (D4) are rumour-grade by Rachel's XD-10: posts are true half the time, and a poster's vouches are the only guide.
-- **Contacts' tips.** A contact texts a tip at most once an in-game week, about their own trade, at P2. A contact the player has wronged texts false tips only (a set-up, A3).
+- **The web's boards** (D4) are rumour-grade by Rachel's XD-10: posts are true half the time. On the boards themselves a poster's vouches are the only guide; off the boards, street sources can name a seller as genuine (D4).
+- **Contacts' tips.** A contact texts a tip at most once an in-game week, about their own trade, at P2. A contact the player has wronged is hostile (A3): its tips are true half the time, and 1 in 5 of its false tips is a set-up, until it is made right.
 - **Insight** (Gate 5 T10, SB-042's set bonus): once an in-game week, a true P2 lead on one subject the player has an open lead on, heard as a radio item at a base.
+
+### B17. Chop Radio and its photo wall (MI-046 The Pylon Line; ED-217; a1 R-1)
+
+MI-046 (adopted): "The Copper Tweakers follow a high-voltage line across the city, and a pirate radio shack on one pylon tracks the roaming weapon skins." Sixty pylons carry the line 18 km from the Bates substation to a harbour substation, with a 40 m cleared easement under it; the Tweakers camp at the pylons' feet. Pylon 31 carries **Chop Radio**, a plywood shack 30 m up the climbing ladder, reached by the ladder and nothing else.
+- **The broadcast.** Chop Radio is the chop-shop scanner chatter (B3): the skins' sightings, at P2, on any radio with a scanner.
+- **The wall.** Inside, a wall of instant photos of sightings is the skins' rumour board. It holds the **6 latest sightings**; 2 new photos a day replace the oldest. Each photo shows a skin's carrier and its place at P3, true when pinned and stale once the skin moves (it then shows where the skin was, A3). Reading the wall means the climb: 30 m of ladder, exposed, above a Tweaker camp that does not like visitors.
+- **Burning it** ("burns it to blind his rivals"). The player can burn the shack (any fire, 10 seconds). For **3 in-game days** the wall is gone and Chop Radio is off the air, for everyone. Every NPC rival hunting a roaming skin (A6's contested rule, where Gate 25 makes a skin contested) loses those 3 days on its clock, and the player loses the source too. The Tweakers on the line are hostile to the player for 7 in-game days. The Tweakers rebuild the shack and the wall starts again from empty on the fourth day, so nothing is lost for good (MD-09).
+- **The route.** Every roaming skin's route keeps to the line (A5): each stop is a Tweaker camp under a pylon or a carrier within 500 m of the line, and the sea carriers take skins on at the harbour substation. The seed picks the stops within that corridor (A6), so the line is the place to look, and the wall says where on it.
+- **Era 1** (A9; ED-199). The line, the camps and the shack are world, and the shack can be climbed; the wall holds only old photos with no subject, and Chop Radio plays only the story's pools. The skins are above the line.
+- **Gate 25** writes the skins, the carriers and which skins are contested; the map thread sites the line (MI-046).
+
+### B18. The Listening Places (MI-189)
+
+MI-189's places let the player eavesdrop from afar on a room or yard. Each gives 1 lead a day at P2, true 75% (the speakers do not know they are heard, and they are often wrong), about persons, relocators and heist intel that the people there talk about. Getting to the place unseen is the cost. In Era 1 they carry only the story's own ambient pools (E2).
 
 ---
 
@@ -235,25 +315,25 @@ Every "no map markers" system in the register writes its subjects and their tell
 
 | Register row | System | Subject kind | Sources that carry it | Rules on this side | Owning gate (the other side) |
 | --- | --- | --- | --- | --- | --- |
-| XG-055 | Tutorial-proof roaming weapon skins | Mover | Chop-shop chatter, scanner, Loyal workers, Polaroids, dockside band (jaws) | Route of 5 to 8 carriers; 3 to 6 days a stop; the carrier's plate or the fish is P4 | 25 (the skins and carriers' list) |
-| XG-085 | Relocated stores (C.13) | Relocator | Classifieds (P1), barbers, bar talk, regulars | At least 5 candidate sites; regulars and deliveries are the P4; the footprint map shows only the shell (D3) | 36 (robbery), 4; the map thread places the candidates (XQ-23) |
-| XG-086, XG-100, XG-106; XG-013, XG-015, XG-020, XG-030, XG-031 | World bosses (C.14) | Mover (roaming within lairs) | Night call-in, dockside band, bar talk, tracks, buoys, bait, animals | At least 4 candidate lairs; tracks fresh 1 day; words never give the lair | 47 to 50 (each boss sheet names its lairs, tracks and lines) |
-| XG-083 | Strays (C.11) | Mover (by night) | Chop-shop chatter, bar talk at car meets, scanner | Each Stray has 4 or more haunts on the expressway and pull-offs; seen is P4 | 61 |
-| XG-093 | Legendary weapons (Gate 22) | Chain, contested | Bar talk, informants, Polaroids, the city's signs | 3 to 5 links; once per world; a rival hunter (A6) | 22 (WPN.LEG `rumour_chain`, Gate 10) |
-| XG-012 | Ghost Yachts | Mover (at sea) | Dockside band, night call-in | Seen at sea only at night; P4 by sight | 49 |
+| XG-055 | Tutorial-proof roaming weapon skins | Mover | Chop Radio's photo wall and scanner chatter (MI-046), chop-shop chatter, Loyal workers, instant photos, dockside band (jaws) | Route of 5 to 8 carriers along MI-046's Pylon Line (A5, B17); 3 to 6 days a stop; the carrier's plate or the fish is P4. GDD p13's "strictly" (chop-shop radio chatter, dockside rumours and photos) is read as ruling out markers, not other in-world sources: Loyal workers and the scanner are C.1's and the GDD's own (a1 M-16) | 25 (the skins and carriers' list) |
+| XG-085 | Relocated stores (C.13) | Relocator | Classifieds (P1), barbers, bar talk, regulars, MI-122's chalk arrow on the shell (a P1 tell toward the new district, never the door) | At least 5 candidate sites; regulars and deliveries are the P4; the footprint map shows only the shell (D3) | 36 (robbery), 4; the map thread places the candidates (XQ-23) |
+| XG-086, XG-100, XG-106; XG-013, XG-015, XG-020, XG-030, XG-031, XG-032, XG-043 to XG-047 | World bosses (C.14) | Mover (roaming within lairs), unless A10 fixes the lair | Night call-in, dockside band, bar talk, tracks, buoys, bait, animals | At least 4 candidate lairs (the working figure; XQ-47 asks the map thread, whose C.14 row says "two or more"), except where an adopted idea fixes the lair and the seed picks only what it leaves open (A10: the Wolfman, the Blob, the bat); tracks fresh 1 day; words never give the lair. Kuthulu (in XG-051) is summoned, not hunted, and is no subject; Barnacle Davey keeps his galleon (A10) | 47 to 50 (each boss sheet names its lairs, tracks and lines) |
+| XG-083 | Strays (C.11) | Mover (by night) | Chop-shop chatter, bar talk at car meets, scanner | Each Stray has 5 to 8 haunts on the expressway and pull-offs (A5) and appears only under its C.11 condition (rain, a full moon, a car class, a highway at an hour); seen is P4 | 61 |
+| XG-093 | Legendary weapons (Gate 22) | Chain, contested | Bar talk, informants, instant photos, the city's signs | 3 to 5 links, each seeded among at least 4 candidate sites (A6); one of a kind per world, the chain live whenever the legend is not in the player's hands (ED-215); a rival hunter (A6) | 22 (WPN.LEG `rumour_chain`, Gate 10: each link's candidates) |
+| XG-012 | Ghost Yachts | Event (MI-024's fog bank) | Dockside band, night call-in | The fog bank under the Cliffs, midnight to dawn on fog nights (A10); the seed picks each night's drift and the safes; P4 by sight inside the fog | 49; 51 |
 | XG-002, XG-054 | Hauntings and the Ghost Crushers | Cache (a house) and event | Night call-in, bar talk | Era 2 only; the house is world, the haunting is the lead | 45; 8 |
 | XG-010 | Hangar 18-B's saucer | Cache | Informants, the web's boards | Era 2; P3 at most by words | 21; 40 |
 | XG-006 | The Floor 13 vault | Cache (heist target) | Informants, henchmen on watch | Heist intel is leads (P3 by words, P4 by casing) | 44 |
 | XG-084 | The Alibi Hotels' hidden floor and contacts' chains | Person and cache | Concierges (B12) | The floor's existence is a lead; entry is by rank, never by lead | 46; 5 |
 | XG-104, XG-108, XG-113 | Moves learned from street performers | Person | Barbers, bar talk, the city's signs (MI-160's brass steps) | Each performer keeps a schedule; seen is P4; D-81's "just get the move" | 72; 73 |
-| (Gate 8 B5) | MI-066's masters | Person | Barbers, informants | As above; the teacher rule (ED-160) | 70; 72 |
+| (Gate 8 B5) | MI-066's masters | Person, fixed (A10) | Only the three helped performers' lesson lines and each master's physical clue; no barber, informant or other source names a master | Each master at a post under the teacher rule (ED-160; Gate 8 B5); guide-able by design (A10) | 70; 72 |
 | (Gate 7) | The Retired (MI-153) | Person | Bar talk, informants, contacts | Found by habit with no markers (Gate 7) | 7; 89; 46 |
-| XG-105 | Exploration finds (skins, costumes, sneakers) | Cache | The city's signs, Polaroids, MI-121's grammar | Vessel contents seeded; vessels fixed | 25; 33; 80; 81; 86 |
+| XG-105 | Exploration finds (skins, costumes, sneakers) | Cache | The city's signs, instant photos, MI-121's grammar | Vessel contents seeded; vessels fixed | 25; 33; 80; 81; 86 |
 | XG-111 | Fishing grounds and runs | Mover (seasonal) | Dockside band, bait shops (as barbers) | Runs move with the season (Gate 90) | 51 |
 | XG-087 | Radio as a rumour source | Source | (B3) | This gate writes the four Era 2 slots | 11 (here); 74 (broadcasts) |
 | ED-132 (XD-10) | The shadow web store | Source and market | (B14, D4) | Listings, seller reputation and scams are rumour-grade | 92 (prices); 45 (stings); 9 (pending) |
 
-**Rule for every owning gate (spec template field 19, Gate 2).** A spec states, for each thing it hides: its subject kind; its candidates (at least 4; a relocated store 5); the sources that hear it and the highest rung each gives; its tells (the world's P4); its clock. A spec that hides nothing writes "none". Gate 12's integration check reads this field.
+**Rule for every owning gate (spec template field 19, Gate 2).** A spec states, for each thing it hides: its subject kind; its candidates (at least 4; a relocated store 5; for a chain, at least 4 per link); the sources that hear it and the highest rung each gives; its tells (the world's P4); its clock (a cache's refill, A5); and anything an adopted idea or a passed gate fixes, with what the seed still chooses or why it is guide-able by design (A10). A spec that hides nothing writes "none". Gate 12's integration check reads this field.
 
 ---
 
@@ -278,7 +358,7 @@ In Era 2 the survivor carries the phone he had by the end of M-C3-02 (DOC-04 sec
 
 - A contact is added by a scene or a meeting: introduced, hired, sold to, bought from, or helped.
 - The story's rule holds: nobody who believes the survivor dead can call or be called; reaching them is a scene (DOC-04 section 15).
-- A contact the player has wronged (robbed, betrayed in a feud, shorted) stays in the phone and sends only false tips until made right.
+- A contact the player has wronged (robbed, betrayed in a feud, shorted) stays in the phone and is **hostile** until made right (A3): its tips are true half the time, and 1 in 5 of its false tips is a set-up.
 - Story contacts keep their story pools. Sandbox lines are written for sandbox contacts only.
 
 ### D3. The footprint map
@@ -289,11 +369,11 @@ The page is C.13's: one shade per map area for its Crime Level 0 to 4, and a sma
 
 ED-132 sets the store: Era 2, reached from the phone or a laptop at a base, for base owners only, cash from a stash, delivery to a base, a markup and a wait, contraband the counters never sell, flash auctions, seller reputation and scams. Its prices are Gate 92's. This gate sets what makes it rumour-grade:
 - **Listings** are a seller's words and one photo. The engine decides when a listing is placed whether it is genuine, by the seller's record (below). Nothing marks a listing as safe.
-- **Seller reputation is vouches:** each completed sale lets the buyer vouch (players vouch for sellers they buy from; NPC buyers vouch at a seeded rate). Vouches can be bought by a seller (1 seller in 10 has bought vouches, and nothing says which).
-- **Scam rates by vouches:** 0 to 1 vouch, 30% of orders are scams (the cash goes, nothing comes); 2 to 9, 10%; 10 or more, 3%. A seller with 50 or more vouches has a 1% chance a month of an exit scam: every open order with them is lost.
+- **Seller reputation is vouches:** each completed sale lets the buyer vouch: the player vouches for sellers they buy from, and NPC buyers vouch after 1 completed sale in 3 (whether other players' vouches count in a world is Gate 9's to set). Vouches can be bought by a seller (1 seller in 10 has bought vouches, and nothing says which). **A seller with bought vouches scams at the rate of his earned vouches only**, so the bought ones are a lie the scam rate does not believe.
+- **Scam rates by vouches:** 0 to 1 vouch, 30% of orders are scams (the cash goes, nothing comes); 2 to 9, 10%; 10 or more, 3%. A seller with 50 or more vouches has a 1% chance every 30 in-game days (30 hours of play) of an exit scam: every open order with them is lost.
 - **Stings.** Some sellers are police (Gate 45 sets the rate by the buyer's Heat). A sting delivery is raided at the base.
 - **The boards** (B14) carry rumours about sellers and goods: true half the time. The player learns which sellers are good the street way: bar talk, Loyal workers and informants can name a seller as genuine (a lead whose subject is the seller).
-- **Flash auctions** are announced only by rumour: a lead gives the time (P1 to P2 truth rates apply), and the auction is open for 10 minutes of real time.
+- **Flash auctions** are announced only by rumour: a lead gives the in-game hour, true or false at its source's truth rate (a false lead gives a wrong hour), and the auction is open for 10 minutes of real time.
 - **The laptop** at a base shows the same store with bigger crates for bigger bases (ED-132). It shows nothing the phone does not, beyond that.
 - Nothing bought on the web raises store rep (T5) or maker loyalty (T17), and web cash is physical cash from a stash (XC-01), as ED-132 rules.
 
@@ -308,14 +388,15 @@ Each idea below lands at Gate 11 (Gate 1 section E and Gate 2's addendum). This 
 | Idea | In the engine | Conditions met | Era 1 (Gate 8 A6) |
 | --- | --- | --- | --- |
 | **MI-121 The Hiding Grammar** | The P4 rule for every cache: each district hides in its own way (cellars in Old Downtown, towers' cores in the Hood, plant floors in New Downtown, cliffs and stairs in the Cliffs, sand and walls on the Strip and Latin Town, boxes and water at the Docks, signs and girders in Chinatown, rock and tide in Little Okinawa, machines in the Iron Cradle and El Barrio). Vessels are fixed; contents are seeded (A6). Its find rule ("a find is the right to something money then builds") is decided by ED-076 (Gate 4 J10) | MI-184's hidden rooms are registered as MI-121 vessels (session 6 fix) | Open (Gate 8's ruling) |
-| **MI-122 The Chalk Code** | A sign source (B8): 30 signs, taught by Deacon Abernathy three for each favour. "A box with an X" is a P4 on a cache; "a spiral" (something big seen here) is a P3 on a boss from Day 1 | The teacher's camp is the map's | Open: the marks and the grounded caches; the spiral is Day 1 |
+| **MI-122 The Chalk Code** | A sign source (B8): 30 signs, taught by Deacon Abernathy three for each favour. "A box with an X" is a P4 on a cache; "a spiral" (something big seen here) is a P3 on a boss from Day 1; **the boarded-store arrow** on a moved store's shell points toward the district it moved to, never its door (a P1 tell, C; A10) | The teacher's camp is the map's | Open: the marks, the grounded caches and **Abernathy's sign lessons, for favours that pass Gate 8 B5's task rule** (they are Era 1 free-roam acts; XF-559); the spiral and the store arrow are Day 1 (no boss and no robbed sandbox store before then) |
 | **MI-123 The Benchmarks** | A navigation aid: the paper sheets let the player turn MI-127's 1904 addresses into today's doors | — | Open (Gate 8) |
-| **MI-125 Homing** | An animal source (B9): a released bird flies home to its loft (P4). Kept birds carry a henchman's report (B13) or plant one false rumour a week about the player in a rival's bar (A3) | Rookwood's crows untouched | Open: following birds; the messenger use is Day 1 |
-| **MI-126 The Yellow Signs** | A sign source (B8) and the crank radio's numbers station (B3), with declined MI-188's pad and drops folded in | 40 sealed shelters fixed on the map, only contents seeded; the depot squared with Atom-Ville by the map | Open: the signs and shelters; the Geiger counter's clicks near Era 2 things are Day 1 |
-| **MI-127 The Ghost Signs** | A sign source read only when the wall is wet; the 1904 address is a P3 that MI-123's sheet or MI-141's directory turns into a door | Lands at Gates 11, 77 and 25 (Gate 2's correction) | Open: the signs and the walled-up grounded stock |
+| **MI-125 Homing** | An animal source (B9): a released bird flies home to its loft (P4). A kept bird does two things, as the idea says (a1 M-4): it **calls the player's henchmen** from outside Brain-Link reach (an order goes out; reports come back by text or in person, B13), and it **plants one false rumour a week at a bar's loft**: the player writes a false lead on one subject naming a wrong place; it is overheard in that bar for 3 in-game days; an NPC rival hunting that subject (A6) who hears it loses 2 in-game days, once per subject per rival; the player's own Lead Book marks it "planted" | Rookwood's crows untouched | Open: following birds home to the lofts and the race trophies; **the loft stashes are Era 2 finds** (the idea's era line), and the messenger uses are Day 1 |
+| **MI-126 The Yellow Signs** | A sign source (B8) and the crank radio's numbers station (B3), with declined MI-188's pad and drops folded in; the shelters' contents refill on the cache clock (A5) | 40 sealed shelters fixed on the map, only contents seeded; the depot squared with Atom-Ville by the map | Open: the signs and shelters; the Geiger counter's clicks near Era 2 things and **the numbers station are Day 1** (a broadcast is rumour, A9; a1 M-1) |
+| **MI-127 The Ghost Signs** | A sign source read only when the wall is wet; the 1904 address is a P3 that MI-123's sheet or MI-141's directory turns into a door | Lands at Gates 11, 77 and 25 (Gate 2's correction) | Open: **the signs and the rain only**. The walled-up stock is an Era 2 find, as the idea's era line says ("The signs and the rain are world. The walled-up stock is an Era 2 find."; a1 R-7) |
 | **MI-147 The Prism Lights** | A sign source: violet dots underfoot are the P3 tell for the buried street; its shops are caches | Clear of FG-67, FG-51, FG-116, MI-014 and MI-054 | Open (world, explorable) |
 | **MI-157 The Widow Light** | A chain of 8 lens panels, each a cache with its own trail (a chandelier, a teahouse ceiling, a back-bar, a bank lobby, the Breakers' scrap, the Pledge House, the Backlot's prop store, the seabed). Relit, the beam is the player's mark on the city | Whether it is MI-066's dark light or renamed is the map thread's call (session 5 fix) | Open for the grounded panels; the seabed panel needs diving gear the story allows or waits for Day 1 |
-| **MI-199 The Summit Registers** | Caches at the city's extremes; signing is Gate 5 H's exception | The trench register needs an Era 2 sub and stays clear of the Good Standing's wreck | Open, as Gate 8 rules; the deepest is Day 1 |
+| **MI-046 The Pylon Line** (Gate 1 E: Gates 25 and 11) | Chop Radio's photo wall is the roaming skins' rumour board (B17, a new Image source); Chop Radio is the scanner chatter (B3); the skins' routes keep to the line (A5); burning the wall blinds rivals for 3 in-game days and is rebuilt (B17) | The map sites the line and the shack (MI-046's place) | Open: the line, the camps and the shack are world and can be climbed; the wall holds no subject and Chop Radio plays only story pools until Day 1; the skins are above the line (B17) |
+| **MI-199 The Summit Registers** | Caches at the city's extremes; signing is Gate 5 H's exception; a new page each season, on the cache clock (A5) | The trench register needs an Era 2 sub and stays clear of the Good Standing's wreck | Open, as Gate 8 rules; the deepest is Day 1 |
 
 ### E2. Map session 6: the class rule, idea by idea (Gate 8 A6)
 
@@ -341,7 +422,7 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 | MI-175 The Getaway Cars | Caches, contested; walled up where they stopped | Open: found and kept, carrying wanted plates (Gate 8) | The unspent shares' laundering; certification (Gates 40; 63) | — | 40; 63 |
 | MI-176 The Inked Hide | Chain, contested; three collections | Open: the trail | The map read to its end | The Peninsula Club is in New Downtown (FG-45) | 83 |
 | MI-177 The Hangman's Faces | Caches; the diary's extra mask is the chain's end | Open | Collections | — | 83; 87 |
-| MI-178 The Occupants | Persons; each does one thing nobody else can | Open: meeting them in few words | Their services (Gate 7) | The welder cuts no seal (DOS-02); the bridge is not FG-31's drawbridge | 7 |
+| MI-178 The Occupants | Persons, found by habit (the welder at his funnel, the recluse in her anchorage; Gate 7 C7's terms, scope and raid rules stand, with Gate 9 E4) | Open: meeting them as people, **with no sandbox line**: what they say in Era 1 is the story's ambient pool or nothing (Gate 8 E; a1 M-1) | Their services (Gate 7) | The welder cuts no seal (DOS-02); the bridge is not FG-31's drawbridge | 7 |
 | MI-179 The Last Train | Event (monthly) and relocator; the halt is found by timetable scraps | Open: finding the halt and watching the train | The game and the auction (Gates 42; 83) | — | 42; 83 |
 | MI-180 The Unlicensed Table | Relocator (weekly); what is heard at the table is a source (bar talk at trust 5) | **Day 1**: it is a rumour source, and the sandbox writes no Era 1 rumour | All of it | — | 86 |
 | MI-181 The Seconds | Relocator (grounds); Gate 8's ruling stands | Open as Gate 8 rules; fighting is Era 2 | Fighting, the roll of honour | — | 70; 13; 15; 27 |
@@ -359,6 +440,8 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 | MI-197 The Statue | Chain: the proof trail, with real steps | Open: the trail and the proof | What the city does with it | The trail has real steps | 11 alone |
 | MI-199 The Summit Registers | (E1) | | | | 5; 53 |
 
+**Declined session 6 ideas, considered and not used (a1 M-19):** MI-170 The Whale Fall, MI-183 The Forty-One, MI-193 The Cable Landing, MI-196 The Lit Window, MI-198 Echo Night (held for later by Rachel, 06:48Z) and MI-200 The Daredevils were declined by the map's critics, and this gate uses none of them. Declined MI-188 is folded into MI-126 only because its critics asked for that.
+
 **No idea fails a test outright.** Two (MI-180 and MI-182) open only on Day 1, because test 2 or 3 bars their Era 1 part. One part of MI-192 waits for Day 1.
 
 **XQ-46 (to the story thread).** The world-clock events (MI-161, MI-162, MI-164 to MI-169) may fall in Era 1 free roam, because Gate 8 A6 opens their grounded finds in Era 1. The story owns Era 1's calendar and weather. **Working assumption (ED-197):** they fall in free roam only, never during a mission, a sequence or a story call, and never on a date the story names; Gate 90 places them. The story thread may veto.
@@ -368,11 +451,11 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 ## F. Depth (program R-4) for the engine
 
 - **(a) Minute one.** On Day 1 a player walks into a bar and hears, unprompted, that "somebody's been riding round with a gold-plated shotgun in his trunk, out by the Docks". The player has a lead in the Lead Book. No marker appears. They can go to the Docks and look at trunks, or ask the bartender.
-- **(b) Hour ten.** The player has met a dozen contacts and learned whose leads hold. They wait for two leads to agree before driving across the city, they fit a scanner to the car, they know a Hood find is in a tower's core and a Docks find is under water. They have chased stale leads and learned to read which way a mover went.
-- **(c) Hour fifty.** Mastery is a network: three bartenders and a chop-shop foreman at trust 5, Loyal workers texting from four areas, henchmen on watch at the sites that matter, kept birds carrying reports. The best players read a district on sight, plant false leads for rivals, and beat contested hunts by days. They also read the web: which sellers are real, which boards lie. What separates them is judgement about truth, not a list.
+- **(b) Hour ten.** The player has met a dozen contacts and learned whose leads hold. They wait for two leads to agree before driving across the city, they fit a scanner to the car, they have climbed to Chop Radio's wall, they know a Hood find is in a tower's core and a Docks find is under water. They have chased stale leads and learned to read which way a mover went.
+- **(c) Hour fifty.** Mastery is a network: three bartenders and a chop-shop foreman at trust 5, Loyal workers texting from four areas, henchmen on watch at the sites that matter, kept birds calling the crew from out of reach, and the climb to Chop Radio's wall before anyone else reads it. The best players read a district on sight, plant false leads for rivals, and beat contested hunts by days. They also read the web: which sellers are real, which boards lie. What separates them is judgement about truth, not a list.
 - **(d) Customization.** Which sources to cultivate; where to send henchmen; which leads to chase; a base's cork board and radio fittings; the paper map's pencil marks; what to tell rivals.
-- **(e) Stakes.** Time lost on false and stale leads; ambushes from set-ups (1 false lead in 5 from a wronged party); a contested prize taken to a rival's headquarters, where it has to be taken back by force; henchmen spotted and hurt; cash lost to web scams and stings.
-- **(f) Money.** Paid leads ($1k to $25k), drinks and tips, services at barbers, a scanner ($2k), bait and buoys, henchmen's wages, goodwill bought back ($5k). It pays in finds: the engine is how the Find route (C.8) earns.
+- **(e) Stakes.** Time lost on false and stale leads; ambushes from set-ups (1 false lead in 5 from a hostile source); a burned wall that blinds the player too; a contested prize taken to a rival's headquarters, where it has to be taken back by force; henchmen spotted and hurt; cash lost to web scams and stings.
+- **(f) Money.** Paid leads ($1k to $25k; Lo Pike's inside J8), drinks and tips, services at barbers, a scanner ($2k), paper maps ($20; MI-080's $5), bait and buoys, henchmen's wages, goodwill bought back ($5k). It pays in finds: the engine is how the Find route (C.8) earns.
 - **(g) Links.** Section J.
 - **(h) Era 1.** A9: the world's signs and grounded finds work; the spoken sources are the story's own.
 
@@ -381,9 +464,9 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 ## G. Numbers (C0 d)
 
 - **One in-game day is one hour of play** (ED-069). Every "per day" here is per hour of play.
-- **Paid leads** ($1k, $5k, $25k by rung) have no Gate 4 row. They are set here and passed to Gate 92. Against Gate 4's S1 income of $192.5k an hour, a P3 lead is 13% of an hour, paid once, and it can lead to a find worth more; at S4 ($9.6M an hour) it is pocket money, which is right for a rumour.
-- **The tips cap.** Gate 4 J (costs handed to later gates) caps tips, protection and tribute at 10% of the target's hourly income. A bartender's $200 tip and a fixer's fee are prices for a service, not a levy on a target, so the cap does not bind them; they sit far below it in any case.
-- **Fittings and services** ($20 paper map, $40 to $400 at a barber, $2k scanner) are new, set here, to Gate 92, and sit inside Gate 4's petty spending.
+- **Paid leads** ($1k, $5k, $25k by rung) have no Gate 4 row. They are set here and passed to Gate 92. A P3 lead is **13%** of Gate 4's S1 hour ($192.5k) and **23%** of S1's lowest play style ($109k), paid once, and it can lead to a find worth more; at S4 ($9.6M an hour) it is pocket money, and B12's cap per subject, not the price, is what holds a rich player back (a1 M-5).
+- **Gate 4 J8** caps five named costs at "No more than 10% of the target's hourly income": turf tax, protection, tribute, **Lo Pike's tip** and contracted hitmen. Lo Pike's leads are priced inside it (B12). A fixer's fee and a bartender's $200 tip are not among the five, so J8 does not bind them; their real share of an S1 hour is stated above for Rachel's veto (ED-198).
+- **Fittings and services:** barbers' $40 to $400 sit inside Gate 4 F148's haircut row ($25 to $500), and a shine at a restored throne is F059's; the $20 paper map, MI-080's $5 enclave maps and the $2k scanner are new, set here, to Gate 92.
 - **Web store prices** are Gate 92's (ED-132). The scam rates (D4) are rates, not prices.
 
 ---
@@ -392,7 +475,7 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 
 - **(b) Canon.** The phone follows DOC-04 section 15 (who can call whom). The story's radio and street pools keep their content; this gate adds Era 2 slots and lines only. No subject is placed on a seal site, Stein Island, the Supermax, or a story place the story program has fenced off, and no false lead points there (A3). MI-181 stands as Gate 8 rules it.
 - **(c) Era.** A9 and E2. Nothing above the line has a lead in Era 1.
-- **(e) Names.** New working names, each descriptive under Gate 3 A2: the Lead Book, the night call-in show, the dockside band, the chop-shop scanner chatter, the classified adverts, the boards, vouches. Deacon Abernathy is the map's (MI-122). No real station, show, app or website is named.
+- **(e) Names.** New working names, each descriptive under Gate 3 A2: the Lead Book, the night call-in show, the dockside band, the chop-shop scanner chatter, the classified adverts, the boards, vouches, the photo wall. Deacon Abernathy is the map's (MI-122). No real station, show, app or website is named. **"Instant photos"** replaces the GDD's trademarked word everywhere, as Gate 3 changed it (a1 R-6); "Chop Radio" is MI-046's own name.
 - **(f) R-8.** No subject, lead, set-up or rival involves a minor. No Troop 66 scout appears in any source or rival crew (XQ-11).
 - **(k) Troop 66.** The engine holds no subject for the troop's arsenal (XG-036): nothing of it can be found or bought.
 
@@ -403,23 +486,28 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 | ED | Call | Why |
 | --- | --- | --- |
 | ED-191 | One engine: six subject kinds; leads with a rung (P1 district to P4 the spot), a truth state, a source and a day; words never give P4; two agreeing leads from different families climb a rung up to P3; clocks on the world clock; the never-a-marker list (A7) | The roadmap's deliverable; P7; C.14's no-markers rule extended to every hidden thing |
-| ED-192 | Truth is decided when a lead is given, by source rates (B1); trust 0 to 5 per contact, +5 points a level to a ceiling; false leads name real places of the right kind; set-ups 1 in 5 from a wronged party | Reliability with rules and numbers (acceptance 3) |
-| ED-193 | The per-save seed sets contents, routes, sites, lairs, schedules, false places and open codes; never places, grammar or sources; every seeded choice among 4 or more candidates (5 for a relocated store, the working figure for XQ-23); contested subjects with a 20-day rival who takes the prize to a headquarters | The GDD's per-save seed, applied to all; acceptance 2 |
+| ED-192 | Truth is decided when a lead is given, by source rates (B1); trust 0 to 5 per contact, +5 points a level to a ceiling; false leads name real places of the right kind; set-ups 1 in 5 from a wronged party. **Amended in version 2 (a1 M-7 to M-9):** base rates at trust 0, contacts start at 1, goodwill restores 1; true and false proved at the named place, stale counts as true; false places drawn from every place of the kind, never the true district or area, never repeated; one hostile rule (50%, 1 in 5 false leads a set-up) | Reliability with rules and numbers (acceptance 3) |
+| ED-193 | The per-save seed sets contents, routes, sites, lairs, schedules, false places and open codes; never places, grammar or sources; every seeded choice among 4 or more candidates (5 for a relocated store, the working figure for XQ-23); contested subjects with a 20-day rival who takes the prize to a headquarters. **Amended in version 2 (a1 R-3, R-4):** the seed also sets each chain link among at least 4 candidate sites, and the cache clock's fills (one vessel in four) and refills each season; the guide test is counted in visits (A6) | The GDD's per-save seed, applied to all; acceptance 2 |
 | ED-194 | Leads live in a paper Lead Book, not on the phone. The phone's pages are contacts, messages, camera, the footprint map, the Read and the web store. The Ledger is not on the phone | Gate 5 F item 5 left the Ledger to this gate; no readout lists (P13) |
 | ED-195 | The web store is rumour-grade: listings and boards true by seller record; vouches (some bought); scam rates 30%, 10% and 3% by vouches; exit scams; stings by Gate 45; flash auctions announced only by rumour | XD-10's "seller reputation and scams" made concrete |
 | ED-196 | Radio gains four Era 2 slots (night call-in, dockside band, scanner chatter, classifieds), 80% true; the crank radio's numbers station (MI-126, with MI-188's pad folded in) | GDD p13's "chop-shop radio chatter, dockside rumors"; C.13's "overheard radio"; XG-087 |
 | ED-197 | Session 6's class rule rulings (E2); world-clock events may fall in Era 1 free roam, never in a mission, a sequence, a call or on a story date (XQ-46's working assumption) | Gate 8 A6 hands the rulings here and already opens those events' finds |
-| ED-198 | Paid leads $1k, $5k and $25k by rung; drinks, tips, services, the scanner, the paper map; to Gate 92 | No Gate 4 row; well under any cap |
+| ED-198 | Paid leads $1k, $5k and $25k by rung; drinks, tips, services, the scanner, the paper map; to Gate 92. **Amended in version 2 (a1 M-5, M-6):** a $25k P3 lead is 13% of Gate 4's S1 hour and 23% of S1's lowest style; fixers' fees are not J8 costs, Lo Pike's are and sit inside the J8 cap; barbers sit inside F148, shines F059 | No Gate 4 row for fixers; J8 binds only its five costs |
 | ED-199 | In Era 1 the spoken sources play only the story's pools; the world's signs and the Lead Book work for grounded finds only | Gate 8 A2: the sandbox writes no Era 1 rumour |
+| ED-215 | Caches refill on the world clock (MI-121: one vessel in four filled; an emptied vessel waits for the season's turn and its district refills another); the same clock for shelters, buried shops, paintings (another work of the collection goes missing) and registers (a new page); a legendary weapon is one of a kind per world, and its chain is live whenever the legend is not in the player's hands, reseeded each season (the reading of MD-09 for unique items) | MD-09 ("no one time events"); Gate 4 J10; MI-121's rules (a1 R-3) |
+| ED-216 | Where an adopted idea or a passed gate fixes a subject's place, clock, tell or pointer, the engine keeps it and the seed chooses only inside it; otherwise the subject is guide-able by design, listed with its reason (A10): the Ghost Yachts in MI-024's fog bank, the Wolfman (MI-052), the Blob (MI-053), MI-066's masters, MI-157's panels, Barnacle Davey and the riddle chains. Henchmen report presence and a tell, never the spot; paid leads are bought by kind and district, at most one paid P3 per subject per in-game week | Adopted ideas and passed gates bind (C0 b, g); ED-191's "words never give P4" (a1 R-2, R-5) |
+| ED-217 | MI-046: Chop Radio on pylon 31 is the scanner chatter; its photo wall is an Image source (6 sightings, 2 new a day, P3); burning it blinds every skin rival and the player for 3 in-game days, the Tweakers turn hostile for 7, and the shack is rebuilt; skins' routes keep to the Pylon Line | MI-046, landed here by Gate 1 E (a1 R-1) |
 
 - **Questions:**
 
 | XQ | Question | Who answers | Working assumption |
 | --- | --- | --- | --- |
+| XQ-47 | Map Gate 1's C.14 row gives "Two or more candidate lairs per boss"; this gate's guide test uses at least 4 (ED-193). May the boss gates name at least 4 candidate lairs for each boss whose lair no adopted idea fixes (A10)? | Map thread | Yes, 4 or more where the ground allows; where the map can give only 2 or 3, the boss gate says so and the seed's other choices (which den, which drain, which belfry, the route) carry the guide test |
 | XQ-46 | May the world-clock natural events (MI-161's eclipse, MI-162's falls, MI-164's snow, MI-165's dust storm, MI-166's mirage, MI-167's glowing tide, MI-168's bore, MI-169's drought) fall in Era 1 free roam, since Gate 8 A6 opens their grounded finds in Era 1? | Story thread | Yes, in free roam only: never during a mission, a sequence or a story call, and never on a date the story names. Gate 90 places them (ED-197) |
-- **Conflicts:** none new. XQ-23's candidate-site count stays with the map thread; 5 is a working figure for the guide test only.
-- **Ideas (C0 g):** E1 and E2 carry every idea Gate 1 section E and Gate 2's addendum land here: MI-121, MI-122, MI-123, MI-125, MI-126, MI-127, MI-147, MI-157, MI-199, and the 33 adopted session 6 ideas (MI-161 to MI-169, MI-171 to MI-182, MI-184 to MI-187, MI-189 to MI-192, MI-194, MI-195, MI-197, MI-199). Declined MI-188 is folded into MI-126 as its critics asked.
-- **Proposals (C0 h):** XQ-46 waits on the story thread; MI-157's identity waits on the map thread; MI-171's casing use waits on Rachel (MD-13 is the map's decision). Each is marked as waiting where it appears.
+- **Conflicts:** none new. Version 2 keeps every adopted idea's fixed place and clock (A10), so no entry is needed; MI-127's stock stays in Era 2 as the idea says. XQ-23's candidate-site count and XQ-47's lair count stay with the map thread; 5 and 4 are working figures for the guide test only.
+- **Open findings closed here (a1 M-2):** XF-559 (Abernathy's sign lessons open in Era 1 under Gate 8 B5's task rule, E1; the duel doctor's card code stays Gate 70's); XF-527 for Gate 11's part (the welder and the recluse are Persons found by habit, E2; their scope and raid rules stand in Gate 7 C7 and Gate 9 E4; Gate 37 keeps the lock catalogue); XF-551 for Gate 11's part (MI-074 and SB-017, SB-027, SB-033, SB-034, SB-035 and SB-037 do not land at Gate 11; none is ruled here).
+- **Ideas (C0 g):** E1 and E2 carry every idea Gate 1 section E and Gate 2's addendum land here: MI-046 (B17), MI-121, MI-122, MI-123, MI-125, MI-126, MI-127, MI-147, MI-157, MI-199, and the 33 adopted session 6 ideas (MI-161 to MI-169, MI-171 to MI-182, MI-184 to MI-187, MI-189 to MI-192, MI-194, MI-195, MI-197, MI-199). Declined MI-188 is folded into MI-126 as its critics asked.
+- **Proposals (C0 h):** XQ-46 waits on the story thread; XQ-47 (lairs) waits on the map thread; MI-157's identity waits on the map thread; MI-171's casing use waits on Rachel (MD-13 is the map's decision). Each is marked as waiting where it appears.
 
 ---
 
@@ -431,21 +519,21 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 | 5 | The phone shows no rank; the Ledger stays off the phone; Insight's weekly lead (B16) | T7, T10, T15 |
 | 7 | Henchmen on watch (B13); the Retired found by habit | Henchmen's wages and injuries |
 | 8 | A9 and E2 apply A2 and A6 | The era line |
-| 12 | Reads field 19 in every Phase 1 spec | Integration |
-| 22 | Legendary chains are contested subjects (A6) | WPN.LEG rows and `rumour_chain` (Gate 10) |
-| 25 | Roaming skins' route rules (A5) | The skins and the carriers' list |
+| 12 | Reads field 19 in every Phase 1 spec, including any fixed subject a gate adds to A10 | Integration |
+| 22 | Legendary chains are contested subjects, each link among at least 4 candidate sites; one of a kind, the chain live whenever the legend is not held (A6; ED-215) | WPN.LEG rows and `rumour_chain` (Gate 10) |
+| 25 | Roaming skins' route rules, kept to MI-046's Pylon Line; Chop Radio and its wall (A5, B17) | The skins, the carriers' list, which skins are contested |
 | 36 | Relocation's sites and regulars (A5, B11) | Robbery, and the shell left behind |
 | 40, 63 | Chop-shop chatter (B6); the scanner fitting | Garages and fittings |
 | 42 | Loyal workers' leads (B7) | The workers |
 | 44 | Heist intel as leads (C) | Heists |
 | 45 | Set-ups, stings and the Watcher | Police and escalation |
 | 46 | Concierges as informants (B12) | The Alibi Hotels |
-| 47 to 50 | Tracks, buoys, bait, the night call-in (B9 to B10); at least 4 lairs | Boss sheets |
+| 47 to 50 | Tracks, buoys, bait, the night call-in (B9 to B10); at least 4 lairs (XQ-47), except where A10 keeps an idea's fixed lair (the Wolfman and the Blob at 48, the Ghost Yachts' fog bank at 49 and 51, Davey at 49) | Boss sheets |
 | 61 | Strays' haunts (C) | The rival roster |
-| 70, 72, 73 | Teachers as persons with schedules | The teachers |
+| 70, 72, 73 | Teachers as persons with schedules; MI-066's masters fixed at their posts, pointed to only by lesson lines and clues (A10) | The teachers |
 | 74 | The four radio slots are rumour items, not broadcasts | Broadcast moments |
 | 87 | The cork board and base radio fittings | Bases |
-| 90 | Events' intervals and the drought, snow and eclipse dates (ED-197) | The world clock |
+| 90 | Events' intervals and the drought, snow and eclipse dates (ED-197); the cache clock's season (A5; ED-215) | The world clock |
 | 92 | Paid leads and fittings; the web store's prices | The spreadsheet |
 | 93 | The seed's candidates are the map's places | Map sync |
 | 9 (pending) | No rule here rests on it. Whether leads can be shared between players, and whose seed rules a hosted world, are the multiplayer gate's to set | Multiplayer |
@@ -455,8 +543,42 @@ Rachel's ruling binds every event here: "no one time events". Each recurs on the
 ## K. Record (author's self-check against the acceptance)
 
 1. **Every "no map markers" system in the register uses the engine.** C lists each one with its subject kind, sources, rules and owning gate, and binds every spec through field 19.
-2. **The engine is anti-guide.** A6: the per-save seed sets every subject's place among at least 4 candidates, so a guide's answer holds at most 1 time in 4 per subject, and words never give the last step (A2).
+2. **The engine is anti-guide.** A6: the per-save seed sets every open choice among at least 4 candidates, chain links included, and caches refill on the world clock (A5); counted in visits, a guide from another save saves nothing on average, and words never give the last step (A2). Where an adopted idea or a passed gate fixes a subject, A10 keeps it and says what the seed still chooses or why it is guide-able by design. Money and crew buy speed up to P3, never the spot (B12's worked example).
 3. **Each source has rules and numbers.** B1's table and B2 to B16: rung, truth, rate and cost for each.
 4. **XD-10.** D4: listings, seller reputation and scams are rumour-grade, reached through the phone or laptop.
 5. **The phone.** D1: its pages, including C.13's footprint map; the Ledger decision.
-6. **C0.** (a) F; (b), (c), (e), (f), (k) H; (d) G; (g) E and I; (h) I; (i) every gate cited has passed, and Gate 9 is cited as pending only; (j) no competition here; (l) nothing is a chore: barbers also groom (B4), and no source asks the player to repeat a task for its own sake.
+6. **C0.** (a) F; (b), (c), (e), (f), (k) H; (d) G; (g) E and I; (h) I; (i) every gate cited has passed (Gate 10 on 9 December), and Gate 9 is cited as pending only; (j) no competition here; (l) nothing is a chore: barbers also groom (B4), and no source asks the player to repeat a task for its own sake.
+
+---
+
+## L. How attempt 1's findings were fixed (version 2)
+
+| Finding | Fix |
+| --- | --- |
+| R-1 MI-046 The Pylon Line not carried | E1 row; B17 (Chop Radio and its photo wall: family Image, P3, 6 sightings, 2 new a day, the 30 m climb); burning blinds every skin rival and the player for 3 in-game days, the Tweakers hostile for 7, rebuilt on the fourth day (MD-09); skins' routes kept to the line (A5), the seed choosing stops within it; Era 1 state (A9, B17); the ideas claim in I corrected; ED-217 |
+| R-2 generic rules over fixed subjects | A10's rule and table (ED-216): the Ghost Yachts are an event in MI-024's fog bank; the Wolfman (MI-052) and the Blob (MI-053) keep their fixed places and clocks, the seed picking dens, bunkers and drains; MI-066's masters at their posts, pointed to only by lesson lines and clues, barbers and informants removed; MI-157's panels, Davey and the riddle chains guide-able by design with reasons; no departure remains, so no conflict entry |
+| R-3 caches gone once taken | A5's cache clock (MI-121: one in four filled; an emptied vessel waits for the season, its district refills another among at least 4); shelters, buried shops, paintings and registers on the same clock; legends' chains live whenever the legend is not held (ED-215); A1, A6 and ED-193 amended |
+| R-4 chain links not seeded | A6 seeds each link among at least 4 candidate sites; legends' chains seeded; fixed chains listed in A10 with reasons; the guide test counted in visits (a guide saves nothing on average); field 19 asks for candidates per link |
+| R-5 money and crew skip the last step | B13: henchmen report presence and one tell, never the spot; B12: paid leads by kind and district, at most one paid P3 per subject per in-game week, hostile informants; a worked S3 and S4 example; ED-216 |
+| R-6 a real trademark as a source's name | "Instant photos" everywhere (B1, B5, C, A9); H records it |
+| R-7 MI-127's stock in Era 1 | E1: in Era 1 the signs and the rain only; the stock is an Era 2 find, as the idea says |
+| M-1 | MI-125's stashes Era 2; MI-178 with no sandbox line; MI-126's numbers station Day 1 (E1, E2, B3) |
+| M-2 | XF-559, XF-527 and XF-551 closed for Gate 11's part (I) |
+| M-3 | MI-122's chalk arrow on a moved store's shell, a P1 tell (C, E1, A10) |
+| M-4 | MI-125's kept bird calls henchmen; the planted rumour's effect rule (E1, A6) |
+| M-5 | The real figures (13% and 23%) in B12, G and ED-198; Lo Pike inside J8 (also O-3) |
+| M-6 | Barbers cite F148, shines F059 (B1, B4, G) |
+| M-7 | Trust at 0 is the base; contacts start at 1; goodwill restores 1; when a lead proves true or false; stale counts as true (A3) |
+| M-8 | False places from every place of the kind, never the true district or area, never repeated (A3; also O-2) |
+| M-9 | One hostile rule across A3, B12, B15 and D2 (ED-192 amended) |
+| M-10 | Bought vouches do not lower the scam rate; NPC vouch rate 1 in 3; exit scams per 30 in-game days; auction hour leads; boards against street leads; Gate 9 for other players' vouches (D4, B14) |
+| M-11 | Strays 5 to 8 haunts with C.11's conditions; henchman injury per Gate 7; GDD footer page 10; bosses row completed, Kuthulu summoned; Gate 10 cited as passed; MI-080's $5 maps. **Not done:** DOC-04 19.4 rows for C's systems stay on the ledger for Gate 12 (XF-598) |
+| M-12 | Overheard talk at P1, at most 3 per bar per in-game day (B1, B2) |
+| M-13 | B18 and a B1 row for MI-189 |
+| M-14 | The Lead Book's owner (A8) |
+| M-15 | Era 1 found photos show grounded subjects only (A9) |
+| M-16 | "Strictly" recorded as ruling out markers (C, XG-055) |
+| M-17 | XQ-47 to the map thread |
+| M-18 | B1's subject-choice table |
+| M-19 | Declined session 6 ideas listed (E2) |
+| Optional | O-2 and O-3 taken (above); O-1 (a line for every candidate place) to Gate 12 and the owning gates with field 19, O-4 (story courtesy note), O-5 (the Butcher Shop as a subject) and O-6 (MI-123's sheet and 1904 numbers) to the ledger (XF-598) |

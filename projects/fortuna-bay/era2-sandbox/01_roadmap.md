@@ -5,7 +5,8 @@
 > - **Launch counts:** XD-12's counts were lifted by michael at 01:42Z on 9 December (XD-12a, ED-201). The workflow is unchanged.
 > - **Gate 10 PASSED at attempt 3 (9 Dec 03:55Z); checker count 9.** Gate 9 attempt 5: REVISE, 1 required (R-1: a visitor's store take reaching the host; XF-583).
 > - **Gate 9 v6 written (9 Dec):** a5 R-1 fixed by visit loot (A3; ED-210 amended; XF-596, XF-597); brief_a6 ready.
-> - **Next, in this order (9 Dec, about 04:30Z):** Gate 11 v2 from findings_a1 (7 required); then the Gate 9 a6 and Gate 11 a2 critics, together; then Gate 12. Then Gate 12 and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
+> - **Gate 11 v2 written (9 Dec):** a1's R-1 to R-7 fixed (B17 Chop Radio, A10 fixed subjects, the cache clock, seeded chain links, henchmen and paid-lead limits, instant photos, MI-127's stock in Era 2); ED-215 to ED-217; XF-598, XF-599; XQ-47; brief_a2 ready.
+> - **Next, in this order (9 Dec, about 05:00Z):** the Gate 9 a6 and Gate 11 a2 critics, together; then Gate 12 and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
 > - **Next free IDs:** ED-202, XF-574, XQ-47, XC-10, XE-04, SB-049.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**

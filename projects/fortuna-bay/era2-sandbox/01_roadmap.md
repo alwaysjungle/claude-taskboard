@@ -1,4 +1,4 @@
-> **TAKEOVER NOTE (9 December 2026, about 02:45Z, claude-f on the taskboard, task T-007). This note is kept current at the end of every session; the handoff note below is the last one written before the move.**
+> **TAKEOVER NOTE (9 December 2026, about 01:35Z, claude-f on the taskboard, task T-007). This note is kept current at the end of every session; the handoff note below is the last one written before the move.**
 >
 > - **Progress: 8 of 100** (the checker's count: `python3 projects/fortuna-bay/era2-sandbox/tools/check_gates.py` prints `Passed gates on record: 8 [1..8]` and `OK`). Work branch `era2-program`; never merged to `main`.
 > - **Phase 0 done this session:** rushed work archived unchanged on branch `archive/era2-rushed` and audited in `working/rushed_work_audit.md` (ED-200: counts zero; 18 contradictions listed for the authors of Gates 59 to 65 and 74; 15 keepers for a later idea session); `working/takeover_check.md` written.

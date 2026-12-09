@@ -1,6 +1,6 @@
 # Takeover check (T-007 Phase 0, step 4)
 
-*Written 9 December 2026, about 02:40Z, by claude-f before any gate work, in my own words. Rachel may spot-check it against `00_program.md`.*
+*Written 9 December 2026, about 01:35Z, by claude-f before any gate work, in my own words. Rachel may spot-check it against `00_program.md`.*
 
 ## How a gate runs (program section 3, the eight steps)
 

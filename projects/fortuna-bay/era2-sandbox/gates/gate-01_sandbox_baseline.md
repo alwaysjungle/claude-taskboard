@@ -44,7 +44,7 @@ The source register is program section 5a (XS-01 to XS-13). Revisions read for t
 
 ## B. The Era 2 content register (XG rows)
 
-Each row is something the sandbox must design, with its source and the gate or gates that own it. A gate that owns a row marks it done in this register when it passes (roadmap S3). "Era" is DOC-04 19.4's era column where the row comes from 19.4, and this program's reading elsewhere.
+Each row is something the sandbox must design, with its source and the gate or gates that own it. A gate that owns a row marks it done in this register when it passes (roadmap S3). **Gate 12 note (ED-222):** the register as revised at Gate 12, with every Phase 1 part marked, is Gate 12 section C; from Gate 13 on, a gate marks its part done there, and each phase's integration gate revises it (ED-226). "Era" is DOC-04 19.4's era column where the row comes from 19.4, and this program's reading elsewhere.
 
 ### B1. Every DOC-04 19.4 row with Era 2 content (73 rows, rev 212)
 

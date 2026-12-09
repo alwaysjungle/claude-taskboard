@@ -18,9 +18,9 @@ This is the deliverable of roadmap Gate 6 (`../01_roadmap.md` version 7). It nee
 
 **Rachel's no-blockers rule.** Every call this gate makes in Rachel's place is logged in `../04_decisions_log.md` (ED-113 to ED-131; ED-122, ED-129 and ED-131 revised in version 5) and stands until she vetoes it. **The one change to C.8 is the band, in section F, marked as a proposal for Rachel (acceptance 3).** Racing no longer changes C.8 or C.11 (D.1).
 
-**Version 7 (8 December 2026)** fixes attempt 6's two required findings with one trick rule for every game: a trick displaces gear equal to its stated worth in its game's d, on whatever the bracket checks. In street racing the refusal counts each side's trick at 85 Speed per point of its worth, so the in-class gap is at most 2 whatever the tricks are worth (R-1; C.6, D.1, G, I; ED-122, ED-128); in the Death Race a trick counts on both halves, so the gap with a trick is 2 (R-2; D.2). It also fixes M-1 to M-7 (table at the end).
+**Version 7 (8 December 2026)** fixes attempt 6's two required findings with one trick rule for every game: a trick displaces gear equal to its stated worth in its game's d, on whatever the bracket checks (**Gate 12 note, XF-488:** read "at least its stated worth": exactly its worth where the check is relative or split, as in street racing and the Death Race, and a flat 20 KR in the band games, C.6; either way the gap stays at most 2). In street racing the refusal counts each side's trick at 85 Speed per point of its worth, so the in-class gap is at most 2 whatever the tricks are worth (R-1; C.6, D.1, G, I; ED-122, ED-128); in the Death Race a trick counts on both halves, so the gap with a trick is 2 (R-2; D.2). It also fixes M-1 to M-7 (table at the end).
 
-**Version 6 (8 December 2026)** fixes attempt 5's one required finding: in street racing the 170-Speed refusal now reads street Speed, measured Speed plus 170 for a trick carried on both sides, so a trick can never stack on a full class lead and the in-class gap stays 2 points (R-1; B, C.6, D.1, I; ED-122, ED-128). It also fixes M-1, M-2 (the Death Race checks each half on its own, gap 2), M-3, M-6, O-2 and O-3 (table at the end).
+**Version 6 (8 December 2026)** (its trick costs superseded by version 7's one rule; Gate 12 note, XF-488) fixes attempt 5's one required finding: in street racing the 170-Speed refusal now reads street Speed, measured Speed plus 170 for a trick carried on both sides, so a trick can never stack on a full class lead and the in-class gap stays 2 points (R-1; B, C.6, D.1, I; ED-122, ED-128). It also fixes M-1, M-2 (the Death Race checks each half on its own, gap 2), M-3, M-6, O-2 and O-3 (table at the end).
 
 **Version 5 (8 December 2026)** fixes attempt 4's two required findings: racing's fade penalty now applies from the line in every format, with nursing inside the skill sum and the Kings' and Night Stalker's one trick counted, so the stock-versus-King result no longer depends on contest length (R-1; D.1, H, F; ED-122); and section A limits the Troop 66 line to skins, with the troop's van won by pink slip under ED-011 (R-2). It also fixes attempt 4's M-1, M-2, M-4 to M-7, M-9 to M-11 and part of M-3 (table at the end).
 
@@ -28,7 +28,7 @@ This is the deliverable of roadmap Gate 6 (`../01_roadmap.md` version 7). It nee
 
 **Version 3 (8 December 2026)** fixed attempt 2's three required findings:
 - Citizen Strike's hosts are priced inside F040 ($1M to $15M, the Flesh Auction), and F050 is the operator rig alone (R-1; D.9, G, ED-125 revised).
-- A trick's worth is bounded at 2 rating points and counted as 20 KR toward the bracket check, so it costs every entrant, at or below the floor too, and field 15 can count it (R-2; C.6, ED-128).
+- (Superseded in part by version 7's one rule; Gate 12 note, XF-488.) A trick's worth is bounded at 2 rating points and counted as 20 KR toward the bracket check, so it costs every entrant, at or below the floor too, and field 15 can count it (R-2; C.6, ED-128).
 - Every game's KR is now weighted by its d weights, so in the machine games the refusal holds the in-bracket gap at 2 rating points (R-3; B, C.2, ED-129).
 It also fixed attempt 2's M-1, M-3, M-4, M-7 to M-10, M-12 and M-15.
 
@@ -84,7 +84,7 @@ Every competition is decided by three things, and only one of them is bought wit
 
 ### C.1 Five brackets per game
 
-Gate 5's T12 gives every game a tiered ladder. This gate sets its shape: five brackets, matching Gate 4's buy-in bands (ED-115). Each bracket also caps base ratings, so a veteran cannot farm a bracket below their level (ED-127).
+Gate 5's T12 gives every game a tiered ladder. **Gate 12 note (ED-222):** these bracket labels (T1 to T5) are not Gate 5's tracks (T1 to T17); where a line could be read either way, later gates write "bracket T3" or "track T5" (ED-224). This gate sets its shape: five brackets, matching Gate 4's buy-in bands (ED-115). Each bracket also caps base ratings, so a veteran cannot farm a bracket below their level (ED-127).
 
 | Bracket | KR band (floor to top) | Base cap | Buy-in band (Gate 4) | Who sits at the top |
 | --- | --- | --- | --- | --- |

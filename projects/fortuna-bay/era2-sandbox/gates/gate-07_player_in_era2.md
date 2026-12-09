@@ -142,7 +142,7 @@ An injury is a named condition with an open-world effect, an **injury term** tha
 **Where he wakes.** The nearest of: one of his own bases with a med bay; his Alibi room (C.12 opens a room at D rank; at E rank he has only the bar and lobby, so the Alibi is not a wake point until D); a back-alley clinic. In the postgame, PG-08's place.
 
 **What it costs** (ED-135):
-- **Everything carried and not worn drops where he died:** cash, the backpack's and duffels' contents, loot. It stays for **ten real minutes** for anyone to take (gangs, invaders, passers-by), long enough for a run back from a nearby clinic or base; after that it is gone. "No Funny Money" makes this the sting (Gate 4: cash is physical).
+- **Everything carried and not worn drops where he died:** cash, the backpack's and duffels' contents, loot. It stays for **ten real minutes** for anyone to take (gangs, invaders, passers-by), long enough for a run back from a nearby clinic or base; after that it is gone. "No Funny Money" makes this the sting (Gate 4: cash is physical). **Gate 12 note (ED-222):** on a visit, Gate 9 A3 narrows this: a visitor's visit loot is never left for anyone to take (NPC takes return to their source, the host's own goods to the host; only the host's job bag drops where the visitor fell), and a visitor who dies for the last time carries no cash (XF-577, XF-597). From Day 1 on the Krane's head is never carried, so no drop, trophy-part or arrest rule here reaches it (Gate 8 B4; XF-555).
 - **Worn gear stays with him** and loses 10 condition (Gate 6 E).
 - **He wakes with one injury** from what killed him (B3).
 - **A fee:** $10k at a clinic (any cash), nothing at his own base, the hotel's rate at the Alibi.
@@ -255,7 +255,7 @@ Rachel's XD-11, verbatim: "also you can make anyone a brain link user by having 
 - **No initiative.** No Loyal or Family perks: no warnings, no covering a getaway unasked, no improvising when a plan breaks.
 - **Frozen card.** A follower's ratings never level by play (B1). Only firmware moves them. Before firmware a follower fights as a **grunt** (C2), with no break point (they never run).
 - **Bandwidth** at $500 per slot per in-game day (F048), throttled at peak hours (C.3). If it goes unpaid, followers throttle (Gate 4 A) and their firmware goes dark until it is paid.
-- **Ad freezes** (C.1: "Ad-Supported freezes"): a follower freezes mid-task for an ad, a few seconds, about once an in-game hour. **Premium Tier** removes them at **$25k per follower per in-game week** (F047, drawn with upkeep; Gate 92 confirms whether F047 is per follower).
+- **Ad freezes** (C.1: "Ad-Supported freezes"): a follower freezes mid-task for an ad, a few seconds, about once an in-game hour. **Premium Tier** removes them at **$25k per follower per in-game week** (F047, drawn with upkeep; per follower, as Gate 4 F047 reads since Gate 12, ED-223).
 - **Tilly upsells** (C.1's "Chippy", renamed by XO-23 and ED-053): Bates's assistant pushes firmware offers through the follower's mouth at the worst moments. **Tilly Mute** (C.1) silences it, priced by Gate 92 on F047's pattern.
 - **PR Auto-Correct** (C.1), as above.
 - **Bates's 15%** of every Brain-Linked earning (C.1).
@@ -424,7 +424,7 @@ Gate 4's anchors are kept: a car boot $20M, a van $60M, an armoured truck $150M,
 | 70 | The duelling society's second, its rank as bracket, and "to the death" (B1, B4) |
 | 89 | Base med bay, the surgery room's floor (Medium), barracks, armory, the garage, and the raid risk of a failed chip |
 | 90 | Bates's recall as a live-calendar event |
-| 92 | The prices this gate adds (C6); whether F047 is per follower |
+| 92 | The prices this gate adds (C6); F047 is per follower (settled at Gate 12, ED-223) |
 | 94 | XQ-26, XQ-31, XQ-35, XQ-36 and MI-153's cast check with the story thread; DOC-04 citations checked against the live revision |
 
 ---

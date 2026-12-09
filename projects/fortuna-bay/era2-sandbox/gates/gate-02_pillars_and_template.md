@@ -66,7 +66,7 @@ Every spec gate fills every field below, in this order. A field that does not ap
 - **8. Minute one (R-4 a).** What a new player sees, hears and can do with no tutorial text, and the cue for each action (section C1).
 - **9. Hour ten (R-4 b).** What the player has learned, unlocked and is now chasing.
 - **10. Hour fifty (R-4 c).** What mastery looks like, and the three or more skills that separate the best players (section C2). Name the activity's one **outcome measure** (for example: chance to win the exchange, points per possession, seconds per run, take per job). Give each skill's edge in its own unit, then converted into the outcome measure, with the conversion shown (placeholders).
-- **11. Progression.** Tiers, ranks or ladders, and what moves the player between them (Gate 5's framework). The hours to each tier for three play styles: casual, steady and grinder.
+- **11. Progression.** Tiers, ranks or ladders, and what moves the player between them (Gate 5's framework). The hours to each tier for three play styles: casual, steady and grinder. **Gate 12 note (ED-228):** read by Gate 5 G: the styles differ in hours of play a week (casual about 5, steady about 10, grinder about 20), and all three need the same hours of play to a tier; give those hours once, the real weeks each style takes, and any limit that changes them (a real-time limit costs the grinder more hours of play; a limit in game time costs every style the same).
 
 ### B3. The player's stake (R-4 d to f)
 - **12. Customization (R-4 d).** Everything the player changes, and how far it goes. For each item, say whether it changes play (with its stat and Gate 6 range) or shows status (with where it is seen).
@@ -226,13 +226,13 @@ Timing windows (placeholders):
 
 **11. Progression.** The roll of honour has five ranks (placeholders): Witness, Second, Duellist, Champion and the Master of the Ground. Promotion comes by wins and by clean conduct; fouls demote.
 
-| Play style | Hours to Duellist | Hours to Champion |
-| --- | --- | --- |
-| Casual | 8 | 30 |
-| Steady | 5 | 20 |
-| Grinder | 4 | 15 |
+| Play style | Hours of play a week | Hours of play to Duellist | Hours of play to Champion | Real weeks to Champion |
+| --- | --- | --- | --- | --- |
+| Casual | about 5 | 5 | 20 | 4 |
+| Steady | about 10 | 5 | 20 | 2 |
+| Grinder | about 20 | 5 | 20 | 1 |
 
-The anti-farming rule (field 16) slows the grinder.
+The anti-farming rule (field 16) runs in game time (30 in-game days, 30 hours of play), so it costs every style the same hours of play. **Gate 12 note (ED-228):** version 3 gave the styles different hours of play (casual 8 and 30, steady 5 and 20, grinder 4 and 15), which Gate 5 G's rule (the same hours for every style) contradicts; the steady figures are kept for all three (archived in `../working/gate-02_pillars_and_template_pre_g12_archive.md`).
 
 ### B3. The player's stake
 

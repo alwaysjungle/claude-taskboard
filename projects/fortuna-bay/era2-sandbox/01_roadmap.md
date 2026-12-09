@@ -9,7 +9,8 @@
 > - **Gate 9 PASSED at attempt 6 (9 Dec 04:58Z); checker count 10.** Gate 11 attempt 2: REVISE, 2 required (XF-602).
 > - **Gate 11 v3 written (9 Dec):** a2 R-1 (false leads inside the source's hearing; fixers never say none) and R-2 (no free tell below 4; stores move district then site; henchmen tied to leads) fixed, with the minors; brief_a3 ready.
 > - **Next, in this order (9 Dec, about 05:35Z):** Gate 11 attempt 3 was REVISE (findings_a3, 1 required: false leads must be drawn from the subject's own possible places). Gate 11 attempt 4 was REVISE, and caught that the research team was not run after attempt 3; XE-04 has now run (reviews/gate-11/research/, diagnosis.md). Gate 11 version 5 (rebuilt from the diagnosis: the live set, A3 and A11) PASSED at attempt 5 (9 Dec 07:24Z, findings_a5, 0 required, 11 minor as XF-608 to XF-618). Next: Gate 12 (Phase 1 integration) and on. The rushed-work idea session (four agents) when a gate is waiting on a critic.
-> - **Next free IDs:** ED-222, XF-608, XQ-48, XC-10, XE-05, SB-049.
+> - **Gate 12 (9 Dec):** version 1 written (the Phase 1 integration, the cross-system table `gates/cross_system_table.md`, 31 notes in passed gates with archives in working/); attempt 1 in review with `reviews/gate-12/brief_a1.md`.
+> - **Next free IDs:** ED-230, XF-621, XQ-48, XC-10, XE-05, SB-049, XL-162, GP-17.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >

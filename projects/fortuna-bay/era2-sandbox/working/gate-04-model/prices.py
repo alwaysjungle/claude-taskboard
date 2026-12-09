@@ -51,7 +51,7 @@ p("C.9","Store fitting labour",0.15,0.15,"share of the part price; free in a Med
 p("C.10","Hobby store rep discount",0.05,0.15,"off the shelf price, by rep","-","Set here")
 p("C.12","Alibi blacklist reinstatement fee",2*M,10*M,"once, by rank","C","Set here (C.12 says very large)")
 p("C.14","Taxidermy, raptor head to full Megalodon",50*K,5*M,"per mount; a mount keeps the colour of its fee (I8), and only a clean-paid mount can go to The Gavel","E")
-p("C.1; GDD s8","Brain-Link Premium Tier (removes the ad freezes)",25*K,25*K,"per in-game week, drawn with upkeep","E","Set here (C.1 gives $ per week)")
+p("C.1; GDD s8","Brain-Link Premium Tier (removes the ad freezes)",25*K,25*K,"per follower per in-game week, drawn with upkeep (Gate 12, ED-223)","E","Set here (C.1 gives $ per week)")
 p("C.3; C.6","Bates bandwidth lease",500,500,"per Brain-Link slot per in-game day, drawn with upkeep; overage at double","E","Set here")
 p("C.3; C.6","Henchman wages, grunt to specialist",1*K,10*K,"per henchman per in-game day","E","Set here")
 # GDD prices the appendices cite

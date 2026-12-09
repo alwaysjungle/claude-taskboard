@@ -44,7 +44,7 @@ Every player has a **world**: their own Fortuna Bay in Era 2, with their own sur
 | The survivor's looks, base ratings and game levels (Gate 7 B1), injuries (Gate 7 B3) | Bases, plots, deeds and every module (C.3) |
 | Worn gear and the weapons in hand or holstered, with their wear (Gate 6 E) | Safes and every dollar in them; garages and every vehicle |
 | The move book (Gate 8 B5) | Trophies on walls, the Ledger's entries, the Krane's head (Gate 8 B4) |
-| Gang, traitor marks and perks (C.2) | Henchmen, crew, followers, legends (Gate 7 C) |
+| Gang, traitor marks and perks (C.2) | Henchmen, crew, followers, the Retired (Gate 7 C; MI-153's "retired legends", not Gate 22's legendary weapons: Gate 12 note, ED-225) |
 | Gate 5's character tracks: T1 Alibi standing, T2 gang Rep and rank, T3 Notoriety, T4 racing Rep and titles, T8 certifications, T11 trade marks, T12 sub-game ladders, T14 ink, T15 the feud record | Gate 5's world tracks: T5 store rep, T6 house client books, T7 Presence, T9 the pimp empire, T10 the Ledger, T16 Empire rank and deeds, T17 maker loyalty; district perks |
 | The Grudge Book: open feuds, Calling Cards held, Return Addresses | The city's state: C.13's crime footprint, boss spawns and their clocks, gang turf, police heat |
 | T13's boards rank characters across worlds, on real time (A5) | The world's in-game clock (ED-094) |
@@ -504,7 +504,7 @@ Per gang, per real month (A5): the player with the most Rep that month among tho
 
 ### E4. Gate 7's hand-offs: capture, the floor plan, the recluse's store (ED-170, amended)
 
-- **Capture of crew.** A named crew member or legend downed in a raid (Gate 7: "left injured, never killed by one raid") can be **carried to the raider's vehicle and taken**. The captive **never leaves the owner's world** (A2): they are held off the map, in a lock-up the raider's gang keeps in that world, for at most **72 real hours**. The owner gets them back:
+- **Capture of crew.** A named crew member or one of the Retired (MI-153's legends; Gate 12 note, ED-225) downed in a raid (Gate 7: "left injured, never killed by one raid") can be **carried to the raider's vehicle and taken**. The captive **never leaves the owner's world** (A2): they are held off the map, in a lock-up the raider's gang keeps in that world, for at most **72 real hours**. The owner gets them back:
   - by paying the **ransom** the raider sets, at most 10 in-game days of that member's wage (Gate 7 C), dirty, an entry on both meters (X7). A ransom is not one of Gate 4 J8's five fees (A3) and is priced on its own; or
   - by a **feud raid** on the raider: every capture leaves a **Return Address** on the raider (72 hours of the raider's online time, A5), so no Calling Card is needed; reaching the raider's base frees the captive; or
   - by waiting: after 72 real hours (a protection window, A5) they come home on their own, injured.

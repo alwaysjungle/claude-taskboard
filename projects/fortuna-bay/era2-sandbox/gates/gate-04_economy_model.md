@@ -104,7 +104,7 @@ A Small base has no front (C.3), so in Stage 1 the Alibi laundry is the only rou
 | S3 | High roller | $50M to $500M | H4 and those before it (G) |
 | S4 | Magnate | $500M and up | H5 and those before it (G) |
 
-A stage's rates assume its holding: crews come from bases, rackets need operation slots, and the bigger jobs need the garages and henchmen a bigger base holds. A player whose net worth passes a threshold without owning that stage's holding earns at the highest stage whose holding they own.
+A stage's rates assume its holding: crews come from bases, rackets need operation slots, and the bigger jobs need the garages and henchmen a bigger base holds. A player whose net worth passes a threshold without owning that stage's holding earns at the highest stage whose holding they own. **Gate 12 note (ED-222):** an island base has no rung on G's ladder yet; until Gate 89 places it, Gate 9 counts an island as H3 (S2) for its caps (Gate 9 A3; ED-209; XF-578).
 
 **Income by activity**, net per hour of play after that activity's own running costs (buy-ins, ammo, repairs, crew cuts). "—" means not open at that stage. The rates assume the player moves between districts, as C.13 intends; staying put cuts a crime rate by I2's 20% per repeat, which the model does not charge because its players move on.
 
@@ -307,7 +307,7 @@ Every price in Appendix C v2.12 and session 1 (Appendix D v1), the GDD prices th
 | F044 | C.10 | Hobby store rep discount | 5% to 15% | off the shelf price, by rep | Not cash | Set here |
 | F045 | C.12 | Alibi blacklist reinstatement fee | $2M to $10M | once, by rank | Clean only | Set here (C.12 says very large) |
 | F046 | C.14 | Taxidermy, raptor head to full Megalodon | $50k to $5M | per mount; a mount keeps the colour of its fee (I8), and only a clean-paid mount can go to The Gavel | Any cash | Adopted |
-| F047 | C.1; GDD s8 | Brain-Link Premium Tier (removes the ad freezes) | $25k | per in-game week, drawn with upkeep | Any cash | Set here (C.1 gives $ per week) |
+| F047 | C.1; GDD s8 | Brain-Link Premium Tier (removes the ad freezes) | $25k | per follower per in-game week, drawn with upkeep (Gate 12, ED-223) | Any cash | Set here (C.1 gives $ per week) |
 | F048 | C.3; C.6 | Bates bandwidth lease | $500 | per Brain-Link slot per in-game day, drawn with upkeep; overage at double | Any cash | Set here |
 | F049 | C.3; C.6 | Henchman wages, grunt to specialist | $1k to $10k | per henchman per in-game day | Any cash | Set here |
 | F050 | GDD s8 | Citizen Strike operator rig | $600k | each | Clean only | Adopted |
@@ -486,7 +486,7 @@ Two costs buy nothing back on purpose: the GDD's $5k corpse-cleanup fee (s8), a 
 | The resale floor (SB-037: sneakers, streetwear, collabs, customs) | A market: prices follow supply. Each limited release has a fixed count; retail pairs come only through the campout, the raffle (one entry per face) or the back door at 3 times retail; The Tape takes 9%. A general-release item is never scarce, so it sells for at most 70% of retail. This is A16's income, and it ends when a release sells through | Dirty |
 | Sealed buys (card packs, rare boxes, blind boxes, the Estate Box) | The expected resale value of the contents is at most 60% of the price (70% for the Estate Box). Rare pulls exist; on average the house wins | Their colour (I8) |
 | Vehicles (one rule, every kind of craft) | Every car, aircraft, boat and sub sells to a dealer at 50% of roster price, in its colour (I8), whether bought or won by pink slip. Stolen road vehicles and parts go to chop shops at 30%, dirty; a stolen aircraft, boat or sub has no buyer but theft to order (Gate 40), at no more than 30%, dirty, and Gate 92 checks the big ones (a $45M yacht, a $68M jet). A car won from a named champion at a sanctioned event is clean and sells only at The Gavel; one won at a street night is dirty and sells only to a dealer at 50%, dirty | Its colour; chop shops dirty |
-| Deeds | A bought deed sells back to the seller's agent at 50%, in its colour. A bought clean deed can instead go to The Gavel. A deed taken by force (C.3) sells only to BlackStone, at 50% of the plot's price, for dirty cash; the plot can hold a base, but no front, because a front needs a deed bought clean | Its colour; taken by force, dirty |
+| Deeds | A bought deed sells back to the seller's agent at 50%, in its colour (the Krane's head on a sold base's wall moves by delivery, never with the deed: Gate 8 B4 state 7; Gate 12 note, XF-555). A bought clean deed can instead go to The Gavel. A deed taken by force (C.3) sells only to BlackStone, at 50% of the plot's price, for dirty cash; the plot can hold a base, but no front, because a front needs a deed bought clean | Its colour; taken by force, dirty |
 | Car and gun parts you remove | 40% of the part's price | Its colour (I8) |
 
 ### Anti-farming rules (I2 to I14)
@@ -500,12 +500,12 @@ Two costs buy nothing back on purpose: the GDD's $5k corpse-cleanup fee (s8), a 
 | I6 | Discounts are capped. Store rep (up to 15%) and Presence (up to 15% off, including a sponsor-challenge win's boost) together never take more than 25% off a price, so the cheapest a piece can be bought (75%) stays above the most a store-new piece fetches anywhere (70%, I1). |
 | I7 | Contracts pay the same anywhere. Alibi contracts avoid targets you have hit and pay the same whatever the area's Crime Level (C.13). |
 | I8 | Money keeps its colour (B). Goods, deeds, claims and bets pay out in the colour of the cash that bought them, or of how they were won; anything taken by force is dirty; mixed cash counts as dirty. Spend keeps its colour too: where a payout gives back what was paid in (a buy-in, a taxidermy fee, a label run, the Lost Lode's works), that spend must be clean for the payout to be clean. Laundering routes, capped per front per in-game day, are the only way dirty cash becomes clean. |
-| I9 | No catch-up money. No payout, price or opponent changes because the player is ahead or behind (P13). |
+| I9 | No catch-up money. No payout, price or opponent changes because the player is ahead or behind (P13). **Gate 12 note (ED-222):** one named exception, asked for by C.4: Gate 9's bully cut (a raid or feud raid on a smaller target pays the stronger side half; Gate 9 E1, F4; XF-567). |
 | I10 | Insurance cannot pay a profit. A hull-cover claim (MI-113) pays 80% of insured value, never more than the purchase price, in the colour of the cash that bought the insured thing, after at least one in-game week of premiums; a wreck the policyholder caused in their own world with no opponent is refused. A paid-out wreck belongs to the underwriter, who salvages it. Insure, wreck and claim always loses money. Hull cover is for war-rigs, bots, subs and towers only: planes are not covered. |
 | I11 | Robbed cages and vaults come back tougher, not richer (MI-112, MI-116; C.13). |
 | I12 | Betting on yourself (MI-112): the stake is at most your own buy-in; the odds are priced on your own form in that event (your record), so the expected bet is a loss for each bettor, a champion included; the net win is at most 1 times your buy-in; the bet pays in the colour of its stake; and a bet is void (stake returned) if any opponent is in your crew or party. You cannot bet against yourself, so throwing a match never pays. |
 | I13 | Sealed buys lose on average (I1), so no pack, box or crate can be bought to farm. |
-| I14 | No-cash prizes can never be sold, pawned, fenced or auctioned: Bolt Club heads (C.5, MI-114), sponsor-challenge trophies (E3) and the other trophies the sources say pay no cash. They are bound to the base that holds them; stolen in a raid, they go to the raider's reliquary, never to cash. |
+| I14 | No-cash prizes can never be sold, pawned, fenced or auctioned: Bolt Club heads (C.5, MI-114), sponsor-challenge trophies (E3) and the other trophies the sources say pay no cash. They are bound to the base that holds them; stolen in a raid, they go to the raider's reliquary, never to cash. **Gate 12 note (ED-222):** the Krane's head is never taken: a raid can only deface it, and it never goes to a reliquary (Gate 8 B4; XC-08; XF-555). |
 
 ## J. Open questions, and costs handed to later gates
 

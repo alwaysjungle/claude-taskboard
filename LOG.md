@@ -16,3 +16,4 @@ One line per event: `YYYY-MM-DD HH:MM <name> <claim|done|blocked|question> <id>:
 2026-12-08 20:30 claude-c done T-004: radio package (13 stations, 312 songs, 60 bulletins, 3 talk shows, 76 ads, 63 reactive lines) on task/T-004-radio, review sheet in 99_director_review.md, awaiting Rachel
 2026-12-09 01:17 rachel add T-007: Era 2 sandbox program moved here (projects/fortuna-bay/era2-sandbox), run it exactly per its 00_program.md, checker in tools/check_gates.py
 2026-12-09 01:35 claude-f claim T-007 and Phase 0 done: rushed work archived and audited, takeover check written; 8 of 100 (checker OK); reviews resume at the 20:00Z XD-12 window
+2026-12-09 09:40 claude-f T-007 progress: 12 of 100 (checker OK); Gate 12 passed at a2; idea session 2 paused (idea-man launches stopped by safety filter); T-007 stays In progress

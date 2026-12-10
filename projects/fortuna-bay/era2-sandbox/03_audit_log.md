@@ -93,3 +93,4 @@
 | 24 | 1 | Fresh general-purpose session, Opus 5.5, max | 10 Dec 15:25Z, 15:53Z (about 28 min, 127 tool calls). Hand-back saved verbatim by the author | REVISE (2 required, 12 minor) | reviews/gate-24/findings_a1.md | 24 of 100 |
 | 24 | 2 | Fresh general-purpose session, Opus 5.5, max | 10 Dec 16:10Z, 16:38Z (about 28 min, 103 tool calls). Hand-back saved verbatim by the author | PASS (0 required, 8 minor) | reviews/gate-24/findings_a2.md | 25 of 100 |
 | 26 | 2 | Fresh general-purpose session, Opus 5.5, max (run alongside Gate 24 attempt 2) | 10 Dec 16:10Z, 16:39Z (about 29 min, 135 tool calls). Hand-back saved verbatim by the author | PASS (0 required, 11 minor) | reviews/gate-26/findings_a2.md | 26 of 100 |
+| 25 | 1 | Fresh general-purpose session, Opus 5.5, max | 10 Dec 17:07Z, 17:35Z (about 28 min, 89 tool calls). Hand-back saved verbatim by the author | REVISE (5 required, 18 minor) | reviews/gate-25/findings_a1.md | 26 of 100 |

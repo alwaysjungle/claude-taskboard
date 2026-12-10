@@ -175,6 +175,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **26 of 100** | **Gates 24 and 26 PASSED** at attempt 2 (gunsmithing and attachments, 103 rows, 0 required, 8 minor, XF-687, ED-500; ammunition and handloading, 134 rows, 0 required, 11 minor, XF-688, ED-501). Phase 2 left: Gate 25 (skins, wear and provenance), 27 (combat model), 28 (integration) |
 | 2026-12-10 | **26 of 100** | Gate 25 (skins, wear and provenance; 89 rows in five SKN families; ED-502 to ED-513, XQ-106 to XQ-108, XC-25 to XC-27) written; its Needs (11, 13 to 23) have all passed; it goes to review |
 | 2026-12-10 | **26 of 100** | Gate 25 attempt 1: REVISE (5 required: SB-069 not carried; MI-075's venues misrouted; engraver rank by spend; one name; field 10's C2 test; XF-689 to XF-694); version 2 next. Gate 27 (combat model) is being written |
+| 2026-12-10 | **26 of 100** | Gate 25 version 2 written (SB-069 carried; champions rerouted; engravers rank by jobs; five names changed; field 10 rewritten; ED-514 to ED-519, XC-28, XC-29). Gate 27 (combat model) version 1 written (ED-520 to ED-531, XQ-109 to XQ-111, XC-30, XC-31); its review waits for Gate 25 to pass |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

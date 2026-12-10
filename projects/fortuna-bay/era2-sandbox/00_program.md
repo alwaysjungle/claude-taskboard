@@ -179,6 +179,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **26 of 100** | Gate 25 attempt 2: REVISE (1 narrow required: pedigree sellers at the swap meet and fence shelves; XF-695); a1's five required findings are fixed. Parked after two passes (ED-532); version 3 fixes R-1 and gets the one post-park pass now, because Gates 27 and 28 Need it |
 | 2026-12-10 | **26 of 100** | Gate 25 version 3 written (pedigree lots only at the Little Italy consignment table, asks under 70%; minors; ED-533 to ED-535); its post-park review next |
 | 2026-12-10 | **27 of 100** | **Gate 25 PASSED** at its post-park pass, attempt 3 (skins, wear and provenance; 88 rows; 0 required, 12 minor, XF-697; ED-536). Every Need of Gate 27 has now passed; Gate 27 version 1 goes to review |
+| 2026-12-10 | **27 of 100** | Gate 27 attempt 1: REVISE (2 required: Gate 22's Ploughshare bullet parry narrowed without a log entry; no NPC melee numbers by tier or open-world Kung Fu effect; 24 minor; XF-698 to XF-700); version 2 next. Gate 28 (arms integration and balance sheet) is being written |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

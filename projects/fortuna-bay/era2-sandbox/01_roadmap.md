@@ -17,7 +17,7 @@
 > - **Takeover (9 Dec 20:50Z, new session, coordinator's note).** The safety-filter block is gone: short, self-contained game-design briefs launch fine (ED-234; fallback if blocked again: relaunch once on Sonnet). Idea session 3 voted: 12 adopted, 2 declined (ED-235). Gates 29 and 32 v1: attempt 1 REVISE (XF-628; XF-631 to XF-636). Version 2 of both written (ED-265 to ED-285); attempt 2 is the last pass under the cost rules, then park.
 - **9 Dec 23:40Z: Gate 32 PASSED at attempt 2; checker count 13.** Gate 29 attempt 2 REVISE on one narrow point (the steel jaw, XF-639), fixed in v3 and parked (ED-286): it used its two passes. Gates 30, 31 and 34 wait for Gate 29's backlog pass. Next: one retry of Phase 2 with a game-systems-only brief (if blocked, log and skip), then Phase 4 (crimes) from its idea session.
 - **10 Dec 01:00Z: Phase 2 resumed (ED-288).** Idea session 2 retried with a game-systems brief and not blocked; voted 9 adopted, 3 declined, 2 split to Rachel (ED-289, XQ-65). Next: Phase 2 gates in order from Gate 13.
-- **Next free IDs:** ED-487, XF-679, XQ-106, XC-21, XE-05, SB-077, XL-164, GP-17, XG-148.
+- **Next free IDs:** ED-488, XF-684, XQ-106, XC-21, XE-05, SB-077, XL-164, GP-17, XG-148.
 
 > **HANDOFF NOTE (9 December 2026, about 01:15Z). Era 2 moves to Rachel's other Claude. Work here stopped; no agents are running.**
 >

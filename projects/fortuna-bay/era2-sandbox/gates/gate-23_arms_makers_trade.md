@@ -687,3 +687,7 @@ Version 1's review (`working/held_reviews/gate-23_findings_a1_held.md`: PASS, no
 | Brief: status lines | Gates 13 (v4) and 22 (v2) passed (ED-447, ED-446); Gate 18 parked at v3, in its post-park review | Title note, Read line, B, Record |
 
 Not taken: Optionals O-1 (arms numbers for "strip a rival's car" and "raid a rival's base"; Gates 9 and 44 own them) and O-2 (the owner's pick's cash colour), left for the fresh review.
+
+## Gate 23 passed (attempt 3, 10 December 2026)
+
+Attempt 3 (`reviews/gate-23/findings_a3.md`, fresh critic, Opus 5.5 max, 14:44Z to 15:19Z), the second counted review (attempt 1 was held and not counted, ED-445): **PASS**, 0 required, 5 minor and 6 optional (XF-679). a2's R-1 and R-2 are confirmed fixed (XF-676, XF-677 closed). M-1, M-2, M-3 and M-5 go to Gate 28's gap check; M-4 goes to the Gate 98 repair pass (ED-487).

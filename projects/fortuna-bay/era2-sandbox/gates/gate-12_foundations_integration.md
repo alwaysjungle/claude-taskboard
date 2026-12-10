@@ -257,7 +257,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-084 | C.12 The Alibi Hotels | 46 (the spec); 5 (the ranks); 35 (the crime list); 44 (the weekly hotel heist); 9 (player-posted and co-op contracts); 90 (the calendar); the nine sites, map Gate 76; map MI-153's retired legends are reconciled with C.12's S-rank contacts at Gate 46 (MI-153's critics' fix) | Gate 5 T1 (the ranks); Gate 9 A3 X13 and C (player-posted contracts' rules, co-op) | Solo, co-op, invadable (contracts) |
 | XG-085 | C.13 Crime footprint | 35; 36; 4 | Gate 4 I2, I3, I7, I11 | Rule in the host's world |
 | XG-086 | C.14 World bosses and trophies | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
-| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source); Gate 29 (the cyberware build model; pending its pass); Gate 14 (weapons pass, its family; passed 10 Dec) | Solo; goods; heists co-op and invadable |
+| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source); Gate 29 (the cyberware build model; pending its pass); Gate 14 (weapons pass, its family; passed 10 Dec); Gate 26 (ammunition carry and the trunk; passed 10 Dec, attempt 2) | Solo; goods; heists co-op and invadable |
 | XG-088 | Section 8's 12-to-25-hour pillars | 2 (pillar); every spec gate under R-4 (e) | Gate 2 P2, P6, P13 | Rule |
 | XG-089 | "No Funny Money" | 4 (XC-01) | Gate 4 A (physical cash) | Rule |
 | XG-090 | Era 2's HQ-bound persistence | 9; 87 | Gate 9 A2 (world-bound and HQ-bound) | World |
@@ -267,7 +267,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-094 | Basketball | 55 to 58 | — | Solo, competitive |
 | XG-095 | Racing | 59 to 62 | — | Solo, competitive |
 | XG-096 | The garage | 63 to 65 | — | Solo; goods |
-| XG-097 | Weapon add-ons and skins | 24; 25 | — | Solo; goods |
+| XG-097 | Weapon add-ons and skins | 24; 25 | Gate 24 (add-ons, the Bench; passed 10 Dec, attempt 2) | Solo; goods |
 | XG-098 | Sneaker collecting | 80 to 83; 87 | — | Solo; HQ-bound wall |
 | XG-099 | Clothing lines | 77 to 79; 88 | — | Solo; goods |
 | XG-100 | World bosses | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
@@ -306,7 +306,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-134 | D-29: the G-Mafia, Sneakerheads, Antifun | 76; 9; 42 | Gate 9 D1 | Solo, co-op, invadable; competitive; joinable gangs |
 | XG-135 | D-31: no first-grader gimmicks (the ice cream gang example) | 21; 66; 76 | — | Rule |
 | XG-136 | D-32: seedy and edgy; every group roastable | Every gate that writes copy; 74; 96 | — | Rule |
-| XG-137 | D-33 with D-38 and D-43: big crime-film missions, no domestic chores | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | — | Rule |
+| XG-137 | D-33 with D-38 and D-43: big crime-film missions, no domestic chores | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | Gate 24 (field 25; passed 10 Dec); Gate 26 (field 25; passed 10 Dec) | Rule |
 | XG-138 | D-34 with D-36, D-41 and D-42: no wonky millennial humour; believable dialogue | 56; 74; every gate that writes copy | — | Rule |
 | XG-139 | D-35 with D-37 and D-39: detailed matrices; adult language, no sanitising | Every gate that writes copy; 74 | — | Rule |
 | XG-140 | D-40: satirical scrutiny applied consistently | 3; every gate that names a character, brand or faction | Gate 3 A2 | Rule |

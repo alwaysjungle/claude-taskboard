@@ -822,3 +822,7 @@ C gives each family's handling model, skill rewarded, economy place and era.
 | Damage classes only from ED-359 and ED-385; new stores named for Gate 23 | A1 (no part has a damage class); the Iron Cradle lockup named for Gate 23 (L) |
 | Never widen or narrow a passed gate's rule without a decision and a register entry | ED-460 and XC-16; ED-459 and XC-15; ED-465 and XC-17; version 2: ED-497 and XC-23; ED-494 and XC-24 |
 | `modes` as ED-341 | A2; A8's fire-mode job |
+
+## Gate 24 passed (attempt 2, 10 December 2026)
+
+Attempt 2 (`reviews/gate-24/findings_a2.md`, fresh critic, Opus 5.5 max, 16:10Z to 16:38Z): **PASS**, 0 required, 8 minor and 3 optional (XF-687). a1's R-1 and R-2 are confirmed fixed (XF-684, XF-685 closed). The minors go to Gate 28's gap check, M-4's harsh-place wear rule to Gate 27 (ED-500). XG-097 and XG-137 are marked in Gate 12 C.

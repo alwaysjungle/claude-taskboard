@@ -1007,3 +1007,7 @@ The row, price and coverage scripts were rerun over version 2's E (kept outside 
 | O-1 | Dial-read edge against a B recipe noted; the bench's band (A4) stated in field 15 | Fields 10, 15 |
 | O-2 | "30 mm" and "four-bore" recorded as generic bore sizes | K4 |
 | O-3 | Rechecks against Gate 23 version 3 and Gate 24's revision listed | L |
+
+## Gate 26 passed (attempt 2, 10 December 2026)
+
+Attempt 2 (`reviews/gate-26/findings_a2.md`, fresh critic, Opus 5.5 max, 16:10Z to 16:39Z): **PASS**, 0 required, 11 minor and 6 optional (XF-688). a1's R-1, R-2 and R-3 are confirmed fixed (XF-680 to XF-682 closed). M-1, M-2 and M-5 go to the Gate 98 repair pass; the other minors to Gate 28's gap check (ED-501). XG-087 and XG-137 are marked in Gate 12 C.

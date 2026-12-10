@@ -177,6 +177,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **26 of 100** | Gate 25 attempt 1: REVISE (5 required: SB-069 not carried; MI-075's venues misrouted; engraver rank by spend; one name; field 10's C2 test; XF-689 to XF-694); version 2 next. Gate 27 (combat model) is being written |
 | 2026-12-10 | **26 of 100** | Gate 25 version 2 written (SB-069 carried; champions rerouted; engravers rank by jobs; five names changed; field 10 rewritten; ED-514 to ED-519, XC-28, XC-29). Gate 27 (combat model) version 1 written (ED-520 to ED-531, XQ-109 to XQ-111, XC-30, XC-31); its review waits for Gate 25 to pass |
 | 2026-12-10 | **26 of 100** | Gate 25 attempt 2: REVISE (1 narrow required: pedigree sellers at the swap meet and fence shelves; XF-695); a1's five required findings are fixed. Parked after two passes (ED-532); version 3 fixes R-1 and gets the one post-park pass now, because Gates 27 and 28 Need it |
+| 2026-12-10 | **26 of 100** | Gate 25 version 3 written (pedigree lots only at the Little Italy consignment table, asks under 70%; minors; ED-533 to ED-535); its post-park review next |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

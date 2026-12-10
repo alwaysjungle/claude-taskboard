@@ -545,3 +545,7 @@ Each figure sits outside every graded and key band named in E1 and equals no `$`
 5. **The adopted ideas' Era 1 lines are held, not dropped.** SB-006 ("a gyrojet in a museum case") and SB-066 ("grounded oddities") are recorded and sent to Rachel (XQ-88) rather than written past Gate 8's passed rule (Gate 18 a2 R-1). Their pepper-ball example is Gate 19's grounded row, already the story's in Era 1.
 6. **Nothing in Era 1 is a Gate 20 effect.** No grounded find, Era 1 line or carry-over in Gate 8 A4 and A6 names a Gate 20 row, so nothing carries from Era 1 into this gate.
 7. **Open.** XQ-88 (any Era 1 sight) and XQ-89 (the sites' places, OQ-38) are working assumptions for Rachel, Gate 8, Gates 23 and 44 and the map thread.
+
+## Gate 20 passed (attempt 1, 10 December 2026)
+
+Attempt 1 (`reviews/gate-20/findings_a1.md`, fresh critic, Opus 5.5 max, 08:53Z to 09:25Z): **PASS**, 0 required, 9 minor and 5 optional (XF-667). The minors wait for Gate 28 or the Gate 98 repair pass (ED-414).

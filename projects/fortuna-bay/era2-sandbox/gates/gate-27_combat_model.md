@@ -1,6 +1,6 @@
 # Gate 27: The combat model *(spec)* (version 1)
 
-> **Status (version 1, 10 Dec 2026, author agent).** Written on branch `era2-program` for its first critic pass. Paths are repo paths (`../PATHS_IN_THIS_REPO.md`). Needs (roadmap entry 27): Gates 6, 7, 13 to 26. Gates 6, 7 and 13 to 24 and 26 have passed; Gate 25 is in revision at the same time and is cited by its decision ED-506 and by section only; nothing here edits it. Gate 29 is parked (ED-286) and Gates 30, 31, 33 and 34 are not written, so section F writes only the interface chrome plugs into. Gate 32 has passed.
+> **Status (version 1, 10 Dec 2026, author agent).** Written on branch `era2-program` for its first critic pass. Paths are repo paths (`../PATHS_IN_THIS_REPO.md`). Needs (roadmap entry 27): Gates 6, 7, 13 to 26. Gates 6, 7 and 13 to 26 have passed (Gate 25 at version 3, ED-536, after this version was written; its ED-506 and ED-507, which this gate cites, stand unchanged at version 3); nothing here edits them. Gate 29 is parked (ED-286) and Gates 30, 31, 33 and 34 are not written, so section F writes only the interface chrome plugs into. Gate 32 has passed.
 
 > **Placeholders (program R-10).** Every harm value, multiplier, time, window, distance, threshold, price and chance in this gate is a tuning placeholder, marked once here. Each number is stated once, in one section, and every other section that uses it points there. Gate 28 (balance sheet) and Gate 92 (economy audit) retune them.
 
@@ -877,7 +877,7 @@ G1 reads every one of the 75 keys a script found in Gates 13 to 22's rows; none 
 - **(f) Limits.** R-8: field 24 and A3's aim, area and count rules.
 - **(g) Ideas.** SB-008 (carried), SB-072 (carried, with its Fixes), SB-074 (split; carried as a working assumption, changed in one place, never held: ED-289's lesson), MI-041 (carried). SB-063 (declined) considered and recorded. No other SB or MI idea names Gate 27 (a script over the ledger's "Where it lands" column and Gate 1 E). The map ledger's "Gates 26, 27, 71" lines are the map program's own gates, not this one.
 - **(h) Proposals.** SB-074 (Rachel, XQ-65, XQ-110), the Era 1 proposal (story thread, XQ-109) and F1's bounds (Gate 34, XQ-111) are marked as working, not decided.
-- **(i) Stands.** No passed gate is edited. Gate 25 is cited by ED-506 and ED-507 only (in revision). Gate 29 is parked and cited as such. Sources are at their current versions; DOC-04 rows are marked pending.
+- **(i) Stands.** No passed gate is edited. Gate 25 is cited by ED-506 and ED-507 only (both unchanged at Gate 25 version 3, passed, ED-536). Gate 29 is parked and cited as such. Sources are at their current versions; DOC-04 rows are marked pending.
 - **(j) Feel and presentation.** Field 5 (MD-03's souls-like feel for invasions and feuds; GDD Section 8's dojo line). Not a competition, so no broadcast list; cues offered (field 20).
 - **(k) Troop 66.** XQ-11's answer (ED-011): no scout is hurt, counted, recruited or armed (A3, field 24).
 - **(l) No chores.** Field 25.

@@ -394,3 +394,7 @@ Answers `reviews/gate-16/findings_a1.md` (REVISE) and Gate 15 a1 M-11 and M-12. 
 | O-2 (route to Known and Regular) | Left to Gate 23 (the counters' owner jobs; XQ-78) | Not changed |
 | O-4 (cheap street rows across gates) | A line for Gate 28's balance sheet | E2 |
 | Script | `check.py` (outside the repository) ran over all 46 rows and the merged slot: cells and keys, bands, tiers, points, spreads, leans, shared prices, durability order (merged slot and street sub-families), the G4 curio cap, street dominance and the cross-family fixed-fact pairs. No failure | E1; E2; Record |
+
+## Gate 16 passed (attempt 2, 10 December 2026)
+
+Attempt 2 (`reviews/gate-16/findings_a2.md`, fresh critic, Opus 5.5 max, 04:43Z to 05:18Z): **PASS**, 0 required, 8 minor (XF-656). Attempt 1's R-1 (XF-654) is confirmed fixed. M-5's clashes with Gate 17 are cleared on Gate 17's side in its version 2; the other minors wait for Gate 28 or the Gate 98 repair pass (ED-355).

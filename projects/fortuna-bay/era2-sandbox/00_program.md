@@ -163,6 +163,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **17 of 100** | **Gate 17 PASSED** at attempt 2 (shotguns, machine guns, sniper rifles; keys per boss kind; 0 required, 4 minor, XF-663). Gate 18 attempt 1: REVISE (2 required: keys per tier, Lodge-only nitrogen charge); version 2 in its last review |
 | 2026-12-10 | **18 of 100** | **Gate 19 PASSED** at attempt 1 (less-lethal, tools, improvised, live capture; 0 required, 14 minor, XF-666). Gate 18 parked after two passes (ED-392; v3 fixes R-1). Gate 20 (experimental and prototype) written |
 | 2026-12-10 | **19 of 100** | **Gate 20 PASSED** at attempt 1 (experimental and prototype weapons; 0 required, 9 minor, XF-667). Gate 21 (faction and science-fiction weapons) written |
+| 2026-12-10 | **20 of 100** | **Gate 21 PASSED** at attempt 1 (faction and science-fiction weapons; 0 required, 14 minor, XF-668). Gate 22 (legendary and urban-legend weapons) written |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

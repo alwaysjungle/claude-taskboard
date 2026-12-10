@@ -556,3 +556,7 @@ Each figure sits outside every graded, key, Capture and melee band named in E1 a
 3. **The sites in Era 1 are only what canon makes them.** The observatory's dome is unseen behind the rim (MI-050's Fix); the hangar is the map's sealed site (FG-61); the Bell crater is a fenced crater with the Bell unseen (XG-016); the customs shed is sealed (MI-017).
 4. **Grounded faction weapons are the story's in Era 1** and Gate 21 adds nothing to them (A): row 97's "1 where grounded" is met by the earlier families' rows.
 5. **Open.** XQ-91 (the Haulers' weapon), XQ-92 (the auction and web loads), XQ-93 (0011) are working assumptions for Rachel and the named gates.
+
+## Gate 21 passed (attempt 1, 10 December 2026)
+
+Attempt 1 (`reviews/gate-21/findings_a1.md`, fresh critic, Opus 5.5 max, 09:29Z to 10:12Z): **PASS**, 0 required, 14 minor (XF-668). M-1 and M-2 go to Gate 28; the other minors wait for Gate 28 or the Gate 98 repair pass (ED-425).

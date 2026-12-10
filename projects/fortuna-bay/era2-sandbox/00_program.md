@@ -169,6 +169,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **22 of 100** | **Gate 13 PASSED** at its post-park pass, attempt 3 (melee; 0 required, 12 minor, XF-674). Gate 18's post-park pass is next; then Gate 23 can be reviewed |
 | 2026-12-10 | **23 of 100** | **Gate 18 PASSED** at its post-park pass, attempt 3 (launchers, explosives, flame and heavy; 0 required, 4 minor, XF-675). Every Need of Gate 23 has now passed; Gate 23 version 2 (ED-448 to ED-455) goes to review |
 | 2026-12-10 | **23 of 100** | Gate 23 attempt 2 (first counted): REVISE (2 required: SB-068's fence door missing; a hijacked crate marked on the map); version 3 next. Gate 24 (gunsmithing and attachments; 99 parts, the bench; ED-457 to ED-468) written |
+| 2026-12-10 | **23 of 100** | Gate 23 version 3 written (the fence door carried; the hijacked crate found by a photo lead, no marker; ED-469 to ED-474). Gate 26 (ammunition and handloading; 133 rows; ED-475 to ED-486) written; its Needs (13 to 22) have all passed |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

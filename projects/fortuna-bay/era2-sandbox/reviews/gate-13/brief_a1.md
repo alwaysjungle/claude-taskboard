@@ -6,7 +6,7 @@ You are a fresh, blind critic of a video-game design document. You have no stake
 
 Fortuna Bay is a fictional open-world crime video game. Its late game ("Era 2") is science fiction. A design program writes it in 100 gates; each gate passes only on a fresh critic's verdict. This gate is a catalogue: item rows for in-game equipment, each a game object with a stat card. Your job is game-design review: schema completeness, coverage, balance at each price band, consistency with the passed gates, and originality of names.
 
-Repository: `/home/claude/claude-taskboard`. Program folder P = `projects/fortuna-bay/era2-sandbox/`. Read the repository **at commit `4a0fabb8bc9f13505a5450a11a1c17321000094e` only** (`git show 4a0fabb8bc9f13505a5450a11a1c17321000094e:<path>`, or the working tree, which matches it for these files; check with `git diff 4a0fabb8bc9f13505a5450a11a1c17321000094e -- <path>`). Commit nothing, edit nothing. Old files cite `/mnt/project-files/...` paths: read them through `P/PATHS_IN_THIS_REPO.md`; on this machine `/mnt/project-files/` is a different folder, do not use it.
+Repository: `/home/claude/claude-taskboard`. Program folder P = `projects/fortuna-bay/era2-sandbox/`. Read the repository **at commit `3231af86fe2db6ab3058d48eacf054ed68e8e697` only** (`git show 3231af86fe2db6ab3058d48eacf054ed68e8e697:<path>`, or the working tree, which matches it for these files; check with `git diff 3231af86fe2db6ab3058d48eacf054ed68e8e697 -- <path>`). Commit nothing, edit nothing. Old files cite `/mnt/project-files/...` paths: read them through `P/PATHS_IN_THIS_REPO.md`; on this machine `/mnt/project-files/` is a different folder, do not use it.
 
 Read first:
 - `P/00_program.md`: section 2 (R-1 to R-10; R-4 the depth standard; R-8 the hard limits), section 3 (how a gate runs; step 5's sorting), section 7 (the owner's directions).
@@ -15,7 +15,7 @@ Read first:
 
 ## What you judge
 
-`P/gates/gate-13_melee.md`, version 1. Close-combat equipment: 67 item rows (WPN.MEL), a shared-defaults table, coverage of session 1's families and reach classes, a price-band check and the Troop 66 rule.
+`P/gates/gate-13_melee.md`, version 2. Close-combat equipment: 76 item rows (WPN.MEL), a shared-defaults table, coverage of session 1's families and reach classes, a price-band check and the Troop 66 rule.
 
 Judge it against:
 - **The roadmap entry, quoted:** - **Needs.** Gates 6, 10, 12. - **Deliverable.** Blades (knives, swords of every tradition, axes), blunt (clubs, bats, hammers, maces), polearms, chain and flexible weapons (including the urumi), martial-arts weapons, and the GDD's named melee (Crow-arangs, prop broadswords, the Cast-Iron Skillet). - **Acceptance.** K1 to K4. (5) Every family of session 1 SB-001 families 1 to 3 and SB-008's reach classes has items. (6) Troop 66's arms are never offered to the player (this program's rule, from D-61's "you cannot … partner with them"; how armed the troop is stays open under story D-59 and 19.4 row 77).
@@ -24,12 +24,16 @@ Judge it against:
 
 **The no-blockers rule.** The owner's rule: "no blockers, you guys decide ill veto later if i see something i dont like". Questions held for the owner are logged decisions in `P/04_decisions_log.md` that stand until vetoed. This gate's decisions are ED-290 to ED-299; its questions XQ-66 to XQ-68. Treat logged decisions as settled; judge whether this gate applied them correctly and whether a new one breaks a passed gate.
 
+## A note on this run
+
+An earlier attempt 1 critic run's report was lost before it was saved (ED-313), so this review is attempt 1 on the record. Version 2 was written after that run; its section "Version 2 changes" names three items that run asked for (MI-181's sabre, swords of every tradition, the Blood-Seasoned Skillet). Do not take those fixes on trust: check them, and review the whole document fresh.
+
 ## Sources to check against (do your own checks)
 
 - Passed Gates 1 to 12 in `P/gates/` (above all Gate 4 (prices), Gate 6 (stat model, tricks, ranges), Gate 7 (injuries, followers C5), Gate 9 (A2, A3), Gate 10 (IDs), Gate 11 (no markers)), with `P/gates/gate-12_foundations_integration.md` section C as the live content register (XG rows) and `P/gates/cross_system_table.md`.
 - Idea session 2 (equipment): `P/working/sandbox_idea_ledger.md` section "Session 2 retry" (votes and Fix lines; adopted ideas landing in this gate must be carried with every Fix line, declined ones naming it considered) and `P/working/ideas_session2.md`; session 1's arms ideas (SB-001, SB-008 and others) in the same ledger, full text in `projects/fortuna-bay/sources/gdd/appendix_d_era2_sandbox_content_v1.md`. `P/working/session2_context.md` holds Gate 12 G's gap list.
 - The map idea ledger `projects/fortuna-bay/sources/map/map_idea_ledger.md`; Appendix C `projects/fortuna-bay/sources/gdd/appendix_c_rough_concepts_v2_12.md`; the GDD PDF in `projects/fortuna-bay/sources/gdd/` (pdftotext -layout to /tmp).
-- Gate 14 (`P/gates/gate-14_bows_thrown_blackpowder.md`, version 1, same commit, not yet reviewed) was written in parallel; note where the two catalogues read the grade rule differently, but judge only Gate 13.
+- Gate 14 (`P/gates/gate-14_bows_thrown_blackpowder.md`, version 1, same commit, under review in parallel) was written in parallel; note where the two catalogues read the grade rule differently, but judge only Gate 13.
 
 ## Tasks
 
@@ -50,7 +54,7 @@ The test: would a later gate build something different if this stayed as it is? 
 The author saves it verbatim as `P/reviews/gate-13/findings_a1.md` and may not edit it; a checker (`P/tools/check_gates.py`) rejects a report that does not follow this shape.
 
 ```
-Reviewed commit: 4a0fabb8bc9f13505a5450a11a1c17321000094e
+Reviewed commit: 3231af86fe2db6ab3058d48eacf054ed68e8e697
 Deliverable: gates/gate-13_melee.md
 Critic: <agent type>, Opus 5.5, max effort, launched <ISO time>
 Started: <ISO time>

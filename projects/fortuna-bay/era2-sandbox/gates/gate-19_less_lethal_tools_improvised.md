@@ -579,3 +579,7 @@ The hunt loads are not rounds: the sedative dart loads and capture nets are HNT.
 7. **Progression and money.** The Poacher's rep rises with each live capture brought to the owner (Gate 5 T5). Loads cost $440 to $94,000 a hunt and keys $2,140 to $31,200, all under or pegged to Gate 6 G's 2% rule (E1, E2).
 8. **Limits (R-8).** Capture is of monsters and world bosses of Tiers I to III only: never a person, a minor or a scout, and never Kuthulu (ED-388).
 9. **Open.** XQ-85 (the key kinds), XQ-87 (window, doses, holds, payout) are working assumptions for Gates 47, 48, 49 and 52.
+
+## Gate 19 passed (attempt 1, 10 December 2026)
+
+Attempt 1 (`reviews/gate-19/findings_a1.md`, fresh critic, Opus 5.5 max, 07:54Z to 08:26Z): **PASS**, 0 required, 14 minor and 6 optional (XF-666). The minors wait for Gate 28 or the Gate 98 repair pass; M-1 goes to Gates 32 and 34 (ED-403).

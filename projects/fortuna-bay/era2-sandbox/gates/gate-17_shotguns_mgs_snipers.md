@@ -405,3 +405,7 @@ Answers `reviews/gate-17/findings_a1.md` (REVISE: R-1; M-1 to M-8; O-1 to O-4) a
 | **Brief: R-10 mark** | Added at the top | Top |
 | **Brief: band edges** | The heavy ladder read from $25,001, $100,001 and $400,001, matching Gate 18 ED-360; no price moves | ED-372; ED-346 amended; E2 |
 | **Brief: rerun** | Version 2's scripts reran over all 45 rows and the merged slot of Gates 14 to 17: bands, tiers, spreads, leans, durability inside each sub-family and across the slot, the cross-family table on both lists, street dominance, and no shared price with any priced row of Gates 13 to 16 or Gate 18. No failure | E1; E2; Record K3 |
+
+## Gate 17 passed (attempt 2, 10 December 2026)
+
+Attempt 2 (`reviews/gate-17/findings_a2.md`, fresh critic, Opus 5.5 max, 06:49Z to 07:17Z): **PASS**, 0 required, 4 minor and 5 optional (XF-663). Attempt 1's R-1 (XF-657) is confirmed fixed. M-1 to M-3 are closed in the logs (ED-381, XC-10); M-4 and the optionals wait for Gate 28.

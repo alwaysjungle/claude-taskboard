@@ -167,6 +167,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **20 of 100** | Gate 22 version 2 written (chains need their own tokens; MI-162 recurs; ED-438 to ED-444). Gate 23 attempt 1 returned PASS but is held, not counted: it was launched before its Needs 13, 18 and 22 passed (ED-445). Gates 13 and 18 get their one post-park pass now |
 | 2026-12-10 | **21 of 100** | **Gate 22 PASSED** at attempt 2 (legendary and urban-legend weapons; 0 required, 11 minor, XF-673) |
 | 2026-12-10 | **22 of 100** | **Gate 13 PASSED** at its post-park pass, attempt 3 (melee; 0 required, 12 minor, XF-674). Gate 18's post-park pass is next; then Gate 23 can be reviewed |
+| 2026-12-10 | **23 of 100** | **Gate 18 PASSED** at its post-park pass, attempt 3 (launchers, explosives, flame and heavy; 0 required, 4 minor, XF-675). Every Need of Gate 23 has now passed; Gate 23 version 2 (ED-448 to ED-455) goes to review |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

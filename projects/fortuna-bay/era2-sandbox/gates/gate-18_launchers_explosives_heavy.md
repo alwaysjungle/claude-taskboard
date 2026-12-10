@@ -692,3 +692,7 @@ Attempt 2 (`reviews/gate-18/findings_a2.md`) was REVISE with one Required findin
 | a2 M-2 (Sign half) | E3's key row and XQ-83 now say "sold only against that kind's Sign" |
 | a2 M-4 (stale records) | 268 corrected to 259; Gate 17's status lines say passed (ED-381) |
 | a2 M-3, M-5 | Backlog (XF-665): the KY reference cells (0091: MI-053, MI-050, row 105, XG-047; 0085: row 36, XG-013) and the Welcher harpoon hit-squads' car harpoon (owner Gate 62 or a Gate 18 VW row) |
+
+## Gate 18 passed (attempt 3, 10 December 2026)
+
+Attempt 3 (`reviews/gate-18/findings_a3.md`, fresh critic, Opus 5.5 max, 12:48Z to 13:22Z), the one post-park pass: **PASS**, 0 required, 4 minor and 4 optional (XF-675). a2's R-1 is confirmed fixed. M-1, M-2 and M-4 go to Gate 28's gap check; M-3 is added to XQ-82 for Rachel (ED-456).

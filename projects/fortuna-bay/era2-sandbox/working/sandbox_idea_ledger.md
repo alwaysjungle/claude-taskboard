@@ -84,6 +84,20 @@ Kept by the standing idea man of the Era 2 sandbox program (program section 4), 
 | SB-060 | Doc Trust | Gate 31. | Yes, Yes, Yes | Adopted |  |
 | SB-061 | Meat Premium | Gate 29; Gate 34. | No, No, No | Declined |  |
 | SB-062 | Serials Don't Sculpt (for when Gate 33 opens) | Gate 33. | Yes, Yes, Yes | Adopted |  |
+| SB-063 | The Street Card | Gates 13 to 22 (every row gets a card), 27 (key meanings), 28 (balance sheet). | Maybe, Yes, Maybe | Declined |  |
+| SB-064 | Band Edges | Gates 13 to 22 (Edge column per row), 23 (frisk reads Pocket and Clean), 28 (the per-grade | Maybe, Maybe, Yes | Declined |  |
+| SB-065 | The Keeper's Due | Gate 22; links Gates 9 and 11. | Yes, Yes, Yes | Adopted |  |
+| SB-066 | The Trial Card | Gates 20 and 45. | Yes, Yes, Yes | Adopted |  |
+| SB-067 | Issue on Contract | Gate 21; Gate 23 (quartermasters as sellers). | Yes, Yes, Yes | Adopted |  |
+| SB-068 | Four Doors | Gate 23; Gates 45, 89. | Yes, Yes, Yes | Adopted |  |
+| SB-069 | Pedigree Tickets | Gates 23 and 25. | Yes, No, Yes | Split, to Rachel |  |
+| SB-070 | Warm Finishes | Gate 25; Gate 11 links. | Yes, Yes, Yes | Adopted |  |
+| SB-071 | The Batch Book | Gate 26. | Maybe, Yes, Yes | Adopted |  |
+| SB-072 | Crew Locker | Gate 27; Gate 7 links; Gate 28 (crew arms on the balance sheet). | Yes, Yes, Yes | Adopted |  |
+| SB-073 | The Quarry Lodge | Gates 17, 18, 19, 26; Gate 11 links. | Yes, Yes, Yes | Adopted |  |
+| SB-074 | Last Thirty | Gate 24; Gate 27 (failure in the combat model). | Yes, No, Yes | Split, to Rachel |  |
+| SB-075 | The House Rack | Gates 17, 18, 66, 71; Gate 13 (6) and 17 for the Troop rule. | Maybe, Maybe, Maybe | Declined |  |
+| SB-076 | The Odd Shelf | Gates 13, 14, 19, 28. | Yes, Yes, Yes | Adopted |  |
 
 ## Session 1: every critic's vote and reason
 
@@ -400,6 +414,80 @@ Idea man: one fresh agent, game-design-only brief (ED-234). Ideas: `working/idea
 - Critic A, Yes: Gives Gate 33 its chrome link: seen parts restore heat on the new face, so a sculpt is a planned disappearance (re-shell, cover, swap); adults only, no stat change. Fix: Sector 51 parts have no maker desk; let Spare's wash re-shell them.
 - Critic B, Yes: A new face that chrome serials can betray turns disappearing into a plan and gives Gate 33 its chrome and wanted links; keeps XQ-20. Fix: price skin covers or let hunters' scanners read under them, or covering always beats re-shelling.
 - Critic C, Yes: Turns the $1M sculpt into a planned disappearance: seen chrome restores heat until re-shelled, covered or swapped. No stat change (XQ-20), adult bodies only, and it carries Gate 33's chrome and heat links.
+
+## Session 2 retry (9 to 10 December 2026, about 23:45Z to 01:00Z): equipment as game systems, every critic's vote and reason
+
+Idea man: one fresh agent, a game-systems-only brief (ED-288), not blocked. Ideas: `working/ideas_session2.md`; context pack `working/session2_context.md`; rules, orders, votes and sealed picks in `working/critics_vote/` (s2_ files).
+
+### SB-063 The Street Card: Declined
+- Critic A, Maybe: Right GP-01 answer: five keys, grade totals, spread, aim left to skill (P5), moves unrated. Fix: use the 20-100% shares it claims to mirror (18 to 34 is not), and take durability out of Hold's spread: Gate 6 G sells it only by price.
+- Critic B, Yes: Five readable keys, grade-set totals (18 to 34 track Gate 6's 20% shares) and no accuracy keep skill deciding (P5); melee moves stay unrated. Fix: Hold sets wear rate only, inside ±50%; melee Reach is fixed by SB-008's class, not leaned.
+- Critic C, Maybe: A five-key card with grade totals and no accuracy (P5) is the scale GP-01 needs. Fix: take Hold off the card (Gate 6 G buys durability with price, never points) and say how graded C.6 weapon mods add to a card capped at its grade.
+
+### SB-064 Band Edges: Declined
+- Critic A, Maybe: Edges are the right answer to GP-02. Fix: Gate 6 G lets same-grade, same-price items differ only in spread, so price Edged items higher in the band; stripping a stock Edge must not pass the grade total; Cheap Fix sells durability cheap.
+- Critic B, Maybe: Good K3 aim but Edges are unpriced: a same-price item with Edges is strictly better and stripping a free Edge passes the grade total; Cheap Fix gives cheap guns better durability (Gate 6 G). Quiet/Pocket/Clean echo SB-003's Noise/Legality.
+- Critic C, Yes: Non-point Edges (Pocket, Quiet, Light) make the cheap gun right for some jobs: a real choice per band. Fix: price Edged items above Edge-free ones of their grade; no stripping a native Edge for a point past the grade total (Gate 6 G).
+
+### SB-065 The Keeper's Due: Adopted
+- Critic A, Yes: Answers GP-03 whole: one Trick, a growing Curse, a weekly Due that makes power cost (P6), Guest status on visits, NPC-only theft, 4-site relocation, a sale bar against resale loops. Fix: Trick off in unpaid weeks, so no free power (C.6).
+- Critic B, Yes: Trick, Curse and a weekly Due make holding a legend a priced choice (P6); Guest status answers M-9 and the sale bar kills resale loops; not SB-005 again. Fix: make the Due a standing debit, not a weekly errand to the Keeper (no chores).
+- Critic C, Yes: A weekly Due that holds the Curse back makes keeping a legend a choice you keep paying for (P6); the Guest rule answers M-9 and collector-only sale kills resale loops. Fix: let the Due run as a standing payment, never a weekly errand.
+
+### SB-066 The Trial Card: Adopted
+- Critic A, Yes: Acts, not time: four distinct conditions per Mk, each ticking once in fights that matter (Gate 5 A2), then paid calibration (C.6); '??' at Mk 0 as on the Bench, rising Bates attention, grounded-only Era 1. Builds on SB-006, no repeat.
+- Critic B, Yes: Distinct conditions that tick once, only in fights that matter, keep Gate 5's acts-not-time rule; calibration is paid (C.6), Bates attention adds risk, Era 1 stays grounded. Fix: say whether SB-003's test range reveals a Mk 0's ?? card.
+- Critic C, Yes: Four distinct conditions per Mk step, each ticking once in a fight that matters, then a paid calibration: acts not time (Gate 5 A rule 2), money buys the step (C.6), SB-006's ladder gets its rules, and Era 1 stays grounded.
+
+### SB-067 Issue on Contract: Adopted
+- Critic A, Yes: Issue, a top-marks Buyout, faction-only cells and a loyalty lock answer GP-05 without joining (D1); stolen arms go Unkeyed into SB-066. Fix: keep the Buyout in Gate 6 G's band (125% tops a single-price ceiling); Issue takes a deposit (C.6).
+- Critic B, Yes: Contract Issue, a 125% Buyout, faction-only cells and a loyalty lock give faction arms a price and a leash without joining (D1); Era 2 only. Fix: charge the Issue's cells against contract pay, so even the loan costs money (C.6).
+- Critic C, Yes: Contract Issue, a 125% Buyout, faction-only cells and a loyalty lock answer GP-05 without joining (D1). Fix: a free Issue weapon still makes you stronger for a job; take a hire fee off the contract pay so C.6 holds.
+
+### SB-068 Four Doors: Adopted
+- Critic A, Yes: Every GP-06 route with its own price, risk and papers: clean-cash counter, dirty Back Room from the first plot, XD-10 crates you can hijack or lose, I1-capped fences, robbable vans, frisks from Day 1. Cash type becomes a real choice.
+- Critic B, Yes: Counter, Back Room, Shadow Store crates and fences make the colour of your cash a decision; papers, frisks and hijackable crates add risk and fit XD-10. Fix: frisks also read SB-003's Legality, so papers cannot clear an illegal build.
+- Critic C, Yes: Counter, back room, phone crates and fences each take a different cash and carry a different risk; papering against frisk zones and crates on the road are real choices. Fix: give the Shadow Store its price and the cash it takes.
+
+### SB-069 Pedigree Tickets: Split, to Rachel
+- Critic A, Yes: Provenance you can prove, fake or be fooled by: resale under I1's 70%, premiums only via collectors, appraisal fees, a week's auction, 1-in-3 forgeries. Fix: no premium on a chain whose only owner is the seller, or buy-notch-sell farms.
+- Critic B, No: Conflict: SB-004 has fences pay for provenance; here the fence pays no premium and only collectors do, stacked on top of I1's 70% cap. Appraisal, auction wait and 1-in-3 forgeries are good; fix: fences pay SB-004's share inside the cap.
+- Critic C, Yes: Proving, faking and auctioning a gun's past makes selling a choice (fence now, or appraise and wait) and keeps I1's 70% cap. Fix: fences pay SB-004's provenance inside the cap; cap premiums so a self-notched gun never sells above new.
+
+### SB-070 Warm Finishes: Adopted
+- Critic A, Yes: Answers GP-07: carriers on the Pylon Line, half tips on Chop Radio, two NPC hunter crews, and Warm, Cold or Settled make showing a skin a risk you choose. No stats, no player theft, Section 7's rumour rule kept.
+- Critic B, Yes: Carriers on the Pylon Line, half tips on Chop Radio, NPC hunter crews and Warm, Cold and Settled states make a roaming skin a risk you choose to wear; no stats (Gate 25), NPC-only theft and Section 7's rumour rule kept.
+- Critic C, Yes: Carriers on the Pylon Line, NPC hunter crews and the Warm, Cold or Settled choice make showing a rare skin a real risk; no stats, NPC-only taking. Fix: settle by jobs worn, not 7 days, so waiting is not progress (Gate 5 A rule 2).
+
+### SB-071 The Batch Book: Adopted
+- Critic A, Maybe: Four Leans make handloading a per-job plan with a forensics cost (SB-007, C.13). Fix: Hot's +1 Stopping costs no point and passes the grade total (Gate 6 G), so add -1 Handling; and keep SB-007's pressure signs, not a bare menu.
+- Critic B, Yes: Four Leans with real costs make handloading a per-job plan and break forensic links (SB-007, C.13); consumable and weight rules kept. Fix: read Consistency from SB-007's pressure signs once per recipe, not a rhythm prompt each batch.
+- Critic C, Yes: Four costed Leans make handloading a per-job plan (Soft for quiet work, Hot for a bank), and rotating them against forensics is a good heat game. Fix: take Consistency from SB-007's pressure-sign read, once per saved recipe.
+
+### SB-072 Crew Locker: Adopted
+- Critic A, Yes: A real budget call for the crew: Aim and Break Point per tier, grade-to-tier fit, dropped guns recovered under fire or logged to you (C.13), paid slots and 1.5x wear as the sink. Free crew guns rightly cut under C.6.
+- Critic B, Yes: Aim, Break Points, grade-to-tier trust, dropped guns to recover under fire and Favourites make arming the crew a real budget call and sink (C.6). Fix: keep issued wear (1.5x) inside Gate 6's ±50% wear band when it stacks with Hot loads.
+- Critic C, Yes: Arming the crew becomes a budget call: grade against tier, break points, and dropped guns to recover under fire, all paid for. Fix: 1.5x issued wear already sits at Gate 6 G's +50% edge; cap the total when Hot batches stack on it.
+
+### SB-073 The Quarry Lodge: Adopted
+- Critic A, Yes: Keys carry no points, sit outside Kit Rating (ED-213), are filed by type and sold at a Lodge found only by rumour (Gate 11), against a Sign of meeting the boss: earned knowledge, not a shopping list. Era 1 sees only grounded rifles.
+- Critic B, Yes: Keys outside Kit Rating, sold against a Sign at a Lodge found by rumour, turn a lost boss fight into a lead; fits ED-213 and Gate 11. Fix: price the key guns (none given) and peg nets and loads to the boss's tier, since keys have no grade.
+- Critic C, Yes: Keys sold only at a rumour-found lodge against proof you met the boss: no points, outside Kit Rating, found not marked; a lost fight becomes progress. Fix: SB-007 keeps silver loads, so silver shot stays Lodge-only for handloaders too.
+
+### SB-074 Last Thirty: Split, to Rachel
+- Critic A, Yes: Readable Tells, skill-cleared jams and three repair routes make wear a risk you choose; the smith's dearer, gentler repair fits Gate 6 G. Fix: the Field Kit's zero maximum loss breaks Gate 6 E's 1 to 5 per repair; make it 1.
+- Critic B, No: Conflict: Gate 6's range (1 to 5 maximum condition lost per repair): the Field Kit repairs with none lost, so kits can keep a gun going without ever paying that sink. Tells and skill-cleared jams are strong; fix: a kit costs 1.
+- Critic C, Yes: A Tell before failure, jams cleared by skill and three repair routes make wear a readable gamble with a payoff. Fix: a Field Kit must still cost at least 1 maximum condition (Gate 6 G: 1 to 5 per repair), or kits beat the smith.
+
+### SB-075 The House Rack: Declined
+- Critic A, Maybe: Sealed check-in, a 5% registration fee and broadcast card reads answer GP-15; Troop 66's arms never change hands. Fix: only the troop draws house arms, so bought G5 kit still counts at T5; and give its arms the menace GP-12 asks for.
+- Critic B, Maybe: Sealed check-in, a 5% registration sink and cards read on air are good; Troop arms never change hands. But a house-only T5 wherever the Troop plays strands G5 competition arms (J8's mounts). Fix: only the Troop uses house arms.
+- Critic C, Maybe: Sealed check-in and the broadcast read are good, but house arms for all in each Troop bracket (T5 of every game it plays) strand the G5 kit players buy for it. Fix: only the troop draws from the House Rack; its arms still never move.
+
+### SB-076 The Odd Shelf: Adopted
+- Critic A, Yes: Once-per-family Curio jobs put odd families in real hands without farming, each with one readable mechanic, and feed the Codex. Fix: slings, atlatls, chains and tools are already gated; add air guns, flare guns and disguised guns.
+- Critic B, Yes: Once-per-family Curio contracts put slings, bolas and whips into real jobs, each with one family mechanic, and cannot be farmed: a GP-14 answer. Fix: back-shelf G4 curios keep Gate 6's half-share spread; unique spreads are G5 unique kit.
+- Critic C, Yes: Once-only curio jobs put slings, bolas, whips and blowguns in real loadouts, each with one niche (bolas stop a runner); pays once, no farming. Fix: a family mechanic like the whip's disarm is its one trick, priced as one (Gate 6 G).
 
 ## Next sessions
 Session 2 (arms, legends, prototypes) runs before Phase 2 opens (roadmap Gate 13), after Gate 12 lists the gaps.

@@ -545,3 +545,7 @@ MI-162's Starfall places meteorite iron as a forging material, and "the sandbox 
 | Scripts | Rerun over all 14 rows: fields, tokens, pairs, extremes, chains | E2 |
 
 Decisions used: ED-438 to ED-444. No new question; XQ-96's text is edited.
+
+## Gate 22 passed (attempt 2, 10 December 2026)
+
+Attempt 2 (`reviews/gate-22/findings_a2.md`, fresh critic, Opus 5.5 max, 11:47Z to 12:19Z): **PASS**, 0 required, 11 minor and 3 optional (XF-673). a1's R-1 to R-3 are confirmed fixed. The minors wait for Gate 28 or the Gate 98 repair pass (ED-446).

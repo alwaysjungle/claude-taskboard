@@ -165,6 +165,8 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-10 | **19 of 100** | **Gate 20 PASSED** at attempt 1 (experimental and prototype weapons; 0 required, 9 minor, XF-667). Gate 21 (faction and science-fiction weapons) written |
 | 2026-12-10 | **20 of 100** | **Gate 21 PASSED** at attempt 1 (faction and science-fiction weapons; 0 required, 14 minor, XF-668). Gate 22 (legendary and urban-legend weapons) written. Gate 22 attempt 1: REVISE (3 required: chain ends skippable, MI-162 main mass must recur, one PENDING token in an owned field); version 2 next. Gate 23 (arms makers and trade) written |
 | 2026-12-10 | **20 of 100** | Gate 22 version 2 written (chains need their own tokens; MI-162 recurs; ED-438 to ED-444). Gate 23 attempt 1 returned PASS but is held, not counted: it was launched before its Needs 13, 18 and 22 passed (ED-445). Gates 13 and 18 get their one post-park pass now |
+| 2026-12-10 | **21 of 100** | **Gate 22 PASSED** at attempt 2 (legendary and urban-legend weapons; 0 required, 11 minor, XF-673) |
+| 2026-12-10 | **22 of 100** | **Gate 13 PASSED** at its post-park pass, attempt 3 (melee; 0 required, 12 minor, XF-674). Gate 18's post-park pass is next; then Gate 23 can be reviewed |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

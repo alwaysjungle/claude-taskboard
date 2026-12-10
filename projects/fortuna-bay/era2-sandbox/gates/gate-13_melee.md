@@ -411,3 +411,7 @@ After attempt 2 (`reviews/gate-13/findings_a2.md`, REVISE, 1 required, 12 minor)
 2. **Minors fixed:** M-1 (XQ-72 now one per world, with XQ-70), M-2 (adult opponents in Link and Snare; Snare in E), M-3 (no Era 1 sighting of the loaned sabre), M-5 (buckler on the belt), M-9 (GDD p7, Gate 24's bench, Gate 7 D1's pocket), M-11 (XQ-68 narrowed).
 3. **Left to the ledger (XF-651):** M-4, M-6, M-7, M-8, M-10, M-12.
 4. **Parked.** This was Gate 13's second counted critic pass, so under michael's cost rules the gate is parked (ED-318, XF-652): version 4 waits for one critic pass when the backlog is worked, like Gate 29.
+
+## Gate 13 passed (attempt 3, 10 December 2026)
+
+Attempt 3 (`reviews/gate-13/findings_a3.md`, fresh critic, Opus 5.5 max, 11:47Z to 12:23Z), the one post-park pass: **PASS**, 0 required, 12 minor and 4 optional (XF-674). a2's R-1 is confirmed fixed. M-2 (Drop on G4 and G5 rows) goes to Gate 23's next version; the rest wait for Gate 28 or the Gate 98 repair pass (ED-447).

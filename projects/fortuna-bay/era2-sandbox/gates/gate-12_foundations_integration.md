@@ -225,7 +225,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-052 | Sneakers as power-ups | 80; 81; 87 (XO-02) | — | Solo; goods |
 | XG-053 | Tier 6, "Super Villain" | 45 | — | World, in every mode |
 | XG-054 | Ancient spirits; the Ghost Crushers (in game: the Haunt Haulers) | 45; 21 | — | Solo, co-op; invadable with Open Wire |
-| XG-055 | Roaming weapon skins | 25; 11 | Gate 11 A1, A5, B17 (roaming skins as movers on MI-046's line) | Solo; goods |
+| XG-055 | Roaming weapon skins | 25; 11 | Gate 11 A1, A5, B17 (roaming skins as movers on MI-046's line); Gate 25 (passed 10 Dec, attempt 3) | Solo; goods |
 | XG-056 | The Hall of Exploits | 53; 87 | — | Solo, raidable |
 | XG-057 | Every gang fields a team | 76 | — | Solo, competitive |
 | XG-058 | Pink-slip street racing | 59 to 62 | — | Solo, competitive |
@@ -267,7 +267,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-094 | Basketball | 55 to 58 | — | Solo, competitive |
 | XG-095 | Racing | 59 to 62 | — | Solo, competitive |
 | XG-096 | The garage | 63 to 65 | — | Solo; goods |
-| XG-097 | Weapon add-ons and skins | 24; 25 | Gate 24 (add-ons, the Bench; passed 10 Dec, attempt 2) | Solo; goods |
+| XG-097 | Weapon add-ons and skins | 24; 25 | Gate 24 (add-ons, the Bench; passed 10 Dec, attempt 2); Gate 25 (skins; passed 10 Dec, attempt 3) | Solo; goods |
 | XG-098 | Sneaker collecting | 80 to 83; 87 | — | Solo; HQ-bound wall |
 | XG-099 | Clothing lines | 77 to 79; 88 | — | Solo; goods |
 | XG-100 | World bosses | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
@@ -275,7 +275,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-102 | Bionic body parts | 29 to 31 | Gate 29 (slots, classes, meters; pending its pass) | Solo; goods |
 | XG-103 | Fill in the gaps | Idea sessions (program section 4); gap checks at 12, 28, 34, 46, 54, 76, 88, 94 | Gate 12 G (the gap list for idea session 2) | Rule |
 | XG-104 | Dance-offs and moves | 72 (with map MI-061 to MI-066 and MI-084) | — | Solo, competitive |
-| XG-105 | Collecting from games and exploration | 25; 33; 80; 81; 86 (exploration finds at 11) | Gate 11 C (finds as seeded caches) | Solo; goods |
+| XG-105 | Collecting from games and exploration | 25; 33; 80; 81; 86 (exploration finds at 11) | Gate 11 C (finds as seeded caches); Gate 25 (passed 10 Dec, attempt 3) | Solo; goods |
 | XG-106 | Big-game hunting | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
 | XG-107 | The robot fights | 67 | — | Solo, competitive |
 | XG-108 | Skateboarding | 73 (with map MI-067 to MI-073) | — | Solo, competitive |
@@ -306,7 +306,7 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-134 | D-29: the G-Mafia, Sneakerheads, Antifun | 76; 9; 42 | Gate 9 D1 | Solo, co-op, invadable; competitive; joinable gangs |
 | XG-135 | D-31: no first-grader gimmicks (the ice cream gang example) | 21; 66; 76 | — | Rule |
 | XG-136 | D-32: seedy and edgy; every group roastable | Every gate that writes copy; 74; 96 | — | Rule |
-| XG-137 | D-33 with D-38 and D-43: big crime-film missions, no domestic chores | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | Gate 24 (field 25; passed 10 Dec); Gate 26 (field 25; passed 10 Dec) | Rule |
+| XG-137 | D-33 with D-38 and D-43: big crime-film missions, no domestic chores | C0 (l) at every gate; 24; 26; 63 to 65; 81; 84; 87; 89 | Gate 24 (field 25; passed 10 Dec); Gate 26 (field 25; passed 10 Dec); Gate 25 (field 25; passed 10 Dec) | Rule |
 | XG-138 | D-34 with D-36, D-41 and D-42: no wonky millennial humour; believable dialogue | 56; 74; every gate that writes copy | — | Rule |
 | XG-139 | D-35 with D-37 and D-39: detailed matrices; adult language, no sanitising | Every gate that writes copy; 74 | — | Rule |
 | XG-140 | D-40: satirical scrutiny applied consistently | 3; every gate that names a character, brand or faction | Gate 3 A2 | Rule |

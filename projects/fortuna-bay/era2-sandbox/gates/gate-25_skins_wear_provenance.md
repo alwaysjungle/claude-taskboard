@@ -968,3 +968,7 @@ A6: no SKN row has any stat field set, and no skin changes any weapon key, part 
 - Gate 3's screen list and Gate 23 D10's homes list: the names and counters in L.
 - Version 3: `04_decisions_log.md` ED-533 to ED-535 (J), with ED-514's NPC-seller part marked superseded by ED-533. No new XQ or XC.
 - `01_roadmap.md` and `03_audit_log.md`: Gate 25 version 3 written, awaiting review.
+
+## Gate 25 passed (attempt 3, 10 December 2026)
+
+Attempt 3 (`reviews/gate-25/findings_a3.md`, fresh critic, Opus 5.5 max, 18:37Z to 19:04Z), the one post-park pass (ED-532): **PASS**, 0 required, 12 minor and 3 optional (XF-697). Attempt 1's five required findings and attempt 2's one are confirmed fixed. The minors go to Gate 28's gap check or the Gate 98 repair pass (ED-536). XG-055, XG-097, XG-105 and XG-137 are marked in Gate 12 C.

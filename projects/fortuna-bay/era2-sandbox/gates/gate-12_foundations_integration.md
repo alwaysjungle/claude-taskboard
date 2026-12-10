@@ -257,12 +257,12 @@ New names in Gates 4 to 11 come from session 1, from the map's ideas, or from th
 | XG-084 | C.12 The Alibi Hotels | 46 (the spec); 5 (the ranks); 35 (the crime list); 44 (the weekly hotel heist); 9 (player-posted and co-op contracts); 90 (the calendar); the nine sites, map Gate 76; map MI-153's retired legends are reconciled with C.12's S-rank contacts at Gate 46 (MI-153's critics' fix) | Gate 5 T1 (the ranks); Gate 9 A3 X13 and C (player-posted contracts' rules, co-op) | Solo, co-op, invadable (contracts) |
 | XG-085 | C.13 Crime footprint | 35; 36; 4 | Gate 4 I2, I3, I7, I11 | Rule in the host's world |
 | XG-086 | C.14 World bosses and trophies | 47 to 54 | — | Solo, co-op; invadable with Open Wire |
-| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source); Gate 29 (the cyberware build model; pending its pass) | Solo; goods; heists co-op and invadable |
+| XG-087 | Section 9's passes (weapons, trunk inventory, cyberware, radio and TV, heists) | Weapons 13 to 22; trunk inventory 7 and 26; cyberware 29 to 31; radio and TV as rumour sources 11, and as event broadcasts 74 (broadcast content in the story is the story's); heists 44 | Gate 7 D (trunk inventory); Gate 11 B3 (radio as a rumour source); Gate 29 (the cyberware build model; pending its pass); Gate 14 (weapons pass, its family; passed 10 Dec) | Solo; goods; heists co-op and invadable |
 | XG-088 | Section 8's 12-to-25-hour pillars | 2 (pillar); every spec gate under R-4 (e) | Gate 2 P2, P6, P13 | Rule |
 | XG-089 | "No Funny Money" | 4 (XC-01) | Gate 4 A (physical cash) | Rule |
 | XG-090 | Era 2's HQ-bound persistence | 9; 87 | Gate 9 A2 (world-bound and HQ-bound) | World |
 | XG-091 | Layers of play | 2 (template); C0 (a) on every gate | Gate 2 (the pillars and the template) | Rule |
-| XG-092 | Every known weapon | 13 to 19; 28 | — | Solo; goods |
+| XG-092 | Every known weapon | 13 to 19; 28 | Gate 14 (bows, thrown, black powder; passed 10 Dec, attempt 1); Gate 13 (melee; pending its pass) | Solo; goods |
 | XG-093 | Urban-legend and experimental weapons | 20; 22 | — | Solo; goods |
 | XG-094 | Basketball | 55 to 58 | — | Solo, competitive |
 | XG-095 | Racing | 59 to 62 | — | Solo, competitive |

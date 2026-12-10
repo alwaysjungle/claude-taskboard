@@ -272,3 +272,8 @@ Gates 6 (slot, grades, tricks, wear), 10 (schema), 13 (melee: a blade thrown and
 | C0 j | No competition added. The 1776 Upset keeps the GDD's feel (a point-blank musket ball steals the table pot); Gate 71 writes its broadcast moment |
 | C0 k | Troop 66: XQ-11's working assumption held (F, XG-114) |
 | C0 l | No chore: no cleaning or upkeep loop; reload is a timed input in the fight, repair is a store or bay visit (Gate 6 E); a lit match and a reservoir refill need no input |
+
+
+## Gate 14 passed (attempt 1, 10 December 2026)
+
+Attempt 1 (`reviews/gate-14/findings_a1.md`, fresh critic, Opus 5.5 max, 02:10Z to 02:47Z): **PASS**, 0 required, 18 minor (XF-648) and 5 optional (XF-649). The minors wait for Gate 28's arms integration or the Gate 98 repair pass. M-17 (the grade rule read differently from Gate 13) is Gate 28's to settle (ED-314).

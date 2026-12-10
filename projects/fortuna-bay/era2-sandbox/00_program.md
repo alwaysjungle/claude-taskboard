@@ -158,6 +158,7 @@ The story plan doc is the Claude Doc `609e301b-ff55-4e23-a48d-9b348012f98c`. Cri
 | 2026-12-09 | **13 of 100** | **Gate 32 PASSED** at attempt 2 (Bates Juice and consumables; 0 required, 9 minor, XF-643). Gate 29 attempt 2: REVISE (1 narrow required, XF-639), fixed in v3 and parked under the cost rules (ED-286, XF-642); Gates 30, 31 and 34 wait for it. Next: one retry of Phase 2 with a game-systems brief, then Phase 4 |
 | 2026-12-10 | **14 of 100** | **Gate 14 PASSED** at attempt 1 (bows, thrown and black powder; 0 required, 18 minor, XF-648). Gate 13 attempt 1: REVISE (1 required, XF-645), fixed in version 3 for its second and last pass. Two earlier critic reports were lost before saving and rerun (ED-313) |
 | 2026-12-10 | **14 of 100** | Gate 13 attempt 2: REVISE (1 narrow required, the flail, XF-650), fixed in version 4 and parked after its two passes (ED-318, XF-652) |
+| 2026-12-10 | **15 of 100** | **Gate 15 PASSED** at attempt 1 (handguns; 0 required, 12 minor, XF-653). Gate 16 attempt 1: REVISE (1 required: bolt against marksman rifles in the safari slot, XF-654); version 2 next |
 
 ## 7. Rachel's sandbox directions (XD), verbatim
 

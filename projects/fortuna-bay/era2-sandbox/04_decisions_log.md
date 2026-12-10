@@ -372,6 +372,7 @@ New calls this program makes under the rule are added here as they are made.
 | ED-336 | Gate 16 version 1 (10 Dec, author agent) | Gate 13's ED-316 reading applied to guns: a family's action, follow-up time, magazine, range class, noise and carry are fixed facts. Gate 6 G's same-price and dearer-row rules run inside one family of the slot. Where families share the safari rifle slot, E1's table shows each wins one fixed fact and gives up another | Gate 13 a1 and a2 R-1; ED-316; Gate 6 G; Gate 10 E2 | Gate 28 |
 | ED-337 | Gate 16 version 1 (10 Dec, author agent) | B's below-30% tells are SB-074's mechanic, written as this gate's working design and pending Rachel's ruling on XQ-65 | Gate 14 a1 M-5; SB-074 split | Rachel (XQ-65); Gates 24, 27 |
 | ED-338 | Gate 16 version 1 (10 Dec, author agent) | Coverage boundary: anti-materiel rifles, sniper rifles and the elephant double rifle are Gate 17's; machine pistols are Gate 15's (except 0010); the SmartShot (F082) is Gate 23's to reconsider; the Black Bell bolt rifle is Gate 22's; grenade launchers on rifles are Gate 24's and Gate 18's | Roadmap entries 15, 17, 18, 22, 23, 24; SB-005 and SB-002 declined | Gate 28 |
+| ED-339 | Gate 15 attempt 1 (10 Dec 04:21Z) | **Gate 15 passed** at attempt 1 (0 required, 12 minor, XF-653). The handguns catalogue (50 rows) stands at version 1. Its clashes with Gate 16 (M-11, M-12) are cleared on Gate 16's side in Gate 16 version 2, since Gate 15 passed first | reviews/gate-15/findings_a1.md | Gate 28 |
 
 ## 6. Rachel's own rulings since the rule
 

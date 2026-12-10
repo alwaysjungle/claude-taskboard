@@ -289,3 +289,8 @@ Gates 6 (the slot, grades, wear), 7 (carry places), 10 (schema), 13 (MI-181's sa
 | C0 k | Troop 66 appears in no row (XQ-11's working assumption held) |
 | C0 l | No chore: reload and jam clearing are inputs inside the fight; repair is a store or bay visit (Gate 6 E); no cleaning or upkeep loop |
 | Gate 14 a1 minors avoided | M-1 and M-15 do not arise (no curio, no oddball); M-2: the G4 cap is checked and sent to Gates 16, 17, 28, 47; M-3: XQ-73 names every graded row; M-5: tells cite SB-074 and XQ-65; M-6: every sentence of E was checked against the script's output; M-7: ED citations checked; M-8: Unique only for 0046; M-9: pairs count as one sidearm, and 0045 and 0046 are only made available to Gate 70, which sets their use; M-10: no new store or person name; M-11: four or more patterns per family; M-12: B's figures are the rows' minima and maxima; M-13: Counter rows drop Web from `source`, SB-003 in `idea_refs`, XG-087 on graded rows; M-14: no NONE in a compared key; M-16: no row is a boss key; M-17: GP-01 in F, street wear logged (ED-323); M-18: every cue in B is a sound or a feel, never a mark on screen |
+
+
+## Gate 15 passed (attempt 1, 10 December 2026)
+
+Attempt 1 (`reviews/gate-15/findings_a1.md`, fresh critic, Opus 5.5 max, 03:45Z to 04:21Z): **PASS**, 0 required, 12 minor and 4 optional (XF-653). The minors wait for Gate 28's arms integration or the Gate 98 repair pass; the clashes with Gate 16 (M-11, M-12) are cleared on Gate 16's side (ED-339).
